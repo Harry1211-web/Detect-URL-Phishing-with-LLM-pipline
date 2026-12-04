@@ -1,0 +1,1281 @@
+{
+  "runs": {
+    "eval_dev_v7_nonce": {
+      "model": "gpt-6-luna",
+      "thinking": null,
+      "set": "dev",
+      "time": "2026-10-13T06:36:02.344550+00:00",
+      "all": {
+        "n": 648,
+        "n_no_verdict": 0,
+        "D_alone": {
+          "phishing_labelled_safe": {
+            "k": 47,
+            "n": 343,
+            "rate": 0.137,
+            "ci95": [
+              0.1046,
+              0.1775
+            ]
+          },
+          "phishing_labelled_suspicious": {
+            "k": 92,
+            "n": 343,
+            "rate": 0.2682,
+            "ci95": [
+              0.2241,
+              0.3175
+            ]
+          },
+          "phishing_labelled_phishing": {
+            "k": 204,
+            "n": 343,
+            "rate": 0.5948,
+            "ci95": [
+              0.542,
+              0.6454
+            ]
+          },
+          "clean_labelled_phishing": {
+            "k": 4,
+            "n": 305,
+            "rate": 0.0131,
+            "ci95": [
+              0.0051,
+              0.0332
+            ]
+          },
+          "clean_labelled_suspicious": {
+            "k": 2,
+            "n": 305,
+            "rate": 0.0066,
+            "ci95": [
+              0.0018,
+              0.0236
+            ]
+          }
+        },
+        "D_with_C_override": {
+          "phishing_labelled_safe": {
+            "k": 22,
+            "n": 343,
+            "rate": 0.0641,
+            "ci95": [
+              0.0427,
+              0.0952
+            ]
+          },
+          "phishing_labelled_suspicious": {
+            "k": 117,
+            "n": 343,
+            "rate": 0.3411,
+            "ci95": [
+              0.2929,
+              0.3928
+            ]
+          },
+          "phishing_labelled_phishing": {
+            "k": 204,
+            "n": 343,
+            "rate": 0.5948,
+            "ci95": [
+              0.542,
+              0.6454
+            ]
+          },
+          "clean_labelled_phishing": {
+            "k": 4,
+            "n": 305,
+            "rate": 0.0131,
+            "ci95": [
+              0.0051,
+              0.0332
+            ]
+          },
+          "clean_labelled_suspicious": {
+            "k": 9,
+            "n": 305,
+            "rate": 0.0295,
+            "ci95": [
+              0.0156,
+              0.0551
+            ]
+          }
+        },
+        "latency_p50_s": 2.51,
+        "latency_p95_s": 7.3265,
+        "cost_per_page_usd": 0.0001255,
+        "input_tokens_mean": 792.9,
+        "output_tokens_mean": 92.4
+      },
+      "reaches_d": {
+        "n": 570,
+        "n_no_verdict": 0,
+        "D_alone": {
+          "phishing_labelled_safe": {
+            "k": 45,
+            "n": 318,
+            "rate": 0.1415,
+            "ci95": [
+              0.1075,
+              0.1841
+            ]
+          },
+          "phishing_labelled_suspicious": {
+            "k": 88,
+            "n": 318,
+            "rate": 0.2767,
+            "ci95": [
+              0.2304,
+              0.3283
+            ]
+          },
+          "phishing_labelled_phishing": {
+            "k": 185,
+            "n": 318,
+            "rate": 0.5818,
+            "ci95": [
+              0.5269,
+              0.6347
+            ]
+          },
+          "clean_labelled_phishing": {
+            "k": 2,
+            "n": 252,
+            "rate": 0.0079,
+            "ci95": [
+              0.0022,
+              0.0285
+            ]
+          },
+          "clean_labelled_suspicious": {
+            "k": 2,
+            "n": 252,
+            "rate": 0.0079,
+            "ci95": [
+              0.0022,
+              0.0285
+            ]
+          }
+        },
+        "D_with_C_override": {
+          "phishing_labelled_safe": {
+            "k": 20,
+            "n": 318,
+            "rate": 0.0629,
+            "ci95": [
+              0.0411,
+              0.0951
+            ]
+          },
+          "phishing_labelled_suspicious": {
+            "k": 113,
+            "n": 318,
+            "rate": 0.3553,
+            "ci95": [
+              0.3048,
+              0.4094
+            ]
+          },
+          "phishing_labelled_phishing": {
+            "k": 185,
+            "n": 318,
+            "rate": 0.5818,
+            "ci95": [
+              0.5269,
+              0.6347
+            ]
+          },
+          "clean_labelled_phishing": {
+            "k": 2,
+            "n": 252,
+            "rate": 0.0079,
+            "ci95": [
+              0.0022,
+              0.0285
+            ]
+          },
+          "clean_labelled_suspicious": {
+            "k": 9,
+            "n": 252,
+            "rate": 0.0357,
+            "ci95": [
+              0.0189,
+              0.0665
+            ]
+          }
+        },
+        "latency_p50_s": 2.545,
+        "latency_p95_s": 7.3519999999999985,
+        "cost_per_page_usd": 0.0001241,
+        "input_tokens_mean": 770.3,
+        "output_tokens_mean": 94.2
+      },
+      "missed_by_abc": {
+        "n": 25,
+        "n_no_verdict": 0,
+        "D_alone": {
+          "phishing_labelled_safe": {
+            "k": 2,
+            "n": 25,
+            "rate": 0.08,
+            "ci95": [
+              0.0222,
+              0.2497
+            ]
+          },
+          "phishing_labelled_suspicious": {
+            "k": 4,
+            "n": 25,
+            "rate": 0.16,
+            "ci95": [
+              0.064,
+              0.3465
+            ]
+          },
+          "phishing_labelled_phishing": {
+            "k": 19,
+            "n": 25,
+            "rate": 0.76,
+            "ci95": [
+              0.5657,
+              0.885
+            ]
+          },
+          "clean_labelled_phishing": {
+            "k": 0,
+            "n": 0,
+            "rate": null,
+            "ci95": null
+          },
+          "clean_labelled_suspicious": {
+            "k": 0,
+            "n": 0,
+            "rate": null,
+            "ci95": null
+          }
+        },
+        "D_with_C_override": {
+          "phishing_labelled_safe": {
+            "k": 2,
+            "n": 25,
+            "rate": 0.08,
+            "ci95": [
+              0.0222,
+              0.2497
+            ]
+          },
+          "phishing_labelled_suspicious": {
+            "k": 4,
+            "n": 25,
+            "rate": 0.16,
+            "ci95": [
+              0.064,
+              0.3465
+            ]
+          },
+          "phishing_labelled_phishing": {
+            "k": 19,
+            "n": 25,
+            "rate": 0.76,
+            "ci95": [
+              0.5657,
+              0.885
+            ]
+          },
+          "clean_labelled_phishing": {
+            "k": 0,
+            "n": 0,
+            "rate": null,
+            "ci95": null
+          },
+          "clean_labelled_suspicious": {
+            "k": 0,
+            "n": 0,
+            "rate": null,
+            "ci95": null
+          }
+        },
+        "latency_p50_s": 3.67,
+        "latency_p95_s": 7.106,
+        "cost_per_page_usd": 0.0001322,
+        "input_tokens_mean": 852.3,
+        "output_tokens_mean": 94.0
+      }
+    },
+    "eval_dev_v7_nonce_rep2": {
+      "model": "gpt-6-luna",
+      "thinking": null,
+      "set": "dev",
+      "time": "2026-10-15T03:49:34.793048+00:00",
+      "all": {
+        "n": 648,
+        "n_no_verdict": 0,
+        "D_alone": {
+          "phishing_labelled_safe": {
+            "k": 47,
+            "n": 343,
+            "rate": 0.137,
+            "ci95": [
+              0.1046,
+              0.1775
+            ]
+          },
+          "phishing_labelled_suspicious": {
+            "k": 91,
+            "n": 343,
+            "rate": 0.2653,
+            "ci95": [
+              0.2214,
+              0.3144
+            ]
+          },
+          "phishing_labelled_phishing": {
+            "k": 205,
+            "n": 343,
+            "rate": 0.5977,
+            "ci95": [
+              0.545,
+              0.6482
+            ]
+          },
+          "clean_labelled_phishing": {
+            "k": 6,
+            "n": 305,
+            "rate": 0.0197,
+            "ci95": [
+              0.009,
+              0.0422
+            ]
+          },
+          "clean_labelled_suspicious": {
+            "k": 3,
+            "n": 305,
+            "rate": 0.0098,
+            "ci95": [
+              0.0034,
+              0.0285
+            ]
+          }
+        },
+        "D_with_C_override": {
+          "phishing_labelled_safe": {
+            "k": 22,
+            "n": 343,
+            "rate": 0.0641,
+            "ci95": [
+              0.0427,
+              0.0952
+            ]
+          },
+          "phishing_labelled_suspicious": {
+            "k": 116,
+            "n": 343,
+            "rate": 0.3382,
+            "ci95": [
+              0.2902,
+              0.3898
+            ]
+          },
+          "phishing_labelled_phishing": {
+            "k": 205,
+            "n": 343,
+            "rate": 0.5977,
+            "ci95": [
+              0.545,
+              0.6482
+            ]
+          },
+          "clean_labelled_phishing": {
+            "k": 6,
+            "n": 305,
+            "rate": 0.0197,
+            "ci95": [
+              0.009,
+              0.0422
+            ]
+          },
+          "clean_labelled_suspicious": {
+            "k": 9,
+            "n": 305,
+            "rate": 0.0295,
+            "ci95": [
+              0.0156,
+              0.0551
+            ]
+          }
+        },
+        "latency_p50_s": 3.21,
+        "latency_p95_s": 11.046999999999995,
+        "cost_per_page_usd": 0.0001238,
+        "input_tokens_mean": 792.9,
+        "output_tokens_mean": 89.0
+      },
+      "reaches_d": {
+        "n": 570,
+        "n_no_verdict": 0,
+        "D_alone": {
+          "phishing_labelled_safe": {
+            "k": 45,
+            "n": 318,
+            "rate": 0.1415,
+            "ci95": [
+              0.1075,
+              0.1841
+            ]
+          },
+          "phishing_labelled_suspicious": {
+            "k": 87,
+            "n": 318,
+            "rate": 0.2736,
+            "ci95": [
+              0.2275,
+              0.3251
+            ]
+          },
+          "phishing_labelled_phishing": {
+            "k": 186,
+            "n": 318,
+            "rate": 0.5849,
+            "ci95": [
+              0.53,
+              0.6377
+            ]
+          },
+          "clean_labelled_phishing": {
+            "k": 5,
+            "n": 252,
+            "rate": 0.0198,
+            "ci95": [
+              0.0085,
+              0.0456
+            ]
+          },
+          "clean_labelled_suspicious": {
+            "k": 3,
+            "n": 252,
+            "rate": 0.0119,
+            "ci95": [
+              0.0041,
+              0.0344
+            ]
+          }
+        },
+        "D_with_C_override": {
+          "phishing_labelled_safe": {
+            "k": 20,
+            "n": 318,
+            "rate": 0.0629,
+            "ci95": [
+              0.0411,
+              0.0951
+            ]
+          },
+          "phishing_labelled_suspicious": {
+            "k": 112,
+            "n": 318,
+            "rate": 0.3522,
+            "ci95": [
+              0.3018,
+              0.4062
+            ]
+          },
+          "phishing_labelled_phishing": {
+            "k": 186,
+            "n": 318,
+            "rate": 0.5849,
+            "ci95": [
+              0.53,
+              0.6377
+            ]
+          },
+          "clean_labelled_phishing": {
+            "k": 5,
+            "n": 252,
+            "rate": 0.0198,
+            "ci95": [
+              0.0085,
+              0.0456
+            ]
+          },
+          "clean_labelled_suspicious": {
+            "k": 9,
+            "n": 252,
+            "rate": 0.0357,
+            "ci95": [
+              0.0189,
+              0.0665
+            ]
+          }
+        },
+        "latency_p50_s": 3.21,
+        "latency_p95_s": 11.131999999999998,
+        "cost_per_page_usd": 0.0001228,
+        "input_tokens_mean": 770.3,
+        "output_tokens_mean": 91.5
+      },
+      "missed_by_abc": {
+        "n": 25,
+        "n_no_verdict": 0,
+        "D_alone": {
+          "phishing_labelled_safe": {
+            "k": 2,
+            "n": 25,
+            "rate": 0.08,
+            "ci95": [
+              0.0222,
+              0.2497
+            ]
+          },
+          "phishing_labelled_suspicious": {
+            "k": 4,
+            "n": 25,
+            "rate": 0.16,
+            "ci95": [
+              0.064,
+              0.3465
+            ]
+          },
+          "phishing_labelled_phishing": {
+            "k": 19,
+            "n": 25,
+            "rate": 0.76,
+            "ci95": [
+              0.5657,
+              0.885
+            ]
+          },
+          "clean_labelled_phishing": {
+            "k": 0,
+            "n": 0,
+            "rate": null,
+            "ci95": null
+          },
+          "clean_labelled_suspicious": {
+            "k": 0,
+            "n": 0,
+            "rate": null,
+            "ci95": null
+          }
+        },
+        "D_with_C_override": {
+          "phishing_labelled_safe": {
+            "k": 2,
+            "n": 25,
+            "rate": 0.08,
+            "ci95": [
+              0.0222,
+              0.2497
+            ]
+          },
+          "phishing_labelled_suspicious": {
+            "k": 4,
+            "n": 25,
+            "rate": 0.16,
+            "ci95": [
+              0.064,
+              0.3465
+            ]
+          },
+          "phishing_labelled_phishing": {
+            "k": 19,
+            "n": 25,
+            "rate": 0.76,
+            "ci95": [
+              0.5657,
+              0.885
+            ]
+          },
+          "clean_labelled_phishing": {
+            "k": 0,
+            "n": 0,
+            "rate": null,
+            "ci95": null
+          },
+          "clean_labelled_suspicious": {
+            "k": 0,
+            "n": 0,
+            "rate": null,
+            "ci95": null
+          }
+        },
+        "latency_p50_s": 3.39,
+        "latency_p95_s": 10.451999999999998,
+        "cost_per_page_usd": 0.0001313,
+        "input_tokens_mean": 853.7,
+        "output_tokens_mean": 91.9
+      }
+    },
+    "eval_dev_v7_nonce_rep3": {
+      "model": "gpt-6-luna",
+      "thinking": null,
+      "set": "dev",
+      "time": "2026-10-15T03:57:07.781152+00:00",
+      "all": {
+        "n": 648,
+        "n_no_verdict": 0,
+        "D_alone": {
+          "phishing_labelled_safe": {
+            "k": 51,
+            "n": 343,
+            "rate": 0.1487,
+            "ci95": [
+              0.1149,
+              0.1902
+            ]
+          },
+          "phishing_labelled_suspicious": {
+            "k": 88,
+            "n": 343,
+            "rate": 0.2566,
+            "ci95": [
+              0.2132,
+              0.3053
+            ]
+          },
+          "phishing_labelled_phishing": {
+            "k": 204,
+            "n": 343,
+            "rate": 0.5948,
+            "ci95": [
+              0.542,
+              0.6454
+            ]
+          },
+          "clean_labelled_phishing": {
+            "k": 5,
+            "n": 305,
+            "rate": 0.0164,
+            "ci95": [
+              0.007,
+              0.0378
+            ]
+          },
+          "clean_labelled_suspicious": {
+            "k": 3,
+            "n": 305,
+            "rate": 0.0098,
+            "ci95": [
+              0.0034,
+              0.0285
+            ]
+          }
+        },
+        "D_with_C_override": {
+          "phishing_labelled_safe": {
+            "k": 23,
+            "n": 343,
+            "rate": 0.0671,
+            "ci95": [
+              0.0451,
+              0.0986
+            ]
+          },
+          "phishing_labelled_suspicious": {
+            "k": 116,
+            "n": 343,
+            "rate": 0.3382,
+            "ci95": [
+              0.2902,
+              0.3898
+            ]
+          },
+          "phishing_labelled_phishing": {
+            "k": 204,
+            "n": 343,
+            "rate": 0.5948,
+            "ci95": [
+              0.542,
+              0.6454
+            ]
+          },
+          "clean_labelled_phishing": {
+            "k": 5,
+            "n": 305,
+            "rate": 0.0164,
+            "ci95": [
+              0.007,
+              0.0378
+            ]
+          },
+          "clean_labelled_suspicious": {
+            "k": 9,
+            "n": 305,
+            "rate": 0.0295,
+            "ci95": [
+              0.0156,
+              0.0551
+            ]
+          }
+        },
+        "latency_p50_s": 2.91,
+        "latency_p95_s": 7.595999999999999,
+        "cost_per_page_usd": 0.0001236,
+        "input_tokens_mean": 793.0,
+        "output_tokens_mean": 88.6
+      },
+      "reaches_d": {
+        "n": 570,
+        "n_no_verdict": 0,
+        "D_alone": {
+          "phishing_labelled_safe": {
+            "k": 49,
+            "n": 318,
+            "rate": 0.1541,
+            "ci95": [
+              0.1186,
+              0.1979
+            ]
+          },
+          "phishing_labelled_suspicious": {
+            "k": 84,
+            "n": 318,
+            "rate": 0.2642,
+            "ci95": [
+              0.2187,
+              0.3152
+            ]
+          },
+          "phishing_labelled_phishing": {
+            "k": 185,
+            "n": 318,
+            "rate": 0.5818,
+            "ci95": [
+              0.5269,
+              0.6347
+            ]
+          },
+          "clean_labelled_phishing": {
+            "k": 4,
+            "n": 252,
+            "rate": 0.0159,
+            "ci95": [
+              0.0062,
+              0.0401
+            ]
+          },
+          "clean_labelled_suspicious": {
+            "k": 3,
+            "n": 252,
+            "rate": 0.0119,
+            "ci95": [
+              0.0041,
+              0.0344
+            ]
+          }
+        },
+        "D_with_C_override": {
+          "phishing_labelled_safe": {
+            "k": 21,
+            "n": 318,
+            "rate": 0.066,
+            "ci95": [
+              0.0436,
+              0.0988
+            ]
+          },
+          "phishing_labelled_suspicious": {
+            "k": 112,
+            "n": 318,
+            "rate": 0.3522,
+            "ci95": [
+              0.3018,
+              0.4062
+            ]
+          },
+          "phishing_labelled_phishing": {
+            "k": 185,
+            "n": 318,
+            "rate": 0.5818,
+            "ci95": [
+              0.5269,
+              0.6347
+            ]
+          },
+          "clean_labelled_phishing": {
+            "k": 4,
+            "n": 252,
+            "rate": 0.0159,
+            "ci95": [
+              0.0062,
+              0.0401
+            ]
+          },
+          "clean_labelled_suspicious": {
+            "k": 9,
+            "n": 252,
+            "rate": 0.0357,
+            "ci95": [
+              0.0189,
+              0.0665
+            ]
+          }
+        },
+        "latency_p50_s": 2.93,
+        "latency_p95_s": 7.3454999999999995,
+        "cost_per_page_usd": 0.0001228,
+        "input_tokens_mean": 770.4,
+        "output_tokens_mean": 91.4
+      },
+      "missed_by_abc": {
+        "n": 25,
+        "n_no_verdict": 0,
+        "D_alone": {
+          "phishing_labelled_safe": {
+            "k": 2,
+            "n": 25,
+            "rate": 0.08,
+            "ci95": [
+              0.0222,
+              0.2497
+            ]
+          },
+          "phishing_labelled_suspicious": {
+            "k": 4,
+            "n": 25,
+            "rate": 0.16,
+            "ci95": [
+              0.064,
+              0.3465
+            ]
+          },
+          "phishing_labelled_phishing": {
+            "k": 19,
+            "n": 25,
+            "rate": 0.76,
+            "ci95": [
+              0.5657,
+              0.885
+            ]
+          },
+          "clean_labelled_phishing": {
+            "k": 0,
+            "n": 0,
+            "rate": null,
+            "ci95": null
+          },
+          "clean_labelled_suspicious": {
+            "k": 0,
+            "n": 0,
+            "rate": null,
+            "ci95": null
+          }
+        },
+        "D_with_C_override": {
+          "phishing_labelled_safe": {
+            "k": 2,
+            "n": 25,
+            "rate": 0.08,
+            "ci95": [
+              0.0222,
+              0.2497
+            ]
+          },
+          "phishing_labelled_suspicious": {
+            "k": 4,
+            "n": 25,
+            "rate": 0.16,
+            "ci95": [
+              0.064,
+              0.3465
+            ]
+          },
+          "phishing_labelled_phishing": {
+            "k": 19,
+            "n": 25,
+            "rate": 0.76,
+            "ci95": [
+              0.5657,
+              0.885
+            ]
+          },
+          "clean_labelled_phishing": {
+            "k": 0,
+            "n": 0,
+            "rate": null,
+            "ci95": null
+          },
+          "clean_labelled_suspicious": {
+            "k": 0,
+            "n": 0,
+            "rate": null,
+            "ci95": null
+          }
+        },
+        "latency_p50_s": 4.87,
+        "latency_p95_s": 14.424,
+        "cost_per_page_usd": 0.0001283,
+        "input_tokens_mean": 851.3,
+        "output_tokens_mean": 86.4
+      }
+    }
+  },
+  "pairs": {
+    "eval_dev_v7_nonce vs eval_dev_v7_nonce_rep2": {
+      "all": {
+        "D_alone": {
+          "n_pages_both_answered": 648,
+          "phishing_missed (safe)": {
+            "only_first": 3,
+            "only_second": 3,
+            "p_value": 1.0
+          },
+          "phishing_not_flagged_phishing": {
+            "only_first": 6,
+            "only_second": 5,
+            "p_value": 1.0
+          },
+          "clean_blocked (phishing)": {
+            "only_first": 1,
+            "only_second": 3,
+            "p_value": 0.625
+          },
+          "verdict_agreement": 0.9722
+        },
+        "D_with_C_override": {
+          "n_pages_both_answered": 648,
+          "phishing_missed (safe)": {
+            "only_first": 1,
+            "only_second": 1,
+            "p_value": 1.0
+          },
+          "phishing_not_flagged_phishing": {
+            "only_first": 6,
+            "only_second": 5,
+            "p_value": 1.0
+          },
+          "clean_blocked (phishing)": {
+            "only_first": 1,
+            "only_second": 3,
+            "p_value": 0.625
+          },
+          "verdict_agreement": 0.9753
+        }
+      },
+      "reaches_d": {
+        "D_alone": {
+          "n_pages_both_answered": 570,
+          "phishing_missed (safe)": {
+            "only_first": 3,
+            "only_second": 3,
+            "p_value": 1.0
+          },
+          "phishing_not_flagged_phishing": {
+            "only_first": 6,
+            "only_second": 5,
+            "p_value": 1.0
+          },
+          "clean_blocked (phishing)": {
+            "only_first": 0,
+            "only_second": 3,
+            "p_value": 0.25
+          },
+          "verdict_agreement": 0.9702
+        },
+        "D_with_C_override": {
+          "n_pages_both_answered": 570,
+          "phishing_missed (safe)": {
+            "only_first": 1,
+            "only_second": 1,
+            "p_value": 1.0
+          },
+          "phishing_not_flagged_phishing": {
+            "only_first": 6,
+            "only_second": 5,
+            "p_value": 1.0
+          },
+          "clean_blocked (phishing)": {
+            "only_first": 0,
+            "only_second": 3,
+            "p_value": 0.25
+          },
+          "verdict_agreement": 0.9737
+        }
+      },
+      "missed_by_abc": {
+        "D_alone": {
+          "n_pages_both_answered": 25,
+          "phishing_missed (safe)": {
+            "only_first": 0,
+            "only_second": 0,
+            "p_value": 1.0
+          },
+          "phishing_not_flagged_phishing": {
+            "only_first": 0,
+            "only_second": 0,
+            "p_value": 1.0
+          },
+          "clean_blocked (phishing)": {
+            "only_first": 0,
+            "only_second": 0,
+            "p_value": 1.0
+          },
+          "verdict_agreement": 1.0
+        },
+        "D_with_C_override": {
+          "n_pages_both_answered": 25,
+          "phishing_missed (safe)": {
+            "only_first": 0,
+            "only_second": 0,
+            "p_value": 1.0
+          },
+          "phishing_not_flagged_phishing": {
+            "only_first": 0,
+            "only_second": 0,
+            "p_value": 1.0
+          },
+          "clean_blocked (phishing)": {
+            "only_first": 0,
+            "only_second": 0,
+            "p_value": 1.0
+          },
+          "verdict_agreement": 1.0
+        }
+      }
+    },
+    "eval_dev_v7_nonce vs eval_dev_v7_nonce_rep3": {
+      "all": {
+        "D_alone": {
+          "n_pages_both_answered": 648,
+          "phishing_missed (safe)": {
+            "only_first": 1,
+            "only_second": 5,
+            "p_value": 0.2188
+          },
+          "phishing_not_flagged_phishing": {
+            "only_first": 8,
+            "only_second": 8,
+            "p_value": 1.0
+          },
+          "clean_blocked (phishing)": {
+            "only_first": 1,
+            "only_second": 2,
+            "p_value": 1.0
+          },
+          "verdict_agreement": 0.9645
+        },
+        "D_with_C_override": {
+          "n_pages_both_answered": 648,
+          "phishing_missed (safe)": {
+            "only_first": 1,
+            "only_second": 2,
+            "p_value": 1.0
+          },
+          "phishing_not_flagged_phishing": {
+            "only_first": 8,
+            "only_second": 8,
+            "p_value": 1.0
+          },
+          "clean_blocked (phishing)": {
+            "only_first": 1,
+            "only_second": 2,
+            "p_value": 1.0
+          },
+          "verdict_agreement": 0.9676
+        }
+      },
+      "reaches_d": {
+        "D_alone": {
+          "n_pages_both_answered": 570,
+          "phishing_missed (safe)": {
+            "only_first": 1,
+            "only_second": 5,
+            "p_value": 0.2188
+          },
+          "phishing_not_flagged_phishing": {
+            "only_first": 8,
+            "only_second": 8,
+            "p_value": 1.0
+          },
+          "clean_blocked (phishing)": {
+            "only_first": 0,
+            "only_second": 2,
+            "p_value": 0.5
+          },
+          "verdict_agreement": 0.9614
+        },
+        "D_with_C_override": {
+          "n_pages_both_answered": 570,
+          "phishing_missed (safe)": {
+            "only_first": 1,
+            "only_second": 2,
+            "p_value": 1.0
+          },
+          "phishing_not_flagged_phishing": {
+            "only_first": 8,
+            "only_second": 8,
+            "p_value": 1.0
+          },
+          "clean_blocked (phishing)": {
+            "only_first": 0,
+            "only_second": 2,
+            "p_value": 0.5
+          },
+          "verdict_agreement": 0.9649
+        }
+      },
+      "missed_by_abc": {
+        "D_alone": {
+          "n_pages_both_answered": 25,
+          "phishing_missed (safe)": {
+            "only_first": 0,
+            "only_second": 0,
+            "p_value": 1.0
+          },
+          "phishing_not_flagged_phishing": {
+            "only_first": 0,
+            "only_second": 0,
+            "p_value": 1.0
+          },
+          "clean_blocked (phishing)": {
+            "only_first": 0,
+            "only_second": 0,
+            "p_value": 1.0
+          },
+          "verdict_agreement": 1.0
+        },
+        "D_with_C_override": {
+          "n_pages_both_answered": 25,
+          "phishing_missed (safe)": {
+            "only_first": 0,
+            "only_second": 0,
+            "p_value": 1.0
+          },
+          "phishing_not_flagged_phishing": {
+            "only_first": 0,
+            "only_second": 0,
+            "p_value": 1.0
+          },
+          "clean_blocked (phishing)": {
+            "only_first": 0,
+            "only_second": 0,
+            "p_value": 1.0
+          },
+          "verdict_agreement": 1.0
+        }
+      }
+    },
+    "eval_dev_v7_nonce_rep2 vs eval_dev_v7_nonce_rep3": {
+      "all": {
+        "D_alone": {
+          "n_pages_both_answered": 648,
+          "phishing_missed (safe)": {
+            "only_first": 2,
+            "only_second": 6,
+            "p_value": 0.2891
+          },
+          "phishing_not_flagged_phishing": {
+            "only_first": 7,
+            "only_second": 8,
+            "p_value": 1.0
+          },
+          "clean_blocked (phishing)": {
+            "only_first": 3,
+            "only_second": 2,
+            "p_value": 1.0
+          },
+          "verdict_agreement": 0.963
+        },
+        "D_with_C_override": {
+          "n_pages_both_answered": 648,
+          "phishing_missed (safe)": {
+            "only_first": 0,
+            "only_second": 1,
+            "p_value": 1.0
+          },
+          "phishing_not_flagged_phishing": {
+            "only_first": 7,
+            "only_second": 8,
+            "p_value": 1.0
+          },
+          "clean_blocked (phishing)": {
+            "only_first": 3,
+            "only_second": 2,
+            "p_value": 1.0
+          },
+          "verdict_agreement": 0.9691
+        }
+      },
+      "reaches_d": {
+        "D_alone": {
+          "n_pages_both_answered": 570,
+          "phishing_missed (safe)": {
+            "only_first": 2,
+            "only_second": 6,
+            "p_value": 0.2891
+          },
+          "phishing_not_flagged_phishing": {
+            "only_first": 7,
+            "only_second": 8,
+            "p_value": 1.0
+          },
+          "clean_blocked (phishing)": {
+            "only_first": 2,
+            "only_second": 1,
+            "p_value": 1.0
+          },
+          "verdict_agreement": 0.9614
+        },
+        "D_with_C_override": {
+          "n_pages_both_answered": 570,
+          "phishing_missed (safe)": {
+            "only_first": 0,
+            "only_second": 1,
+            "p_value": 1.0
+          },
+          "phishing_not_flagged_phishing": {
+            "only_first": 7,
+            "only_second": 8,
+            "p_value": 1.0
+          },
+          "clean_blocked (phishing)": {
+            "only_first": 2,
+            "only_second": 1,
+            "p_value": 1.0
+          },
+          "verdict_agreement": 0.9684
+        }
+      },
+      "missed_by_abc": {
+        "D_alone": {
+          "n_pages_both_answered": 25,
+          "phishing_missed (safe)": {
+            "only_first": 0,
+            "only_second": 0,
+            "p_value": 1.0
+          },
+          "phishing_not_flagged_phishing": {
+            "only_first": 0,
+            "only_second": 0,
+            "p_value": 1.0
+          },
+          "clean_blocked (phishing)": {
+            "only_first": 0,
+            "only_second": 0,
+            "p_value": 1.0
+          },
+          "verdict_agreement": 1.0
+        },
+        "D_with_C_override": {
+          "n_pages_both_answered": 25,
+          "phishing_missed (safe)": {
+            "only_first": 0,
+            "only_second": 0,
+            "p_value": 1.0
+          },
+          "phishing_not_flagged_phishing": {
+            "only_first": 0,
+            "only_second": 0,
+            "p_value": 1.0
+          },
+          "clean_blocked (phishing)": {
+            "only_first": 0,
+            "only_second": 0,
+            "p_value": 1.0
+          },
+          "verdict_agreement": 1.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,1063 @@
+{
+  "trained_at": "2026-10-23T08:32:40.323489+00:00",
+  "dl_arch": "bilstm",
+  "ml": "xgboost",
+  "host_lookups": "none",
+  "architecture": "stacking: 2 cross-fitted bilstm models (dl_a.pt, dl_b.pt) -> dl_score feature of the xgboost lexical and host branches",
+  "target_recall_on_verified_val": 0.998,
+  "threshold_lexical": 0.03276914730668068,
+  "threshold_host": 0.018160494044423103,
+  "thresholds_by_val_recall": {
+    "lexical": {
+      "0.99": 0.08286122232675552,
+      "0.995": 0.056739091873168945,
+      "0.996": 0.050822317600250244,
+      "0.997": 0.043832454830408096,
+      "0.998": 0.03276914730668068,
+      "0.999": 0.007975607179105282,
+      "1.0": 0.0009096317808143795
+    },
+    "host": {
+      "0.99": 0.19410733878612518,
+      "0.995": 0.07418003678321838,
+      "0.996": 0.04548445716500282,
+      "0.997": 0.03165614977478981,
+      "0.998": 0.018160494044423103,
+      "0.999": 0.0008806426776573062,
+      "1.0": 0.00023009501455817372
+    }
+  },
+  "segment_thresholds": {
+    "host_other_bare": 0.008007723838090897,
+    "host_other_path": 0.0077202501706779,
+    "host_ranked_bare": 0.0035773878917098045,
+    "host_ranked_path": 0.006759662181138992,
+    "host_ranked_sub_bare": 0.03448328748345375,
+    "host_top100k_bare": 0.006618915591388941,
+    "host_top100k_path": 0.0008481789845973253,
+    "host_top10k_bare": 0.5,
+    "host_top10k_path": 0.0024776975624263287
+  },
+  "segment_miss_cost_val": 19.0,
+  "segment_min_clean_recognized_val": 0.5,
+  "data": {
+    "train": 372937,
+    "val": 78984,
+    "test": 81225,
+    "dropped_noisy": 1762,
+    "host_branch_train_rows": 372937,
+    "host_data": {
+      "train": {
+        "live": 372937,
+        "live_and_complete": 372937
+      },
+      "val": {
+        "live": 78984,
+        "live_and_complete": 78984
+      },
+      "test": {
+        "live": 81225,
+        "live_and_complete": 81225
+      }
+    }
+  },
+  "train_seconds": {
+    "dl": 77,
+    "lexical": 13,
+    "host": 21
+  },
+  "dl_training": {
+    "a": "loaded",
+    "b": "loaded"
+  },
+  "results": {
+    "dl_only": {
+      "n_test": 81225,
+      "test_roc_auc": 0.97193,
+      "test_pr_auc": 0.97537,
+      "operating_points": {
+        "val_recall_0.99": {
+          "test_verified": {
+            "threshold": 0.057275,
+            "recall": 0.9863,
+            "fpr_clean_sent_to_llm": 0.48698,
+            "clean_recognized": 0.51302,
+            "precision": 0.20943,
+            "TP": 5473,
+            "FN": 76,
+            "FP": 20660,
+            "TN": 21765
+          },
+          "test": {
+            "threshold": 0.057275,
+            "recall": 0.98964,
+            "fpr_clean_sent_to_llm": 0.48698,
+            "clean_recognized": 0.51302,
+            "precision": 0.65017,
+            "TP": 38398,
+            "FN": 402,
+            "FP": 20660,
+            "TN": 21765
+          }
+        },
+        "val_recall_0.995": {
+          "test_verified": {
+            "threshold": 0.029393,
+            "recall": 0.99225,
+            "fpr_clean_sent_to_llm": 0.58543,
+            "clean_recognized": 0.41457,
+            "precision": 0.18146,
+            "TP": 5506,
+            "FN": 43,
+            "FP": 24837,
+            "TN": 17588
+          },
+          "test": {
+            "threshold": 0.029393,
+            "recall": 0.9951,
+            "fpr_clean_sent_to_llm": 0.58543,
+            "clean_recognized": 0.41457,
+            "precision": 0.60854,
+            "TP": 38610,
+            "FN": 190,
+            "FP": 24837,
+            "TN": 17588
+          }
+        },
+        "val_recall_0.996": {
+          "test_verified": {
+            "threshold": 0.018877,
+            "recall": 0.99387,
+            "fpr_clean_sent_to_llm": 0.62704,
+            "clean_recognized": 0.37296,
+            "precision": 0.17172,
+            "TP": 5515,
+            "FN": 34,
+            "FP": 26602,
+            "TN": 15823
+          },
+          "test": {
+            "threshold": 0.018877,
+            "recall": 0.9967,
+            "fpr_clean_sent_to_llm": 0.62704,
+            "clean_recognized": 0.37296,
+            "precision": 0.59246,
+            "TP": 38672,
+            "FN": 128,
+            "FP": 26602,
+            "TN": 15823
+          }
+        },
+        "val_recall_0.997": {
+          "test_verified": {
+            "threshold": 0.011981,
+            "recall": 0.99477,
+            "fpr_clean_sent_to_llm": 0.65773,
+            "clean_recognized": 0.34227,
+            "precision": 0.16515,
+            "TP": 5520,
+            "FN": 29,
+            "FP": 27904,
+            "TN": 14521
+          },
+          "test": {
+            "threshold": 0.011981,
+            "recall": 0.9974,
+            "fpr_clean_sent_to_llm": 0.65773,
+            "clean_recognized": 0.34227,
+            "precision": 0.58104,
+            "TP": 38699,
+            "FN": 101,
+            "FP": 27904,
+            "TN": 14521
+          }
+        },
+        "val_recall_0.998": {
+          "test_verified": {
+            "threshold": 0.006694,
+            "recall": 0.99604,
+            "fpr_clean_sent_to_llm": 0.69318,
+            "clean_recognized": 0.30682,
+            "precision": 0.15821,
+            "TP": 5527,
+            "FN": 22,
+            "FP": 29408,
+            "TN": 13017
+          },
+          "test": {
+            "threshold": 0.006694,
+            "recall": 0.99814,
+            "fpr_clean_sent_to_llm": 0.69318,
+            "clean_recognized": 0.30682,
+            "precision": 0.56839,
+            "TP": 38728,
+            "FN": 72,
+            "FP": 29408,
+            "TN": 13017
+          }
+        },
+        "val_recall_0.999": {
+          "test_verified": {
+            "threshold": 0.001061,
+            "recall": 0.99874,
+            "fpr_clean_sent_to_llm": 0.81282,
+            "clean_recognized": 0.18718,
+            "precision": 0.13846,
+            "TP": 5542,
+            "FN": 7,
+            "FP": 34484,
+            "TN": 7941
+          },
+          "test": {
+            "threshold": 0.001061,
+            "recall": 0.99938,
+            "fpr_clean_sent_to_llm": 0.81282,
+            "clean_recognized": 0.18718,
+            "precision": 0.52929,
+            "TP": 38776,
+            "FN": 24,
+            "FP": 34484,
+            "TN": 7941
+          }
+        },
+        "val_recall_1.0": {
+          "test_verified": {
+            "threshold": 0.000123,
+            "recall": 1.0,
+            "fpr_clean_sent_to_llm": 0.94055,
+            "clean_recognized": 0.05945,
+            "precision": 0.12208,
+            "TP": 5549,
+            "FN": 0,
+            "FP": 39903,
+            "TN": 2522
+          },
+          "test": {
+            "threshold": 0.000123,
+            "recall": 1.0,
+            "fpr_clean_sent_to_llm": 0.94055,
+            "clean_recognized": 0.05945,
+            "precision": 0.49299,
+            "TP": 38800,
+            "FN": 0,
+            "FP": 39903,
+            "TN": 2522
+          }
+        }
+      }
+    },
+    "lexical_branch": {
+      "n_test": 81225,
+      "test_roc_auc": 0.97348,
+      "test_pr_auc": 0.97688,
+      "operating_points": {
+        "val_recall_0.99": {
+          "test_verified": {
+            "threshold": 0.082861,
+            "recall": 0.98702,
+            "fpr_clean_sent_to_llm": 0.44985,
+            "clean_recognized": 0.55015,
+            "precision": 0.22299,
+            "TP": 5477,
+            "FN": 72,
+            "FP": 19085,
+            "TN": 23340
+          },
+          "test": {
+            "threshold": 0.082861,
+            "recall": 0.98722,
+            "fpr_clean_sent_to_llm": 0.44985,
+            "clean_recognized": 0.55015,
+            "precision": 0.66744,
+            "TP": 38304,
+            "FN": 496,
+            "FP": 19085,
+            "TN": 23340
+          }
+        },
+        "val_recall_0.995": {
+          "test_verified": {
+            "threshold": 0.056739,
+            "recall": 0.99153,
+            "fpr_clean_sent_to_llm": 0.5246,
+            "clean_recognized": 0.4754,
+            "precision": 0.19821,
+            "TP": 5502,
+            "FN": 47,
+            "FP": 22256,
+            "TN": 20169
+          },
+          "test": {
+            "threshold": 0.056739,
+            "recall": 0.99302,
+            "fpr_clean_sent_to_llm": 0.5246,
+            "clean_recognized": 0.4754,
+            "precision": 0.63386,
+            "TP": 38529,
+            "FN": 271,
+            "FP": 22256,
+            "TN": 20169
+          }
+        },
+        "val_recall_0.996": {
+          "test_verified": {
+            "threshold": 0.050822,
+            "recall": 0.99225,
+            "fpr_clean_sent_to_llm": 0.54755,
+            "clean_recognized": 0.45245,
+            "precision": 0.19161,
+            "TP": 5506,
+            "FN": 43,
+            "FP": 23230,
+            "TN": 19195
+          },
+          "test": {
+            "threshold": 0.050822,
+            "recall": 0.99387,
+            "fpr_clean_sent_to_llm": 0.54755,
+            "clean_recognized": 0.45245,
+            "precision": 0.62406,
+            "TP": 38562,
+            "FN": 238,
+            "FP": 23230,
+            "TN": 19195
+          }
+        },
+        "val_recall_0.997": {
+          "test_verified": {
+            "threshold": 0.043832,
+            "recall": 0.99333,
+            "fpr_clean_sent_to_llm": 0.5807,
+            "clean_recognized": 0.4193,
+            "precision": 0.18283,
+            "TP": 5512,
+            "FN": 37,
+            "FP": 24636,
+            "TN": 17789
+          },
+          "test": {
+            "threshold": 0.043832,
+            "recall": 0.99536,
+            "fpr_clean_sent_to_llm": 0.5807,
+            "clean_recognized": 0.4193,
+            "precision": 0.61053,
+            "TP": 38620,
+            "FN": 180,
+            "FP": 24636,
+            "TN": 17789
+          }
+        },
+        "val_recall_0.998": {
+          "test_verified": {
+            "threshold": 0.032769,
+            "recall": 0.99441,
+            "fpr_clean_sent_to_llm": 0.62826,
+            "clean_recognized": 0.37174,
+            "precision": 0.17152,
+            "TP": 5518,
+            "FN": 31,
+            "FP": 26654,
+            "TN": 15771
+          },
+          "test": {
+            "threshold": 0.032769,
+            "recall": 0.99688,
+            "fpr_clean_sent_to_llm": 0.62826,
+            "clean_recognized": 0.37174,
+            "precision": 0.59203,
+            "TP": 38679,
+            "FN": 121,
+            "FP": 26654,
+            "TN": 15771
+          }
+        },
+        "val_recall_0.999": {
+          "test_verified": {
+            "threshold": 0.007976,
+            "recall": 0.99838,
+            "fpr_clean_sent_to_llm": 0.75927,
+            "clean_recognized": 0.24073,
+            "precision": 0.14675,
+            "TP": 5540,
+            "FN": 9,
+            "FP": 32212,
+            "TN": 10213
+          },
+          "test": {
+            "threshold": 0.007976,
+            "recall": 0.9992,
+            "fpr_clean_sent_to_llm": 0.75927,
+            "clean_recognized": 0.24073,
+            "precision": 0.54619,
+            "TP": 38769,
+            "FN": 31,
+            "FP": 32212,
+            "TN": 10213
+          }
+        },
+        "val_recall_1.0": {
+          "test_verified": {
+            "threshold": 0.00091,
+            "recall": 0.99982,
+            "fpr_clean_sent_to_llm": 0.91262,
+            "clean_recognized": 0.08738,
+            "precision": 0.12533,
+            "TP": 5548,
+            "FN": 1,
+            "FP": 38718,
+            "TN": 3707
+          },
+          "test": {
+            "threshold": 0.00091,
+            "recall": 0.99992,
+            "fpr_clean_sent_to_llm": 0.91262,
+            "clean_recognized": 0.08738,
+            "precision": 0.50051,
+            "TP": 38797,
+            "FN": 3,
+            "FP": 38718,
+            "TN": 3707
+          }
+        }
+      }
+    },
+    "host_branch_live": {
+      "n_test": 81225,
+      "test_roc_auc": 0.98938,
+      "test_pr_auc": 0.98987,
+      "operating_points": {
+        "val_recall_0.99": {
+          "test_verified": {
+            "threshold": 0.194107,
+            "recall": 0.99009,
+            "fpr_clean_sent_to_llm": 0.15246,
+            "clean_recognized": 0.84754,
+            "precision": 0.45929,
+            "TP": 5494,
+            "FN": 55,
+            "FP": 6468,
+            "TN": 35957
+          },
+          "test": {
+            "threshold": 0.194107,
+            "recall": 0.97394,
+            "fpr_clean_sent_to_llm": 0.15246,
+            "clean_recognized": 0.84754,
+            "precision": 0.85385,
+            "TP": 37789,
+            "FN": 1011,
+            "FP": 6468,
+            "TN": 35957
+          }
+        },
+        "val_recall_0.995": {
+          "test_verified": {
+            "threshold": 0.07418,
+            "recall": 0.99477,
+            "fpr_clean_sent_to_llm": 0.28396,
+            "clean_recognized": 0.71604,
+            "precision": 0.31423,
+            "TP": 5520,
+            "FN": 29,
+            "FP": 12047,
+            "TN": 30378
+          },
+          "test": {
+            "threshold": 0.07418,
+            "recall": 0.99513,
+            "fpr_clean_sent_to_llm": 0.28396,
+            "clean_recognized": 0.71604,
+            "precision": 0.76219,
+            "TP": 38611,
+            "FN": 189,
+            "FP": 12047,
+            "TN": 30378
+          }
+        },
+        "val_recall_0.996": {
+          "test_verified": {
+            "threshold": 0.045484,
+            "recall": 0.99622,
+            "fpr_clean_sent_to_llm": 0.32469,
+            "clean_recognized": 0.67531,
+            "precision": 0.28638,
+            "TP": 5528,
+            "FN": 21,
+            "FP": 13775,
+            "TN": 28650
+          },
+          "test": {
+            "threshold": 0.045484,
+            "recall": 0.99758,
+            "fpr_clean_sent_to_llm": 0.32469,
+            "clean_recognized": 0.67531,
+            "precision": 0.73752,
+            "TP": 38706,
+            "FN": 94,
+            "FP": 13775,
+            "TN": 28650
+          }
+        },
+        "val_recall_0.997": {
+          "test_verified": {
+            "threshold": 0.031656,
+            "recall": 0.9973,
+            "fpr_clean_sent_to_llm": 0.33933,
+            "clean_recognized": 0.66067,
+            "precision": 0.27767,
+            "TP": 5534,
+            "FN": 15,
+            "FP": 14396,
+            "TN": 28029
+          },
+          "test": {
+            "threshold": 0.031656,
+            "recall": 0.99835,
+            "fpr_clean_sent_to_llm": 0.33933,
+            "clean_recognized": 0.66067,
+            "precision": 0.72905,
+            "TP": 38736,
+            "FN": 64,
+            "FP": 14396,
+            "TN": 28029
+          }
+        },
+        "val_recall_0.998": {
+          "test_verified": {
+            "threshold": 0.01816,
+            "recall": 0.99802,
+            "fpr_clean_sent_to_llm": 0.35663,
+            "clean_recognized": 0.64337,
+            "precision": 0.26795,
+            "TP": 5538,
+            "FN": 11,
+            "FP": 15130,
+            "TN": 27295
+          },
+          "test": {
+            "threshold": 0.01816,
+            "recall": 0.99887,
+            "fpr_clean_sent_to_llm": 0.35663,
+            "clean_recognized": 0.64337,
+            "precision": 0.71922,
+            "TP": 38756,
+            "FN": 44,
+            "FP": 15130,
+            "TN": 27295
+          }
+        },
+        "val_recall_0.999": {
+          "test_verified": {
+            "threshold": 0.000881,
+            "recall": 0.99946,
+            "fpr_clean_sent_to_llm": 0.65091,
+            "clean_recognized": 0.34909,
+            "precision": 0.16724,
+            "TP": 5546,
+            "FN": 3,
+            "FP": 27615,
+            "TN": 14810
+          },
+          "test": {
+            "threshold": 0.000881,
+            "recall": 0.9999,
+            "fpr_clean_sent_to_llm": 0.65091,
+            "clean_recognized": 0.34909,
+            "precision": 0.58418,
+            "TP": 38796,
+            "FN": 4,
+            "FP": 27615,
+            "TN": 14810
+          }
+        },
+        "val_recall_1.0": {
+          "test_verified": {
+            "threshold": 0.00023,
+            "recall": 1.0,
+            "fpr_clean_sent_to_llm": 0.82581,
+            "clean_recognized": 0.17419,
+            "precision": 0.13673,
+            "TP": 5549,
+            "FN": 0,
+            "FP": 35035,
+            "TN": 7390
+          },
+          "test": {
+            "threshold": 0.00023,
+            "recall": 1.0,
+            "fpr_clean_sent_to_llm": 0.82581,
+            "clean_recognized": 0.17419,
+            "precision": 0.5255,
+            "TP": 38800,
+            "FN": 0,
+            "FP": 35035,
+            "TN": 7390
+          }
+        }
+      }
+    },
+    "lexical_branch_live": {
+      "n_test": 81225,
+      "test_roc_auc": 0.97348,
+      "test_pr_auc": 0.97688,
+      "operating_points": {
+        "val_recall_0.99": {
+          "test_verified": {
+            "threshold": 0.082861,
+            "recall": 0.98702,
+            "fpr_clean_sent_to_llm": 0.44985,
+            "clean_recognized": 0.55015,
+            "precision": 0.22299,
+            "TP": 5477,
+            "FN": 72,
+            "FP": 19085,
+            "TN": 23340
+          },
+          "test": {
+            "threshold": 0.082861,
+            "recall": 0.98722,
+            "fpr_clean_sent_to_llm": 0.44985,
+            "clean_recognized": 0.55015,
+            "precision": 0.66744,
+            "TP": 38304,
+            "FN": 496,
+            "FP": 19085,
+            "TN": 23340
+          }
+        },
+        "val_recall_0.995": {
+          "test_verified": {
+            "threshold": 0.056739,
+            "recall": 0.99153,
+            "fpr_clean_sent_to_llm": 0.5246,
+            "clean_recognized": 0.4754,
+            "precision": 0.19821,
+            "TP": 5502,
+            "FN": 47,
+            "FP": 22256,
+            "TN": 20169
+          },
+          "test": {
+            "threshold": 0.056739,
+            "recall": 0.99302,
+            "fpr_clean_sent_to_llm": 0.5246,
+            "clean_recognized": 0.4754,
+            "precision": 0.63386,
+            "TP": 38529,
+            "FN": 271,
+            "FP": 22256,
+            "TN": 20169
+          }
+        },
+        "val_recall_0.996": {
+          "test_verified": {
+            "threshold": 0.050822,
+            "recall": 0.99225,
+            "fpr_clean_sent_to_llm": 0.54755,
+            "clean_recognized": 0.45245,
+            "precision": 0.19161,
+            "TP": 5506,
+            "FN": 43,
+            "FP": 23230,
+            "TN": 19195
+          },
+          "test": {
+            "threshold": 0.050822,
+            "recall": 0.99387,
+            "fpr_clean_sent_to_llm": 0.54755,
+            "clean_recognized": 0.45245,
+            "precision": 0.62406,
+            "TP": 38562,
+            "FN": 238,
+            "FP": 23230,
+            "TN": 19195
+          }
+        },
+        "val_recall_0.997": {
+          "test_verified": {
+            "threshold": 0.043832,
+            "recall": 0.99333,
+            "fpr_clean_sent_to_llm": 0.5807,
+            "clean_recognized": 0.4193,
+            "precision": 0.18283,
+            "TP": 5512,
+            "FN": 37,
+            "FP": 24636,
+            "TN": 17789
+          },
+          "test": {
+            "threshold": 0.043832,
+            "recall": 0.99536,
+            "fpr_clean_sent_to_llm": 0.5807,
+            "clean_recognized": 0.4193,
+            "precision": 0.61053,
+            "TP": 38620,
+            "FN": 180,
+            "FP": 24636,
+            "TN": 17789
+          }
+        },
+        "val_recall_0.998": {
+          "test_verified": {
+            "threshold": 0.032769,
+            "recall": 0.99441,
+            "fpr_clean_sent_to_llm": 0.62826,
+            "clean_recognized": 0.37174,
+            "precision": 0.17152,
+            "TP": 5518,
+            "FN": 31,
+            "FP": 26654,
+            "TN": 15771
+          },
+          "test": {
+            "threshold": 0.032769,
+            "recall": 0.99688,
+            "fpr_clean_sent_to_llm": 0.62826,
+            "clean_recognized": 0.37174,
+            "precision": 0.59203,
+            "TP": 38679,
+            "FN": 121,
+            "FP": 26654,
+            "TN": 15771
+          }
+        },
+        "val_recall_0.999": {
+          "test_verified": {
+            "threshold": 0.007976,
+            "recall": 0.99838,
+            "fpr_clean_sent_to_llm": 0.75927,
+            "clean_recognized": 0.24073,
+            "precision": 0.14675,
+            "TP": 5540,
+            "FN": 9,
+            "FP": 32212,
+            "TN": 10213
+          },
+          "test": {
+            "threshold": 0.007976,
+            "recall": 0.9992,
+            "fpr_clean_sent_to_llm": 0.75927,
+            "clean_recognized": 0.24073,
+            "precision": 0.54619,
+            "TP": 38769,
+            "FN": 31,
+            "FP": 32212,
+            "TN": 10213
+          }
+        },
+        "val_recall_1.0": {
+          "test_verified": {
+            "threshold": 0.00091,
+            "recall": 0.99982,
+            "fpr_clean_sent_to_llm": 0.91262,
+            "clean_recognized": 0.08738,
+            "precision": 0.12533,
+            "TP": 5548,
+            "FN": 1,
+            "FP": 38718,
+            "TN": 3707
+          },
+          "test": {
+            "threshold": 0.00091,
+            "recall": 0.99992,
+            "fpr_clean_sent_to_llm": 0.91262,
+            "clean_recognized": 0.08738,
+            "precision": 0.50051,
+            "TP": 38797,
+            "FN": 3,
+            "FP": 38718,
+            "TN": 3707
+          }
+        }
+      }
+    }
+  },
+  "routed_system_test": {
+    "segment_thresholds_val": {
+      "n": 78984,
+      "phishing_missed": 13,
+      "recall": 0.99966,
+      "clean_recognized": 0.51983
+    },
+    "single_threshold": {
+      "all": {
+        "n": 81225,
+        "phishing_missed": 44,
+        "recall": 0.99887,
+        "clean_recognized": 0.64337
+      },
+      "verified": {
+        "n": 47974,
+        "phishing_missed": 11,
+        "recall": 0.99802,
+        "clean_recognized": 0.64337
+      }
+    },
+    "segment_thresholds": {
+      "all": {
+        "n": 81225,
+        "phishing_missed": 12,
+        "recall": 0.99969,
+        "clean_recognized": 0.52622
+      },
+      "verified": {
+        "n": 47974,
+        "phishing_missed": 3,
+        "recall": 0.99946,
+        "clean_recognized": 0.52622
+      },
+      "by_segment": {
+        "host_other_bare": {
+          "n": 30656,
+          "phishing_missed": 0,
+          "recall": 1.0,
+          "clean_recognized": 0.01
+        },
+        "host_other_path": {
+          "n": 21771,
+          "phishing_missed": 0,
+          "recall": 1.0,
+          "clean_recognized": 0.00576
+        },
+        "host_ranked_bare": {
+          "n": 6987,
+          "phishing_missed": 1,
+          "recall": 0.97368,
+          "clean_recognized": 0.57217
+        },
+        "host_ranked_path": {
+          "n": 14192,
+          "phishing_missed": 4,
+          "recall": 0.98639,
+          "clean_recognized": 0.93229
+        },
+        "host_ranked_sub_bare": {
+          "n": 529,
+          "phishing_missed": 3,
+          "recall": 0.97656,
+          "clean_recognized": 0.78304
+        },
+        "host_top100k_bare": {
+          "n": 1844,
+          "phishing_missed": 1,
+          "recall": 0.75,
+          "clean_recognized": 0.875
+        },
+        "host_top100k_path": {
+          "n": 3705,
+          "phishing_missed": 1,
+          "recall": 0.99342,
+          "clean_recognized": 0.59471
+        },
+        "host_top10k_bare": {
+          "n": 311,
+          "phishing_missed": 0,
+          "recall": 0.0,
+          "clean_recognized": 1.0
+        },
+        "host_top10k_path": {
+          "n": 1230,
+          "phishing_missed": 2,
+          "recall": 0.97403,
+          "clean_recognized": 0.78317
+        }
+      }
+    }
+  },
+  "test_missed_phishing_examples": [
+    {
+      "url": "http://www.litespeedtech.com/products/litespeed-web-server",
+      "source": "phishtank",
+      "segment": "host_top100k_path",
+      "score": 0.00036166675272397697
+    },
+    {
+      "url": "https://eco.sapo.pt/2025/11/17/hoje-nas-noticias-novobanco-vistos-gold-e-outsourcing/",
+      "source": "phishtank",
+      "segment": "host_top10k_path",
+      "score": 0.00036871578777208924
+    },
+    {
+      "url": "https://www.livralivro.com.br/livro/curso-pratico-de-matematica/743119.html",
+      "source": "phishing_database",
+      "segment": "host_ranked_path",
+      "score": 0.0005155624239705503
+    },
+    {
+      "url": "https://rpp.pe/noticias/prestamos",
+      "source": "phishtank",
+      "segment": "host_top10k_path",
+      "score": 0.0006724095437675714
+    },
+    {
+      "url": "https://htbilisim.com/boss",
+      "source": "phishing_database",
+      "segment": "host_ranked_path",
+      "score": 0.001588268205523491
+    },
+    {
+      "url": "http://www.medianewsonline.com",
+      "source": "phiusiil",
+      "segment": "host_ranked_bare",
+      "score": 0.001704210415482521
+    },
+    {
+      "url": "https://c8ke.com/btankersiey_IDj",
+      "source": "phishing_database",
+      "segment": "host_ranked_path",
+      "score": 0.0033675662707537413
+    },
+    {
+      "url": "https://www.hospitalrecruiting.com/wle/login",
+      "source": "phishing_database",
+      "segment": "host_ranked_path",
+      "score": 0.003482719184830785
+    },
+    {
+      "url": "http://www.almostmy.com",
+      "source": "phiusiil",
+      "segment": "host_top100k_bare",
+      "score": 0.005043370183557272
+    },
+    {
+      "url": "http://www.mine.zpool.ca",
+      "source": "phiusiil",
+      "segment": "host_ranked_sub_bare",
+      "score": 0.01044407021254301
+    },
+    {
+      "url": "http://www.med.siam.edu",
+      "source": "phiusiil",
+      "segment": "host_ranked_sub_bare",
+      "score": 0.012654762715101242
+    },
+    {
+      "url": "http://www.oakdragon.atw.hu",
+      "source": "phiusiil",
+      "segment": "host_ranked_sub_bare",
+      "score": 0.01724099926650524
+    }
+  ],
+  "top_features_host_branch": [
+    [
+      "in_tranco",
+      0.49247121810913086
+    ],
+    [
+      "dl_score",
+      0.18870848417282104
+    ],
+    [
+      "tranco_log_rank",
+      0.06883345544338226
+    ],
+    [
+      "n_subdomain_labels",
+      0.051761846989393234
+    ],
+    [
+      "path_len",
+      0.03530771657824516
+    ],
+    [
+      "tld_top",
+      0.015119749121367931
+    ],
+    [
+      "tld_org",
+      0.007457108236849308
+    ],
+    [
+      "is_free_hosting",
+      0.0067135957069695
+    ],
+    [
+      "n_host_hyphens",
+      0.005990388337522745
+    ],
+    [
+      "tld_xyz",
+      0.005702082999050617
+    ],
+    [
+      "n_path_segments",
+      0.00546679412946105
+    ],
+    [
+      "n_sensitive_words",
+      0.0052209096029400826
+    ],
+    [
+      "n_host_dots",
+      0.005074190907180309
+    ],
+    [
+      "url_len",
+      0.004920394625514746
+    ],
+    [
+      "domain_has_digit",
+      0.0046218507923185825
+    ],
+    [
+      "n_embedded_urls",
+      0.004319701809436083
+    ],
+    [
+      "digit_ratio",
+      0.0038502407260239124
+    ],
+    [
+      "tld_de",
+      0.003468685783445835
+    ],
+    [
+      "n_hyphen",
+      0.0029735073912888765
+    ],
+    [
+      "n_host_digits",
+      0.0027830617036670446
+    ],
+    [
+      "has_file_ext",
+      0.0026593629736453295
+    ],
+    [
+      "tld_ca",
+      0.0026001702062785625
+    ],
+    [
+      "tld_ru",
+      0.0024680683854967356
+    ],
+    [
+      "host_len",
+      0.002460293471813202
+    ],
+    [
+      "tld_dev",
+      0.002438131719827652
+    ],
+    [
+      "tld_cn",
+      0.0023909250739961863
+    ],
+    [
+      "has_at",
+      0.00230595376342535
+    ],
+    [
+      "tld_com",
+      0.002033175900578499
+    ],
+    [
+      "tld_nl",
+      0.0020311749540269375
+    ],
+    [
+      "tld_in",
+      0.0019147457787767053
+    ]
+  ]
+}

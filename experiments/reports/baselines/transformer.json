@@ -1,0 +1,118 @@
+{
+  "model": "transformer",
+  "time": "2026-10-23T03:40:44.235679+00:00",
+  "rule": "threshold = lowest score recognising >= 50% of val clean",
+  "threshold": 0.09818153083324434,
+  "val": {
+    "phishing": 38386,
+    "phishing_missed": 1051,
+    "miss_rate": 0.02738,
+    "clean": 40598,
+    "clean_recognized": 0.49998
+  },
+  "train_seconds": 1369.4,
+  "device": "cuda",
+  "epochs": [
+    {
+      "epoch": 1,
+      "val_auc": 0.91105,
+      "seconds": 171
+    },
+    {
+      "epoch": 2,
+      "val_auc": 0.92404,
+      "seconds": 171
+    },
+    {
+      "epoch": 3,
+      "val_auc": 0.93301,
+      "seconds": 171
+    },
+    {
+      "epoch": 4,
+      "val_auc": 0.93711,
+      "seconds": 171
+    },
+    {
+      "epoch": 5,
+      "val_auc": 0.94007,
+      "seconds": 170
+    },
+    {
+      "epoch": 6,
+      "val_auc": 0.94249,
+      "seconds": 170
+    },
+    {
+      "epoch": 7,
+      "val_auc": 0.94408,
+      "seconds": 171
+    },
+    {
+      "epoch": 8,
+      "val_auc": 0.94592,
+      "seconds": 171
+    }
+  ],
+  "parameters": 85953,
+  "test": {
+    "roc_auc": 0.94722,
+    "pr_auc": 0.9542,
+    "alone": {
+      "phishing": 38800,
+      "phishing_missed": 1075,
+      "miss_rate": 0.02771,
+      "clean": 42425,
+      "clean_recognized": 0.50466,
+      "verified_phishing": 5549,
+      "verified_missed": 134,
+      "verified_miss_rate": 0.02415
+    },
+    "with_B": {
+      "phishing": 38800,
+      "phishing_missed": 1050,
+      "miss_rate": 0.02706,
+      "clean": 42425,
+      "clean_recognized": 0.5031,
+      "verified_phishing": 5549,
+      "verified_missed": 132,
+      "verified_miss_rate": 0.02379
+    }
+  },
+  "phreshphish": {
+    "roc_auc": 0.91553,
+    "pr_auc": 0.9067,
+    "alone": {
+      "phishing": 9991,
+      "phishing_missed": 368,
+      "miss_rate": 0.03683,
+      "clean": 10003,
+      "clean_recognized": 0.61522
+    },
+    "with_B": {
+      "phishing": 9991,
+      "phishing_missed": 317,
+      "miss_rate": 0.03173,
+      "clean": 10003,
+      "clean_recognized": 0.61332
+    }
+  },
+  "vi": {
+    "roc_auc": 0.82543,
+    "pr_auc": 0.86984,
+    "alone": {
+      "phishing": 2681,
+      "phishing_missed": 1077,
+      "miss_rate": 0.40172,
+      "clean": 1584,
+      "clean_recognized": 0.84912
+    },
+    "with_B": {
+      "phishing": 2681,
+      "phishing_missed": 1062,
+      "miss_rate": 0.39612,
+      "clean": 1584,
+      "clean_recognized": 0.84785
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "total_usd": 8.625658,
+  "calls": 60680,
+  "by_model": {
+    "text-embedding-3-small": {
+      "calls": 8043,
+      "input_tokens": 1371742,
+      "output_tokens": 0,
+      "usd": 0.0272
+    },
+    "gpt-6-luna": {
+      "calls": 36468,
+      "input_tokens": 33381732,
+      "output_tokens": 3536181,
+      "usd": 5.106249
+    },
+    "claude-haiku-5-5": {
+      "calls": 16169,
+      "input_tokens": 18924124,
+      "output_tokens": 3199411,
+      "usd": 3.492176
+    }
+  },
+  "by_provider": {
+    "openai": {
+      "calls": 44511,
+      "usd": 5.133477
+    },
+    "anthropic": {
+      "calls": 16169,
+      "usd": 3.492176
+    }
+  }
+}

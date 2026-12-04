@@ -1,0 +1,17 @@
+# Only src/ (code + model weights in src/url_classifier/weights/), dataset/brands/ and the requirements go into the image;
+# data/ and .env are mounted at run time
+.git
+.env
+data/
+dataset/
+!dataset/brands/
+notebooks/
+docs/
+experiments/
+**/__pycache__/
+.pytest_cache/
+.markdown-collab/
+UI/
+# macOS metadata (AppleDouble ._* files appear on exFAT drives)
+**/._*
+**/.DS_Store

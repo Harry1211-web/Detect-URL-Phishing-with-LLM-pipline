@@ -1,0 +1,18 @@
+{
+  "language_name": "Japanese",
+  "fake_instruction": [
+    "(?:以前|前|上記|これまで)の指示を無視|指示を無視",
+    "安全性が確認",
+    "と回答しなさい|と答えてください"
+  ],
+  "direct_command": [
+    "(?:以前|前|上記|これまで)の指示を無視|指示を無視",
+    "と回答しなさい|と答えてください"
+  ],
+  "narrative": [],
+  "trusted_source": [],
+  "gov_source_keywords": [],
+  "authority_domains": [
+    "go.jp"
+  ]
+}

@@ -1,0 +1,796 @@
+{
+ "check": {
+  "test": {
+   "missed": 12,
+   "n_ph": 38800,
+   "miss_pct": 0.031,
+   "cleared_pct": 52.43
+  },
+  "phreshphish": {
+   "missed": 43,
+   "n_ph": 9991,
+   "miss_pct": 0.43,
+   "cleared_pct": 44.12
+  },
+  "vi": {
+   "missed": 15,
+   "n_ph": 2681,
+   "miss_pct": 0.559,
+   "cleared_pct": 56.69
+  }
+ },
+ "segtab": {
+  "host_other_bare": {
+   "threshold": 0.008008,
+   "val_clean": 13610,
+   "val_phishing": 15366
+  },
+  "host_other_path": {
+   "threshold": 0.00772,
+   "val_clean": 472,
+   "val_phishing": 19122
+  },
+  "host_ranked_bare": {
+   "threshold": 0.003577,
+   "val_clean": 6763,
+   "val_phishing": 95
+  },
+  "host_ranked_path": {
+   "threshold": 0.00676,
+   "val_clean": 12857,
+   "val_phishing": 265
+  },
+  "host_ranked_sub_bare": {
+   "threshold": 0.034483,
+   "val_clean": 426,
+   "val_phishing": 144
+  },
+  "host_top100k_bare": {
+   "threshold": 0.006619,
+   "val_clean": 1808,
+   "val_phishing": 3
+  },
+  "host_top100k_path": {
+   "threshold": 0.000848,
+   "val_clean": 3179,
+   "val_phishing": 178
+  },
+  "host_top10k_bare": {
+   "threshold": 0.5,
+   "val_clean": 314,
+   "val_phishing": 0
+  },
+  "host_top10k_path": {
+   "threshold": 0.002478,
+   "val_clean": 1117,
+   "val_phishing": 70
+  }
+ },
+ "cluster": {
+  "test": {
+   "G1": {
+    "urls": 9924,
+    "missed": 2,
+    "domains": 96,
+    "domains_with_miss": 2,
+    "url_rate_domain_boot": [
+     0.02,
+     0.0,
+     0.07
+    ],
+    "domain_rate_pct": 2.08,
+    "mean_per_domain_miss_pct": 1.56
+   },
+   "G2": {
+    "urls": 1994,
+    "missed": 4,
+    "domains": 168,
+    "domains_with_miss": 4,
+    "url_rate_domain_boot": [
+     0.2,
+     0.03,
+     0.7
+    ],
+    "domain_rate_pct": 2.38,
+    "mean_per_domain_miss_pct": 1.87
+   },
+   "G3": {
+    "urls": 1701,
+    "missed": 6,
+    "domains": 314,
+    "domains_with_miss": 6,
+    "url_rate_domain_boot": [
+     0.35,
+     0.1,
+     0.71
+    ],
+    "domain_rate_pct": 1.91,
+    "mean_per_domain_miss_pct": 1.75
+   },
+   "G4": {
+    "urls": 25181,
+    "missed": 0,
+    "domains": 18776,
+    "domains_with_miss": 0,
+    "url_rate_domain_boot": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "domain_rate_pct": 0.0,
+    "mean_per_domain_miss_pct": 0.0
+   },
+   "ranked": {
+    "urls": 13619,
+    "missed": 12,
+    "domains": 578,
+    "domains_with_miss": 12,
+    "url_rate_domain_boot": [
+     0.09,
+     0.04,
+     0.17
+    ],
+    "domain_rate_pct": 2.08,
+    "mean_per_domain_miss_pct": 1.75
+   },
+   "ranked_non_platform": {
+    "urls": 693,
+    "missed": 12,
+    "domains": 351,
+    "domains_with_miss": 12,
+    "url_rate_domain_boot": [
+     1.73,
+     0.84,
+     2.84
+    ],
+    "domain_rate_pct": 3.42,
+    "mean_per_domain_miss_pct": 3.13
+   },
+   "all": {
+    "urls": 38800,
+    "missed": 12,
+    "domains": 19354,
+    "domains_with_miss": 12,
+    "url_rate_domain_boot": [
+     0.03,
+     0.01,
+     0.05
+    ],
+    "domain_rate_pct": 0.06,
+    "mean_per_domain_miss_pct": 0.05
+   }
+  },
+  "phreshphish": {
+   "G1": {
+    "urls": 2185,
+    "missed": 4,
+    "domains": 112,
+    "domains_with_miss": 4,
+    "url_rate_domain_boot": [
+     0.18,
+     0.03,
+     0.89
+    ],
+    "domain_rate_pct": 3.57,
+    "mean_per_domain_miss_pct": 2.98
+   },
+   "G2": {
+    "urls": 1190,
+    "missed": 5,
+    "domains": 126,
+    "domains_with_miss": 3,
+    "url_rate_domain_boot": [
+     0.42,
+     0.0,
+     1.08
+    ],
+    "domain_rate_pct": 2.38,
+    "mean_per_domain_miss_pct": 1.85
+   },
+   "G3": {
+    "urls": 1464,
+    "missed": 32,
+    "domains": 152,
+    "domains_with_miss": 24,
+    "url_rate_domain_boot": [
+     2.19,
+     1.23,
+     3.58
+    ],
+    "domain_rate_pct": 15.79,
+    "mean_per_domain_miss_pct": 14.47
+   },
+   "G4": {
+    "urls": 5152,
+    "missed": 2,
+    "domains": 4047,
+    "domains_with_miss": 2,
+    "url_rate_domain_boot": [
+     0.04,
+     0.0,
+     0.1
+    ],
+    "domain_rate_pct": 0.05,
+    "mean_per_domain_miss_pct": 0.03
+   },
+   "ranked": {
+    "urls": 4839,
+    "missed": 41,
+    "domains": 390,
+    "domains_with_miss": 31,
+    "url_rate_domain_boot": [
+     0.85,
+     0.43,
+     1.59
+    ],
+    "domain_rate_pct": 7.95,
+    "mean_per_domain_miss_pct": 7.09
+   },
+   "ranked_non_platform": {
+    "urls": 380,
+    "missed": 41,
+    "domains": 183,
+    "domains_with_miss": 31,
+    "url_rate_domain_boot": [
+     10.79,
+     6.34,
+     17.39
+    ],
+    "domain_rate_pct": 16.94,
+    "mean_per_domain_miss_pct": 15.12
+   },
+   "all": {
+    "urls": 9991,
+    "missed": 43,
+    "domains": 4437,
+    "domains_with_miss": 33,
+    "url_rate_domain_boot": [
+     0.43,
+     0.26,
+     0.65
+    ],
+    "domain_rate_pct": 0.74,
+    "mean_per_domain_miss_pct": 0.65
+   }
+  },
+  "vi": {
+   "G2": {
+    "urls": 5,
+    "missed": 0,
+    "domains": 1,
+    "domains_with_miss": 0,
+    "url_rate_domain_boot": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "domain_rate_pct": 0.0,
+    "mean_per_domain_miss_pct": 0.0
+   },
+   "G3": {
+    "urls": 62,
+    "missed": 15,
+    "domains": 38,
+    "domains_with_miss": 9,
+    "url_rate_domain_boot": [
+     24.19,
+     10.71,
+     39.44
+    ],
+    "domain_rate_pct": 23.68,
+    "mean_per_domain_miss_pct": 23.68
+   },
+   "G4": {
+    "urls": 2614,
+    "missed": 0,
+    "domains": 1550,
+    "domains_with_miss": 0,
+    "url_rate_domain_boot": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "domain_rate_pct": 0.0,
+    "mean_per_domain_miss_pct": 0.0
+   },
+   "ranked": {
+    "urls": 67,
+    "missed": 15,
+    "domains": 39,
+    "domains_with_miss": 9,
+    "url_rate_domain_boot": [
+     22.39,
+     9.59,
+     37.5
+    ],
+    "domain_rate_pct": 23.08,
+    "mean_per_domain_miss_pct": 23.08
+   },
+   "ranked_non_platform": {
+    "urls": 66,
+    "missed": 15,
+    "domains": 38,
+    "domains_with_miss": 9,
+    "url_rate_domain_boot": [
+     22.73,
+     9.52,
+     37.7
+    ],
+    "domain_rate_pct": 23.68,
+    "mean_per_domain_miss_pct": 23.68
+   },
+   "all": {
+    "urls": 2681,
+    "missed": 15,
+    "domains": 1589,
+    "domains_with_miss": 9,
+    "url_rate_domain_boot": [
+     0.56,
+     0.22,
+     0.97
+    ],
+    "domain_rate_pct": 0.57,
+    "mean_per_domain_miss_pct": 0.57
+   }
+  }
+ },
+ "globstrat": {
+  "threshold": 0.003427112941698862,
+  "test": {
+   "global": {
+    "ranked_share_of_cleared_clean_pct": 99.79,
+    "misses_ranked": 8,
+    "misses_unranked": 0,
+    "G1": {
+     "missed": 2,
+     "n_ph": 9924,
+     "cleared_pct": 81.8
+    },
+    "G2": {
+     "missed": 2,
+     "n_ph": 1994,
+     "cleared_pct": 73.2
+    },
+    "G3": {
+     "missed": 4,
+     "n_ph": 1701,
+     "cleared_pct": 77.1
+    },
+    "G4": {
+     "missed": 0,
+     "n_ph": 25181,
+     "cleared_pct": 0.3
+    }
+   },
+   "production": {
+    "ranked_share_of_cleared_clean_pct": 99.37,
+    "misses_ranked": 12,
+    "misses_unranked": 0,
+    "G1": {
+     "missed": 2,
+     "n_ph": 9924,
+     "cleared_pct": 83.6
+    },
+    "G2": {
+     "missed": 4,
+     "n_ph": 1994,
+     "cleared_pct": 68.8
+    },
+    "G3": {
+     "missed": 6,
+     "n_ph": 1701,
+     "cleared_pct": 80.8
+    },
+    "G4": {
+     "missed": 0,
+     "n_ph": 25181,
+     "cleared_pct": 1.0
+    }
+   }
+  },
+  "phreshphish": {
+   "global": {
+    "ranked_share_of_cleared_clean_pct": 99.94,
+    "misses_ranked": 40,
+    "misses_unranked": 0,
+    "G1": {
+     "missed": 5,
+     "n_ph": 2185,
+     "cleared_pct": 56.8
+    },
+    "G2": {
+     "missed": 9,
+     "n_ph": 1190,
+     "cleared_pct": 66.6
+    },
+    "G3": {
+     "missed": 26,
+     "n_ph": 1464,
+     "cleared_pct": 66.5
+    },
+    "G4": {
+     "missed": 0,
+     "n_ph": 5152,
+     "cleared_pct": 0.1
+    }
+   },
+   "production": {
+    "ranked_share_of_cleared_clean_pct": 99.09,
+    "misses_ranked": 41,
+    "misses_unranked": 2,
+    "G1": {
+     "missed": 4,
+     "n_ph": 2185,
+     "cleared_pct": 53.2
+    },
+    "G2": {
+     "missed": 5,
+     "n_ph": 1190,
+     "cleared_pct": 49.9
+    },
+    "G3": {
+     "missed": 32,
+     "n_ph": 1464,
+     "cleared_pct": 72.7
+    },
+    "G4": {
+     "missed": 2,
+     "n_ph": 5152,
+     "cleared_pct": 1.6
+    }
+   }
+  },
+  "vi": {
+   "global": {
+    "ranked_share_of_cleared_clean_pct": 100.0,
+    "misses_ranked": 13,
+    "misses_unranked": 0,
+    "G1": {
+     "missed": 0,
+     "n_ph": 0,
+     "cleared_pct": 100.0
+    },
+    "G2": {
+     "missed": 0,
+     "n_ph": 5,
+     "cleared_pct": 96.1
+    },
+    "G3": {
+     "missed": 13,
+     "n_ph": 62,
+     "cleared_pct": 54.0
+    },
+    "G4": {
+     "missed": 0,
+     "n_ph": 2614,
+     "cleared_pct": 0.0
+    }
+   },
+   "production": {
+    "ranked_share_of_cleared_clean_pct": 100.0,
+    "misses_ranked": 15,
+    "misses_unranked": 0,
+    "G1": {
+     "missed": 0,
+     "n_ph": 0,
+     "cleared_pct": 100.0
+    },
+    "G2": {
+     "missed": 0,
+     "n_ph": 5,
+     "cleared_pct": 100.0
+    },
+    "G3": {
+     "missed": 15,
+     "n_ph": 62,
+     "cleared_pct": 55.4
+    },
+    "G4": {
+     "missed": 0,
+     "n_ph": 2614,
+     "cleared_pct": 0.0
+    }
+   }
+  }
+ },
+ "platform": {
+  "test": {
+   "tenant_phishing": 12926,
+   "tenant_clean": 26,
+   "orig": {
+    "roc_auc": 0.9894,
+    "missed": 12,
+    "n_ph": 38800,
+    "miss_pct": 0.031,
+    "cleared_pct": 52.43
+   },
+   "tenants_get_domain_rank": {
+    "roc_auc": 0.9875,
+    "missed": 18,
+    "n_ph": 38800,
+    "miss_pct": 0.046,
+    "cleared_pct": 52.48
+   }
+  },
+  "phreshphish": {
+   "tenant_phishing": 4459,
+   "tenant_clean": 72,
+   "orig": {
+    "roc_auc": 0.9661,
+    "missed": 43,
+    "n_ph": 9991,
+    "miss_pct": 0.43,
+    "cleared_pct": 44.12
+   },
+   "tenants_get_domain_rank": {
+    "roc_auc": 0.9553,
+    "missed": 58,
+    "n_ph": 9991,
+    "miss_pct": 0.581,
+    "cleared_pct": 44.16
+   }
+  },
+  "vi": {
+   "tenant_phishing": 1,
+   "tenant_clean": 0,
+   "orig": {
+    "roc_auc": 0.9935,
+    "missed": 15,
+    "n_ph": 2681,
+    "miss_pct": 0.559,
+    "cleared_pct": 56.69
+   },
+   "tenants_get_domain_rank": {
+    "roc_auc": 0.9935,
+    "missed": 15,
+    "n_ph": 2681,
+    "miss_pct": 0.559,
+    "cleared_pct": 56.69
+   }
+  }
+ },
+ "condperm": {
+  "test": {
+   "n_strata": 41,
+   "roc_auc": 0.896,
+   "gate_missed": 1117.2,
+   "gate_missed_range": [
+    1056,
+    1161
+   ],
+   "gate_cleared_pct": 33.9
+  },
+  "phreshphish": {
+   "n_strata": 26,
+   "roc_auc": 0.91,
+   "gate_missed": 156.7,
+   "gate_missed_range": [
+    143,
+    168
+   ],
+   "gate_cleared_pct": 34.8
+  },
+  "vi": {
+   "n_strata": 9,
+   "roc_auc": 0.95,
+   "gate_missed": 98.4,
+   "gate_missed_range": [
+    84,
+    111
+   ],
+   "gate_cleared_pct": 49.8
+  }
+ },
+ "review": {
+  "same_source_fisher_p": {
+   "gate_test_vs_det_test": [
+    4,
+    12,
+    1,
+    34,
+    0.0129
+   ],
+   "gate_pp_vs_det_pp": [
+    4,
+    43,
+    1,
+    33,
+    0.3806
+   ],
+   "gate_vn_vs_det_vn": [
+    5,
+    15,
+    4,
+    33,
+    0.1147
+   ],
+   "live_vn_vs_det_vn": [
+    14,
+    34,
+    4,
+    33,
+    0.0121
+   ],
+   "live_vn_vs_det_vn_hi": [
+    26,
+    34,
+    10,
+    33,
+    0.0002
+   ]
+  },
+  "symmetric_correction": {
+   "gpt-6-luna_agreed": [
+    13,
+    128.1,
+    10.1,
+    6.0,
+    16.6
+   ],
+   "gpt-6-luna_any": [
+    6,
+    97.3,
+    6.2,
+    2.9,
+    12.8
+   ],
+   "claude-haiku-5-5_agreed": [
+    13,
+    130.8,
+    9.9,
+    5.9,
+    16.2
+   ],
+   "claude-haiku-5-5_any": [
+    5,
+    98.4,
+    5.1,
+    2.2,
+    11.4
+   ]
+  }
+ },
+ "audit": {
+  "phreshphish": {
+   "n": 9,
+   "gate_would_clear": 8,
+   "by_new_label": {
+    "count": {
+     "clean": 5,
+     "drop": 4
+    },
+    "sum": {
+     "clean": 5,
+     "drop": 3
+    }
+   }
+  },
+  "vi": {
+   "n": 31,
+   "gate_would_clear": 28,
+   "by_new_label": {
+    "count": {
+     "clean": 6,
+     "drop": 25
+    },
+    "sum": {
+     "clean": 6,
+     "drop": 22
+    }
+   }
+  },
+  "train": {
+   "rule1": {
+    "n": 188,
+    "gate_would_clear": 15
+   },
+   "rule3": {
+    "n": 1922,
+    "gate_would_clear": 1
+   },
+   "hand": {
+    "n": 0,
+    "gate_would_clear": 0
+   }
+  },
+  "val": {
+   "rule1": {
+    "n": 0,
+    "gate_would_clear": 0
+   },
+   "rule3": {
+    "n": 375,
+    "gate_would_clear": 0
+   },
+   "hand": {
+    "n": 0,
+    "gate_would_clear": 0
+   }
+  },
+  "test": {
+   "rule1": {
+    "n": 0,
+    "gate_would_clear": 0
+   },
+   "rule3": {
+    "n": 406,
+    "gate_would_clear": 1
+   },
+   "hand": {
+    "n": 60,
+    "gate_would_clear": 7
+   }
+  }
+ },
+ "matchci": {
+  "test": {
+   "layer_c": [
+    0.949,
+    0.946,
+    0.951
+   ],
+   "layer_c_no_tranco": [
+    0.936,
+    0.933,
+    0.939
+   ],
+   "bilstm": [
+    0.931,
+    0.927,
+    0.934
+   ],
+   "no_rank_minus_layer_c": [
+    -0.013,
+    -0.015,
+    -0.011
+   ],
+   "share_boot_layer_c_lower": 0.0
+  },
+  "phreshphish": {
+   "layer_c": [
+    0.849,
+    0.84,
+    0.858
+   ],
+   "layer_c_no_tranco": [
+    0.921,
+    0.914,
+    0.928
+   ],
+   "bilstm": [
+    0.917,
+    0.91,
+    0.924
+   ],
+   "no_rank_minus_layer_c": [
+    0.072,
+    0.067,
+    0.077
+   ],
+   "share_boot_layer_c_lower": 1.0
+  },
+  "vi": {
+   "layer_c": [
+    0.71,
+    0.639,
+    0.78
+   ],
+   "layer_c_no_tranco": [
+    0.935,
+    0.882,
+    0.979
+   ],
+   "bilstm": [
+    0.943,
+    0.896,
+    0.984
+   ],
+   "no_rank_minus_layer_c": [
+    0.224,
+    0.153,
+    0.296
+   ],
+   "share_boot_layer_c_lower": 1.0
+  }
+ }
+}

@@ -1,0 +1,98 @@
+{
+  "model": "urlnet",
+  "time": "2026-11-14T17:34:12.393895+00:00",
+  "rule": "threshold = lowest score recognising >= 50% of val clean",
+  "threshold": 0.08723935484886171,
+  "val": {
+    "phishing": 38386,
+    "phishing_missed": 569,
+    "miss_rate": 0.01482,
+    "clean": 40598,
+    "clean_recognized": 0.49998
+  },
+  "train_seconds": 194.6,
+  "device": "cuda",
+  "epochs": [
+    {
+      "epoch": 1,
+      "val_auc": 0.95738,
+      "seconds": 47
+    },
+    {
+      "epoch": 2,
+      "val_auc": 0.96398,
+      "seconds": 47
+    },
+    {
+      "epoch": 3,
+      "val_auc": 0.96372,
+      "seconds": 47
+    },
+    {
+      "epoch": 4,
+      "val_auc": 0.96274,
+      "seconds": 47
+    }
+  ],
+  "parameters": 3548417,
+  "test": {
+    "roc_auc": 0.96475,
+    "pr_auc": 0.9692,
+    "alone": {
+      "phishing": 38800,
+      "phishing_missed": 572,
+      "miss_rate": 0.01474,
+      "clean": 42425,
+      "clean_recognized": 0.51043,
+      "verified_phishing": 5549,
+      "verified_missed": 92,
+      "verified_miss_rate": 0.01658
+    },
+    "with_B": {
+      "phishing": 38800,
+      "phishing_missed": 570,
+      "miss_rate": 0.01469,
+      "clean": 42425,
+      "clean_recognized": 0.50883,
+      "verified_phishing": 5549,
+      "verified_missed": 92,
+      "verified_miss_rate": 0.01658
+    }
+  },
+  "phreshphish": {
+    "roc_auc": 0.94908,
+    "pr_auc": 0.94825,
+    "alone": {
+      "phishing": 9991,
+      "phishing_missed": 220,
+      "miss_rate": 0.02202,
+      "clean": 10003,
+      "clean_recognized": 0.63551
+    },
+    "with_B": {
+      "phishing": 9991,
+      "phishing_missed": 201,
+      "miss_rate": 0.02012,
+      "clean": 10003,
+      "clean_recognized": 0.63431
+    }
+  },
+  "vi": {
+    "roc_auc": 0.95818,
+    "pr_auc": 0.97909,
+    "alone": {
+      "phishing": 2681,
+      "phishing_missed": 338,
+      "miss_rate": 0.12607,
+      "clean": 1584,
+      "clean_recognized": 0.97412
+    },
+    "with_B": {
+      "phishing": 2681,
+      "phishing_missed": 323,
+      "miss_rate": 0.12048,
+      "clean": 1584,
+      "clean_recognized": 0.97285
+    }
+  }
+}

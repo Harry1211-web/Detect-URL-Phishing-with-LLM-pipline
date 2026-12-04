@@ -1,0 +1,254 @@
+{
+ "mc1": {
+  "n_eval_hosts_excluded": 133958,
+  "n_current": 859,
+  "n_rebuilt_no_exclusion": 859,
+  "n_V1": 778,
+  "V1_minus_current": 0,
+  "current_minus_V1": 81,
+  "dropped_examples": [
+   "atbu.edu.ng",
+   "benchurl.com",
+   "bio.site",
+   "bit.ly",
+   "bityl.co",
+   "campsite.bio",
+   "clan.rip",
+   "clickfunnels.com",
+   "clickup-attachments.com",
+   "come.to",
+   "con-imedia.net",
+   "ddns-ip.net",
+   "did.li",
+   "dns-dns.com",
+   "elementfx.com"
+  ],
+  "test": {
+   "V0_current": {
+    "roc_auc": 0.9894,
+    "missed": 12,
+    "n_ph": 38800,
+    "miss_pct": 0.031,
+    "cleared_pct": 52.43,
+    "misses_ranked": 12,
+    "ranked_share_cleared_clean": 99.37
+   },
+   "V1_eval_hosts_excluded": {
+    "roc_auc": 0.989,
+    "missed": 14,
+    "n_ph": 38800,
+    "miss_pct": 0.036,
+    "cleared_pct": 52.43,
+    "misses_ranked": 14,
+    "ranked_share_cleared_clean": 99.37
+   },
+   "V2_hand_lists_only": {
+    "roc_auc": 0.9887,
+    "missed": 15,
+    "n_ph": 38800,
+    "miss_pct": 0.039,
+    "cleared_pct": 52.46,
+    "misses_ranked": 15,
+    "ranked_share_cleared_clean": 99.37
+   },
+   "V3_no_tenant_rule": {
+    "roc_auc": 0.9875,
+    "missed": 18,
+    "n_ph": 38800,
+    "miss_pct": 0.046,
+    "cleared_pct": 52.48,
+    "misses_ranked": 18,
+    "ranked_share_cleared_clean": 99.37
+   }
+  },
+  "phreshphish": {
+   "V0_current": {
+    "roc_auc": 0.9661,
+    "missed": 43,
+    "n_ph": 9991,
+    "miss_pct": 0.43,
+    "cleared_pct": 44.12,
+    "misses_ranked": 41,
+    "ranked_share_cleared_clean": 99.09
+   },
+   "V1_eval_hosts_excluded": {
+    "roc_auc": 0.9659,
+    "missed": 44,
+    "n_ph": 9991,
+    "miss_pct": 0.44,
+    "cleared_pct": 44.12,
+    "misses_ranked": 42,
+    "ranked_share_cleared_clean": 99.09
+   },
+   "V2_hand_lists_only": {
+    "roc_auc": 0.9644,
+    "missed": 58,
+    "n_ph": 9991,
+    "miss_pct": 0.581,
+    "cleared_pct": 44.13,
+    "misses_ranked": 56,
+    "ranked_share_cleared_clean": 99.09
+   },
+   "V3_no_tenant_rule": {
+    "roc_auc": 0.9553,
+    "missed": 58,
+    "n_ph": 9991,
+    "miss_pct": 0.581,
+    "cleared_pct": 44.16,
+    "misses_ranked": 56,
+    "ranked_share_cleared_clean": 99.09
+   }
+  },
+  "vi": {
+   "V0_current": {
+    "roc_auc": 0.9935,
+    "missed": 15,
+    "n_ph": 2681,
+    "miss_pct": 0.559,
+    "cleared_pct": 56.69,
+    "misses_ranked": 15,
+    "ranked_share_cleared_clean": 100.0
+   },
+   "V1_eval_hosts_excluded": {
+    "roc_auc": 0.9935,
+    "missed": 15,
+    "n_ph": 2681,
+    "miss_pct": 0.559,
+    "cleared_pct": 56.69,
+    "misses_ranked": 15,
+    "ranked_share_cleared_clean": 100.0
+   },
+   "V2_hand_lists_only": {
+    "roc_auc": 0.9935,
+    "missed": 15,
+    "n_ph": 2681,
+    "miss_pct": 0.559,
+    "cleared_pct": 56.69,
+    "misses_ranked": 15,
+    "ranked_share_cleared_clean": 100.0
+   },
+   "V3_no_tenant_rule": {
+    "roc_auc": 0.9935,
+    "missed": 15,
+    "n_ph": 2681,
+    "miss_pct": 0.559,
+    "cleared_pct": 56.69,
+    "misses_ranked": 15,
+    "ranked_share_cleared_clean": 100.0
+   }
+  },
+  "V1_refit": {
+   "test": {
+    "missed": 16,
+    "n_ph": 38800,
+    "miss_pct": 0.041,
+    "cleared_pct": 52.11,
+    "misses_ranked": 16,
+    "ranked_share_cleared_clean": 99.36
+   },
+   "phreshphish": {
+    "missed": 32,
+    "n_ph": 9991,
+    "miss_pct": 0.32,
+    "cleared_pct": 42.07,
+    "misses_ranked": 30,
+    "ranked_share_cleared_clean": 99.05
+   },
+   "vi": {
+    "missed": 17,
+    "n_ph": 2681,
+    "miss_pct": 0.634,
+    "cleared_pct": 69.38,
+    "misses_ranked": 17,
+    "ranked_share_cleared_clean": 100.0
+   }
+  }
+ },
+ "mc4": {
+  "score_quantiles_q01_q50_q99": {
+   "train_oof": [
+    2e-05,
+    0.30279,
+    1.0
+   ],
+   "val_mean": [
+    4e-05,
+    0.32538,
+    1.0
+   ],
+   "val_A": [
+    1e-05,
+    0.28241,
+    1.0
+   ],
+   "val_B": [
+    5e-05,
+    0.3357,
+    1.0
+   ]
+  },
+  "ks_train_oof_vs_val": {
+   "mean": 0.0275,
+   "A": 0.0401,
+   "B": 0.0209
+  },
+  "single_A_refit": {
+   "test": {
+    "roc_auc": 0.9892,
+    "missed": 17,
+    "n_ph": 38800,
+    "miss_pct": 0.044,
+    "cleared_pct": 51.52,
+    "misses_ranked": 16,
+    "ranked_share_cleared_clean": 99.12
+   },
+   "phreshphish": {
+    "roc_auc": 0.9681,
+    "missed": 44,
+    "n_ph": 9991,
+    "miss_pct": 0.44,
+    "cleared_pct": 39.31,
+    "misses_ranked": 41,
+    "ranked_share_cleared_clean": 99.11
+   },
+   "vi": {
+    "roc_auc": 0.9935,
+    "missed": 15,
+    "n_ph": 2681,
+    "miss_pct": 0.559,
+    "cleared_pct": 67.55,
+    "misses_ranked": 15,
+    "ranked_share_cleared_clean": 100.0
+   }
+  },
+  "single_B_refit": {
+   "test": {
+    "roc_auc": 0.9882,
+    "missed": 14,
+    "n_ph": 38800,
+    "miss_pct": 0.036,
+    "cleared_pct": 51.95,
+    "misses_ranked": 14,
+    "ranked_share_cleared_clean": 99.43
+   },
+   "phreshphish": {
+    "roc_auc": 0.9628,
+    "missed": 47,
+    "n_ph": 9991,
+    "miss_pct": 0.47,
+    "cleared_pct": 43.92,
+    "misses_ranked": 45,
+    "ranked_share_cleared_clean": 99.29
+   },
+   "vi": {
+    "roc_auc": 0.994,
+    "missed": 12,
+    "n_ph": 2681,
+    "miss_pct": 0.448,
+    "cleared_pct": 56.63,
+    "misses_ranked": 12,
+    "ranked_share_cleared_clean": 100.0
+   }
+  }
+ }
+}

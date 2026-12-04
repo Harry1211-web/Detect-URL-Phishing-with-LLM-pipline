@@ -1,0 +1,22 @@
+{
+  "rows": {
+    "raw": 498255,
+    "deduplicated": 486143,
+    "outside_eval_sites": 337579
+  },
+  "kept": {
+    "train/clean": 118680,
+    "train/phishing": 142323,
+    "val/clean": 21245,
+    "val/phishing": 24865
+  },
+  "dates": [
+    "2024-07-02",
+    "2025-09-08"
+  ],
+  "tranco_ranked_share": {
+    "clean": 0.6607,
+    "phishing": 0.6424
+  },
+  "tranco_list": "tranco_top1m.csv.gz"
+}

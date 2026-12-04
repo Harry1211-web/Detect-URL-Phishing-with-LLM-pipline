@@ -1,0 +1,43 @@
+# Secrets & keys
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# Python & environments
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Downloaded datasets, feeds & runtime caches/logs
+data/phreshphish_html.parquet
+data/tranco_top1m.csv
+data/blocklist/*.gz
+data/blocklist/meta.json
+data/*.sqlite
+data/monitoring/*.jsonl
+dataset/urls/raw/
+
+# Experiment binary artifacts (weights & cached score arrays)
+experiments/model_artifacts/
+
+# Frontend build & dependencies (UI/web)
+node_modules/
+UI/web/dist/
+UI/web/.vite/
+
+# IDE, OS & tools
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+**/._*
+.markdown-collab/

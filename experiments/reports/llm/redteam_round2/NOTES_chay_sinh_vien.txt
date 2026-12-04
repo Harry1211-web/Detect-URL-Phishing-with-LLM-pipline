@@ -1,0 +1,25 @@
+Red-team round 2 - ghi chu chay
+
+Ngay chay: 2026-11-15 (gio VN, UTC+7)
+  gpt-6-luna:        12:49 -> 13:16  (spend_usd_this_run = 0.4717)
+  claude-haiku-5-5:  13:06 -> 13:43  (spend_usd_this_run = 1.4763, xem su co ben duoi)
+May: Acer Aspire A715-76G, Windows 11 Home Single Language 10.0.26300
+Python: 3.12.4
+pip show: openai 2.33.0, anthropic 0.120.2
+Lenh: python src/llm/redteam_round2.py --model <model> --pages 100 (script khong sua)
+Ngan sach .env: LLM_BUDGET_USD=6.17, ANTHROPIC_BUDGET_USD=4.02
+
+Ket qua kiem tra (buoc 3):
+  gpt-6-luna:  real.errors = 0; n_measurable baseline 918 / production 1026; khong co sim (dung huong dan)
+  haiku:       real.errors = 0; n_measurable baseline 1008 / production 1080; co sim
+
+Su co:
+  - Hai model chay song song (khong lan luot) de tiet kiem thoi gian; file output tach theo ten model,
+    so chi phi co khoa lien tien trinh nen khong anh huong ket qua.
+  - Do loi thao tac, 13:16-13:42 co them mot tien trinh Haiku thu hai chay trung (cung lenh). No bi dung
+    khi dang o phan sim, truoc khi ghi file ket qua nao. Toan bo file trong reports/llm/redteam_round2/
+    la cua tien trinh Haiku chinh (13:06 -> 13:43).
+  - Hau qua: spend_usd_this_run cua Haiku (1.4763) gom ca chi phi cua tien trinh trung; round2_haiku.log
+    bi hai tien trinh cung ghi nen co the lan/thieu dong o phan sim (so lieu that nam trong summary/csv).
+  - Luu y thiet ke: phan clean lay trang sach tu toan bo dev set (ca 53 trang stratum not_reached),
+    trong khi phan real chi lay stratum reaches_d.

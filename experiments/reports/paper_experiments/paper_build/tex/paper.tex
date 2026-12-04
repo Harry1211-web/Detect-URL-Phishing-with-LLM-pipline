@@ -1,0 +1,321 @@
+\documentclass[conference,a4paper]{IEEEtran}
+\usepackage[utf8]{inputenc}
+\usepackage[T5,T1]{fontenc}
+\usepackage{times}
+\usepackage{graphicx,booktabs,array,cite,url}
+\usepackage[hidelinks]{hyperref}
+\graphicspath{{../../figures/}}
+\def\UrlBreaks{\do/\do-\do.\do=\do_}
+\begin{document}
+\title{How Much Does a Phishing URL Gate Depend on Domain Popularity? A Layered Detector with an LLM Page Reader, Tested on Vietnamese and Fresh Phishing}
+\author{\IEEEauthorblockN{{\fontencoding{T5}\selectfont Lê Minh Kha, Nguyễn Đông Quân, and Trương Đình Tú}}
+\IEEEauthorblockA{\textit{Faculty of Information Technology, Ton Duc Thang University, Ho Chi Minh City, Vietnam}\\ kha066656@gmail.com, dongquan2110@gmail.com}}
+\maketitle
+\begin{abstract}URL-based phishing detectors report miss rates close to zero, but it is rarely clear what those rates rest on. We built a four-layer detector: blocklists, typosquatting matching, a BiLSTM score fed to XGBoost with a local Tranco rank, and an LLM that reads sanitized page content. Layers B and C form a local gate that takes about 33 ms and misses 0.03 \% of phishing on a held-out test set, 0.43 \% on PhreshPhish and 0.56 \% on a Vietnamese set that shares no domain with training, while clearing 44 to 58 \% of clean URLs. A post-hoc stratification shows that the gate acts mostly as a popularity check: over 99 \% of the clean URLs it clears are on Tranco-ranked domains, and 68 of its 70 misses are too. Models trained without the rank, or on PhreshPhish URLs that were not collected from Tranco, show that the rank feature creates this dependence and that our Tranco-crawled clean URLs strengthen it. On the 67 Vietnamese phishing URLs hosted on ranked domains it misses 22.4 \%. The LLM stage behaves very differently across sets. It called 16.6 \% of live Vietnamese phishing pages safe, taken from a list dated 2.5 years earlier, but none of 149 pages from a same-day OpenPhish feed. Domain re-registration accounts for at most 2 of the 28 Vietnamese misses. End to end, with Layer A bypassed, 0 of 207 fresh phishing URLs were called safe (95 \% CI upper bound 1.8 \%); on the old Vietnamese list 9.3 \% were. The two sets differ in age, source and language, so this gap describes how unstable the LLM error is, not what causes it.\end{abstract}
+\begin{IEEEkeywords}phishing detection, URL classification, large language models, prompt injection, evaluation bias\end{IEEEkeywords}
+
+\section{Introduction}
+A phishing check has to answer at the moment of a click, and the two usual tools both struggle there. Blocklists only work after a site has been reported, and their coverage has been measured as incomplete~\cite{phishtime}. An LLM can read what a page is trying to do~\cite{chatphish}, but calling one on every click adds seconds and cost, and it exposes the model to instructions planted in the page~\cite{greshake}. Local coverage adds a further gap: in our data, three global feeds caught only 0.5 \% of a Vietnamese phishing list.
+
+A common answer is a cascade: cheap URL checks first, and the LLM only for what they cannot clear. Such a cascade is judged by its miss rate, and the miss rates in this field are very low. Our own gate reaches 0.031 \% on its test split. We wanted to know what that number means. A miss rate depends on which phishing URLs the set contains, and a model given a popularity rank may learn little else. So this paper reports the system and then tries to break its headline results.
+
+We ask four questions:
+
+\begin{itemize}\item \textbf{RQ1.} How much clean traffic can a local gate clear with phishing misses near zero, and does this hold on other sources, languages and dates?\item \textbf{RQ2.} What does the gate's decision depend on?\item \textbf{RQ3.} Where does phishing get through once the LLM can clear a URL, and how stable is that error across sets?\item \textbf{RQ4.} Does sanitizing and framing page content reduce prompt-injection damage?\end{itemize}
+Our contributions are:
+
+\begin{enumerate}\item A recall-first cascade with a fail-closed rule, whose model choices were fixed on validation data and compared with eight baselines. It needs no network lookup before the LLM stage.\item A Vietnamese evaluation set of 4,265 URLs sharing no registrable domain with training data, with a label audit after which every experiment was rerun.\item A post-hoc stratified analysis showing that the gate's clearing power and nearly all of its misses sit on Tranco-ranked domains, which the aggregate miss rate hides, and a control with eight other models showing that the rank feature, not the way clean URLs were collected, produces this dependence.\item A per-layer account of live errors, including a forward-in-time test on a same-day feed, showing that the LLM error rate ranges from 0 \% to 16.6 \% across sets, and a check showing that domain re-registration explains at most 2 of 28 misses.\end{enumerate}
+\section{Related Work}
+\textbf{Blocklists.} PhishTime measures how anti-phishing blacklists perform over time~\cite{phishtime}. We use public feeds as Layer A; they also supply training labels, which we treat as a threat to validity.
+
+\textbf{URL-based learning.} Classical work learns from features of the URL string~\cite{sahingoz}, while URLNet learns character and word representations with deep networks~\cite{urlnet}. PhiUSIIL adds a similarity index and a security profile~\cite{phiusiil}, and Zieni et al. survey website detection more broadly~\cite{zieni}. Layer C uses recurrent models~\cite{lstm,birnn} and gradient boosting~\cite{xgboost,lightgbm}. Two lines of work question what such detectors learn: Sabir et al. show that ML URL detectors are fooled by small, meaning-preserving changes~\cite{sabir}, and Mia et al. find that important URL features often do not transfer between datasets~\cite{mia}. Our stratification asks the same question of a single feature, domain popularity.
+
+\textbf{Typosquatting.} Agten et al. studied typosquatting abuse over seven months~\cite{agten}. Layer B uses classic edit-distance and string-comparator measures~\cite{damerau,winkler}, applied to the whole URL and not only to the registered domain.
+
+\textbf{Vietnamese phishing.} PhishVN is a recent public Vietnamese URL dataset that combines the national Tin Nhiem Mang feed with ChongLuaDao and OpenPhish URLs~\cite{phishvn}. Our Vietnamese set also draws on ChongLuaDao, but is built to share no registrable domain with our training data and is evaluated through the full cascade, including live page fetches.
+
+\textbf{Page analysis with vision and LLMs.} Phishpedia identifies impersonated brands from page appearance~\cite{phishpedia}. ChatPhishDetector applies LLMs to phishing sites~\cite{chatphish}, Lee et al. use multimodal LLMs to identify the brand a page imitates and check it against the domain~\cite{leemllm}, and PhishAgent proposes a multimodal agent~\cite{phishagent}. Recent benchmarks compare LLMs on URLs alone~\cite{hasan} and small local models on page HTML, with cost and privacy in view~\cite{goldenits}; like ours, the latter weighs accuracy against the price of calling a model on every page. We do not compare against these systems, which is a limitation of this work.
+
+\textbf{Prompt injection and benchmarks.} Greshake et al. showed indirect prompt injection against LLM-integrated applications~\cite{greshake}, the attack class Layer D faces. PhreshPhish provides a large phishing website benchmark~\cite{phreshphish}, which we use as an external test, and Tranco provides the popularity ranking~\cite{tranco}.
+
+\section{System Design}
+Each URL passes through four layers ordered from cheap to expensive (Fig. 1). The design rule is asymmetric: an error, a timeout or missing evidence ends in a warning and never in a clean verdict.
+
+\begin{figure}[!t]\centering\includegraphics[width=\columnwidth]{fig1.png}
+\caption{The cascade, with median latency per layer. Layer B passes a flag to later layers and cannot clear a URL.}\end{figure}
+
+\textbf{Layer A} matches URLs against OpenPhish, PhishTank and Phishing.Database. A host-only feed entry does not block a popular or shared-platform root domain.
+
+\textbf{Layer B} compares keywords from the whole URL, including subdomain and path, with brand names, using Damerau-Levenshtein distance and Jaro-Winkler similarity. It flags 31 of 37 hand-written Vietnamese brand scenarios and 0.23 \% of the Tranco top 100,000.
+
+\textbf{Layer C} clears a URL only when its score is below a threshold. Two cross-fitted character-level BiLSTM models produce an out-of-fold score, so that XGBoost does not train on over-confident in-sample scores. XGBoost then combines this score with lexical URL features, the local Tranco rank and an in-Tranco flag. Thresholds differ by segment: rank band (top 10,000, top 100,000, ranked, other) and URL shape (bare domain or path). They are fitted on validation URLs that Layer B does not flag: a Lagrangian search picks one threshold per segment so that the total phishing-miss cost is lowest while at least 50 \% of all clean validation URLs are still cleared. A missed human-verified URL (PhishTank, OpenPhish) costs 3 and any other missed URL 1. No threshold may exceed 0.5, so that a segment with little validation phishing cannot become fail-open; the fitted values range from 0.0008 to 0.5. Layer C performs no DNS, TLS or RDAP lookup. Those lookups cost 1 to 2.5 s for each new host, and removing them passed an acceptance rule, fixed before training, of at most 30 \% more validation misses.
+
+\textbf{Layer D} fetches the page within 8 s. Hidden text, same-colour text, comments and invisible characters are removed, and injection patterns are filtered in 16 languages. Up to 2,500 characters of the remaining text are placed between random nonce markers and declared as data. Layer B flags and technical warnings enter the prompt, and the model answers phishing, suspicious or safe within a 12 s timeout.
+
+\textbf{Combining layers.} If Layer D says safe but the Layer C score is at least 0.99, the verdict becomes suspicious. This cut-off was chosen on the Layer D development set, where it caught 26 of 40 LLM misses and changed 4 of 291 clean pages; it is not applied on verified official domains. If Layer D times out or the page cannot be read, fallback rules return phishing or suspicious. A hand-verified list of official Vietnamese brand domains is cleared directly unless a feed lists them. A DOM model was trained but stays off, since on validation it failed the rule of clearing at least 50 \% of clean URLs.
+
+\subsection{Threat Model}
+We consider an attacker who controls a URL and the content served at it, and who knows how the system works but cannot change its models or feeds. The attacker may register look-alike names, use free hosting or compromised domains, serve different content to different clients, and plant text aimed at the LLM. We do not consider attacks on the user's device, or on the detector's own infrastructure. A failure means a phishing URL ends with a clean verdict; a false warning is a cost, but not a failure.
+
+\subsection{Decision Logic}
+Algorithm 1 gives the final routing. Two properties matter for the evaluation. First, only three paths end in clean: a verified official domain, a Layer C clearance without a Layer B flag, and a Layer D safe verdict that survives the override. Every miss in this paper comes from one of these. Second, a page that cannot be read never gets a clean verdict, which is why live results must be read together with the share of fallback warnings.
+
+\begin{figure}[!t]\centering\footnotesize
+\fbox{\begin{minipage}{0.95\columnwidth}
+\noindent\textbf{Algorithm 1.} Final routing of a URL $u$.\par\vspace{2pt}
+\hangindent=1.6em\hangafter=1\noindent 1:  if A(u) lists u: return phishing  (feed entries on verified brand domains go on, and cannot be cleared)\par
+\hangindent=1.6em\hangafter=1\noindent 2:  if u is on a verified official domain: return clean\par
+\hangindent=1.6em\hangafter=1\noindent 3:  b $\leftarrow$ B(u);  s $\leftarrow$ C(u)\par
+\hangindent=1.6em\hangafter=1\noindent 4:  if b is not flagged and s \textless{} threshold(segment(u)): return clean\par
+\hangindent=1.6em\hangafter=1\noindent 5:  fetch the page; run A and B again on the final redirect target\par
+\hangindent=1.6em\hangafter=1\noindent 6:  if the target is listed: return phishing\par
+\hangindent=1.6em\hangafter=1\noindent 7:  if the page is unreadable or the LLM fails: return fallback(b, s)  (phishing or suspicious)\par
+\hangindent=1.6em\hangafter=1\noindent 8:  v $\leftarrow$ D(sanitized page, b)\par
+\hangindent=1.6em\hangafter=1\noindent 9:  if v = safe and s $\geq$ 0.99: return suspicious\par
+\hangindent=1.6em\hangafter=1\noindent 10: return v\par
+\end{minipage}}\end{figure}
+\section{Data}
+We use one training corpus and several held-out sets that differ in source, language and date (Table I). Phishing URLs age quickly, so every set is dated.
+
+\begin{table}[!t]\centering\scriptsize\setlength{\tabcolsep}{0.06cm}
+\caption{Datasets. The main corpus has 534,908 URLs: 374,699 train, 78,984 validation, 81,225 test.}
+\begin{tabular}{>{\raggedright\arraybackslash}p{1.48cm}>{\centering\arraybackslash}p{1.03cm}>{\centering\arraybackslash}p{0.88cm}>{\centering\arraybackslash}p{2.63cm}>{\centering\arraybackslash}p{2.18cm}}\toprule
+\textbf{Set} & \textbf{Phishing} & \textbf{Clean} & \textbf{Source} & \textbf{Date} \\ \midrule
+Main test split & 38,800 & 42,425 & PhishTank, Phishing.Database, OpenPhish, PhiUSIIL; Tranco crawl & built 2026-10-07 \\
+Vietnamese & 2,681 & 1,584 & ChongLuaDao; .vn sites from Tranco; verified brands & listed 2024-05-16 \\
+PhreshPhish sample & 9,991 & 10,003 & test split, at most 3 URLs per host & 2025-09 to 2025-12 \\
+Stored pages (D) & 1,004 & 1,000 & PhreshPhish pages & 2025 \\
+Live Vietnamese & 300 & 300 & sampled from the Vietnamese set & fetched 2026-10-23 \\
+Fresh feed & 207 & 200 & OpenPhish; deep links from Tranco top sites & fetched 2026-11-04 \\
+\bottomrule\end{tabular}\end{table}
+
+\textbf{Leakage controls.} Splits are made by site. The Vietnamese set shares no registrable domain with any training or evaluation file. PhreshPhish results are also reported on the subset of unseen domains (5,359 phishing, 7,317 clean).
+
+\textbf{Label audit.} Labels were corrected using evidence independent of Layer C, and all experiments were rerun afterwards. On the main corpus we dropped 2,703 rows whose domain was registered after the source dataset was collected, moved 188 Tranco-ranked homepages to clean when they were absent from current feeds and not reported by VirusTotal, and changed 60 more rows by hand review of 234 candidates. Hand review also changed 33 rows of the Vietnamese set and 11 of PhreshPhish. A 300-page subset checked against VirusTotal shows audited labels disagreeing on 6 of 148 decided rows (4.1 \%, 95 \% CI 1.9--8.6 \%). This noise is far larger than the miss rates reported below, so differences of a few URLs between models mean little.
+
+\section{Experimental Setup}
+All choices were made on validation or development data. The primary metric is the \emph{miss rate}, the share of phishing URLs labelled clean. The cost metric is the \emph{clearing rate}, the share of clean URLs cleared without the LLM. Production uses the segment thresholds of Section III; model comparisons instead use one global rule: the threshold is the lowest score that recognises at least 50 \% of validation clean URLs. Selection covered five deep models (character CNN, BiLSTM, CNN-BiLSTM, URLNet, Transformer), then XGBoost, LightGBM and random forest on the winning score. The BiLSTM uses a 64-dimensional embedding, URLs cut to 200 characters, AdamW with a learning rate of 0.002, and up to 12 epochs with early stopping. XGBoost uses 2,000 trees of depth 8. Baselines have one seed; the Layer C candidates and the ablation have three.
+
+Intervals are 95 \% Wilson intervals~\cite{wilson}. The two LLMs are compared with paired exact McNemar tests~\cite{mcnemar}, and independent proportions with Fisher's exact test. Layer D uses gpt-6-luna unless stated, and claude-haiku-5-5 as a comparison. Both names are API model identifiers, queried in October 2026 for the stored runs and on 2026-11-04 for E1.
+
+Six analyses were added after the system was fixed, so none of them influenced a design choice:
+
+\begin{itemize}\item \textbf{E0, reproduction.} The B+C and A+B+C routes were recomputed in the production Docker image from the frozen models.\item \textbf{E1, forward-in-time live test.} The OpenPhish feed fetched on 2026-11-04, 12 days after the models were trained, gave 296 URLs. With at most 2 URLs per domain this left 167 URLs on 142 domains unseen in training and 40 URLs on 28 domains seen in training. Every feed URL is listed, so Layer A was bypassed. The clean side is 200 fresh deep links from Tranco top sites, absent from the training data.\item \textbf{E2, stale-label check.} For the 300 phishing URLs of the live Vietnamese run, we compared the current RDAP registration date with the listing date. A later date means the domain was registered again after listing, so its label may no longer apply.\item \textbf{E3, stratification.} B+C results were split by whether the registrable domain has a Tranco rank.\item \textbf{E4, separation within strata.} Within each stratum we measured the ROC-AUC of the Layer C score and the miss rate at thresholds that clear a fixed share of that stratum's clean URLs, and split ranked domains into shared platforms (free hosting, site builders, shorteners, user-content hosts) and other ranked domains. E4 rescored every URL with the Tranco list used in training and reproduced the B+C counts of E0 exactly.\item \textbf{E6, models by stratum.} The split of E3 and E4 was applied to each URL model of Table III, alone at its own validation threshold, to Layer C refitted without its two Tranco columns (seeds 42 to 44), and to a BiLSTM, a lexical LightGBM and the Layer C recipe trained on the PhreshPhish train split instead of our corpus. Every site of an evaluation set was removed from that split first. Table III was recomputed in the same runs.\end{itemize}
+\section{Results}
+\subsection{The Gate on Held-Out Sets (RQ1)}
+Table II shows the gate on each set. E0 reproduced the stored miss counts exactly, even though the feeds were newer. We lead with B+C because the feeds also supply labels on the main corpus, which flatters A+B+C. Global feeds gave almost nothing on external sets: Layer A alone missed 99.5 \% of the Vietnamese set and 99.65 \% of PhreshPhish. The gate has a median latency of 33.5 ms per URL (p95 35.9 ms).
+
+\begin{table}[!t]\centering\scriptsize\setlength{\tabcolsep}{0.06cm}
+\caption{Gate results. Clearing rates include the verified-domain shortcut, except on the unseen-domain row.}
+\begin{tabular}{>{\raggedright\arraybackslash}p{2.04cm}>{\centering\arraybackslash}p{1.47cm}>{\centering\arraybackslash}p{1.03cm}>{\centering\arraybackslash}p{2.47cm}>{\centering\arraybackslash}p{1.18cm}}\toprule
+\textbf{Set} & \textbf{A+B+C missed} & \textbf{B+C missed} & \textbf{B+C miss rate [95 \% CI]} & \textbf{Clean cleared} \\ \midrule
+Test & 4 / 38,800 & 12 & 0.031 \% [0.018, 0.054] & 52.5 \% \\
+Vietnamese & 15 / 2,681 & 15 & 0.56 \% [0.34, 0.92] & 58.3 \% \\
+PhreshPhish & 43 / 9,991 & 43 & 0.43 \% [0.32, 0.58] & 44.5 \% \\
+PhreshPhish, unseen & 38 / 5,359 & 38 & 0.71 \% [0.52, 0.97] & 40.4 \% \\
+\bottomrule\end{tabular}\end{table}
+
+Table III compares models under the common rule, without Layer B. On the Vietnamese set, Layer C and the host-feature LightGBM miss far fewer URLs than the URL-only models. The rows are not at the same operating point there, however: URL-only models clear 85 to 98 \% of Vietnamese clean URLs and Layer C 55 \%, while LightGBM with host features clears 14 \% and needs network lookups. With one seed per baseline, small gaps between rows should not be read as a ranking. The deep-model rows are standalone runs, separate from the selection runs of Table IV; the same BiLSTM missed 611 Vietnamese URLs in one and 723 in the other.
+
+\begin{table}[!t]\centering\scriptsize\setlength{\tabcolsep}{0.06cm}
+\caption{Miss rates (\%) under the validation rule, and clean URLs cleared on the Vietnamese set.}
+\begin{tabular}{>{\raggedright\arraybackslash}p{2.63cm}>{\centering\arraybackslash}p{0.73cm}>{\centering\arraybackslash}p{1.48cm}>{\centering\arraybackslash}p{1.28cm}>{\centering\arraybackslash}p{2.08cm}}\toprule
+\textbf{Model} & \textbf{Test} & \textbf{PhreshPhish} & \textbf{Vietnamese} & \textbf{VN clean cleared} \\ \midrule
+Logistic regression & 5.139 & 4.464 & 30.660 & 97.2 \% \\
+Random forest & 3.606 & 3.063 & 50.317 & 92.4 \% \\
+LightGBM, lexical & 2.755 & 3.313 & 46.251 & 97.9 \% \\
+Transformer & 2.771 & 3.683 & 40.172 & 84.9 \% \\
+URLNet & 1.474 & 2.202 & 12.607 & 97.4 \% \\
+BiLSTM & 1.023 & 2.833 & 22.790 & 98.2 \% \\
+Character CNN & 0.969 & 2.412 & 24.468 & 98.3 \% \\
+LightGBM + host (network) & 0.026 & 0.250 & 0.075 & 14.3 \% \\
+Layer C (ours) & 0.021 & 0.460 & 0.522 & 55.1 \% \\
+\bottomrule\end{tabular}\end{table}
+
+\subsection{Model Selection and Layer B}
+Table IV shows the selection path. Among deep models, the BiLSTM had the fewest validation misses at the common threshold, and the Transformer about 2.6 times as many. Adding URL features and the rank through a boosted model then cut validation misses from 414 to 19, which is the largest single step in the system. XGBoost and LightGBM tied at 19, and the tie was broken on validation PR-AUC. Refitting the three classifiers with seeds 43 and 44 on the same BiLSTM scores kept the order: XGBoost missed 19, 17 and 18 validation URLs, LightGBM 19, 18 and 19 and random forest 31, 28 and 29, and XGBoost had 8 test misses with every seed. XGBoost is thus never worse than LightGBM on validation, but the margin of at most one URL means the two are interchangeable.
+
+The deep-model choice did not hold across seeds: with seeds 43 and 44, CNN-BiLSTM had fewer validation misses than BiLSTM (371 and 388 against 430 and 415; three-seed means 395 and 420), and the character CNN stayed last (mean 479). The gap disappears once the boosted stage is added. With XGBoost on the scores of each DL seed, the BiLSTM pair missed 19, 13 and 16 validation URLs and the CNN-BiLSTM pair 20, 21 and 17. Keeping the BiLSTM therefore costs the full model nothing, but it does not show that the BiLSTM is the better encoder. Across these six pairs, Vietnamese clearing ranged from 53 to 76 \%, a wider spread than any gap between candidates.
+
+The held-out columns of Table IV show why a choice like this should not be over-read: LightGBM would have cleared more Vietnamese clean URLs (65.3 \% against 55.1 \%) at the cost of 5 more misses, and random forest missed fewer URLs on the external sets only because it cleared far fewer clean ones (19.3 \% on the Vietnamese set).
+
+\begin{table}[!t]\centering\scriptsize\setlength{\tabcolsep}{0.06cm}
+\caption{Selection on validation data at the common rule. Held-out columns were not used for the choice. Each cell gives phishing missed; the last column gives the clean URLs cleared on the Vietnamese set.}
+\begin{tabular}{>{\raggedright\arraybackslash}p{2.98cm}>{\centering\arraybackslash}p{0.63cm}>{\centering\arraybackslash}p{0.63cm}>{\centering\arraybackslash}p{1.48cm}>{\centering\arraybackslash}p{1.28cm}>{\centering\arraybackslash}p{1.08cm}}\toprule
+\textbf{Candidate} & \textbf{Val} & \textbf{Test} & \textbf{PhreshPhish} & \textbf{Vietnamese} & \textbf{VN cleared} \\ \midrule
+Character CNN & 461 & 414 & 204 & 368 & 98.2 \% \\
+CNN-BiLSTM & 427 & 400 & 270 & 855 & 98.7 \% \\
+BiLSTM (chosen) & 414 & 404 & 250 & 723 & 98.6 \% \\
+URLNet & 594 & 574 & 228 & 366 & 96.7 \% \\
+Transformer & 1,095 & 1,147 & 334 & 880 & 77.7 \% \\
+BiLSTM + XGBoost (chosen) & 19 & 8 & 46 & 14 & 55.1 \% \\
+BiLSTM + LightGBM & 19 & 9 & 45 & 19 & 65.3 \% \\
+BiLSTM + random forest & 31 & 13 & 29 & 9 & 19.3 \% \\
+\bottomrule\end{tabular}\end{table}
+
+Layer B has a narrower role (Table V). It flags few clean URLs, at most 0.47 \% on any set, and only 7.9 to 14.0 \% of phishing, since most phishing URLs do not imitate a brand name in a way that string distance can see. Its value is that a flag prevents the gate from clearing a URL and gives the LLM a named brand to check.
+
+\begin{table}[!t]\centering\scriptsize\setlength{\tabcolsep}{0.06cm}
+\caption{Layer B flag rates.}
+\begin{tabular}{>{\raggedright\arraybackslash}p{4.12cm}>{\centering\arraybackslash}p{1.40cm}>{\centering\arraybackslash}p{1.40cm}>{\centering\arraybackslash}p{1.40cm}}\toprule
+\textbf{Set} & \textbf{URLs} & \textbf{Flagged} & \textbf{Rate} \\ \midrule
+Clean: Tranco top 100,000 & 100,000 & 232 & 0.23 \% \\
+Clean: crawled test URLs & 22,270 & 104 & 0.47 \% \\
+Clean: PhreshPhish & 10,003 & 37 & 0.37 \% \\
+Clean: Vietnamese set & 1,584 & 2 & 0.13 \% \\
+Phishing: test split & 38,800 & 3,053 & 7.87 \% \\
+Phishing: PhreshPhish & 9,991 & 1,401 & 14.02 \% \\
+Vietnamese brand scenarios & 37 & 31 & 83.8 \% \\
+\bottomrule\end{tabular}\end{table}
+
+\subsection{What the Gate Depends On (RQ2)}
+The ablation gave the first warning. Over three seeds, mean validation misses rise from 18.0 to 392.7 when the Tranco rank is removed, against 29.3 without the BiLSTM score and 27.0 without hand-crafted features. Clean training URLs were partly crawled from Tranco-ranked sites, so the rank might simply encode the label.
+
+E3 tests this (Table VI, Fig. 2). The gate clears 78.6 \% of ranked clean URLs on the test set and 1.0 \% of unranked ones. PhreshPhish matters most here, because its clean pages were not collected from Tranco: 25.5 \% of them are unranked, and only 1.6 \% of those are cleared. Across the three sets, at least 99 \% of cleared clean URLs are on ranked domains. In practice the gate works as a popularity allowlist refined by URL shape. A small legitimate site almost always goes to the LLM. The near-zero miss rate on unranked domains reads the same way: the gate clears almost nothing there, so it has almost no chance to miss.
+
+\begin{table}[!t]\centering\scriptsize\setlength{\tabcolsep}{0.06cm}
+\caption{B+C results by Tranco status of the registrable domain (E3, without the verified-domain shortcut).}
+\begin{tabular}{>{\raggedright\arraybackslash}p{1.23cm}>{\raggedright\arraybackslash}p{1.03cm}>{\centering\arraybackslash}p{1.03cm}>{\centering\arraybackslash}p{0.83cm}>{\centering\arraybackslash}p{2.08cm}>{\centering\arraybackslash}p{0.83cm}>{\centering\arraybackslash}p{0.93cm}}\toprule
+\textbf{Set} & \textbf{Stratum} & \textbf{Phishing} & \textbf{Missed} & \textbf{Miss rate [95 \% CI]} & \textbf{Clean} & \textbf{Cleared} \\ \midrule
+Test & ranked & 13,619 & 12 & 0.09 \% [0.05, 0.15] & 28,131 & 78.6 \% \\
+ & unranked & 25,181 & 0 & 0 \% [0, 0.02] & 14,294 & 1.0 \% \\
+PhreshPhish & ranked & 4,839 & 41 & 0.85 \% [0.63, 1.15] & 7,452 & 58.7 \% \\
+ & unranked & 5,152 & 2 & 0.04 \% [0.01, 0.14] & 2,551 & 1.6 \% \\
+Vietnamese & ranked & 67 & 15 & 22.4 \% [14.1, 33.7] & 1,573 & 57.1 \% \\
+ & unranked & 2,614 & 0 & 0 \% [0, 0.15] & 11 & 0 \% \\
+\bottomrule\end{tabular}\end{table}
+
+\begin{figure}[!t]\centering\includegraphics[width=\columnwidth]{fig2.png}
+\caption{Clearing and miss rates by Tranco status. The two panels use different scales.}\end{figure}
+
+The same split changes how the miss rates read. Of the 70 misses across the three sets, 68 are on ranked domains. The low Vietnamese rate of 0.56 \% exists because only 2.5 \% of that list sits on ranked domains; on those 67 URLs the gate misses 22.4 \%. The risk is concentrated in the lower rank band (Table VII). For domains ranked between 100,000 and 1 million the miss rate is 0.35 \% on the test set, 2.19 \% on PhreshPhish and 24.2 \% on the Vietnamese set (15 of 62). An attacker who controls an aged or compromised domain in that band faces a much weaker gate than the aggregate figures suggest.
+
+E4 shows that this caution on unranked domains is justified. Without the clearing decision, the score separates the classes much less well there: ROC-AUC 0.959 on the test set and 0.867 on PhreshPhish, against 0.999 and 0.989 on ranked domains. A threshold that cleared only 10 \% of unranked clean URLs would already miss 0.14 \% and 0.41 \% of unranked phishing, and one that cleared half of them would miss 2.8 \% and 9.8 \%. E4 also locates the ranked misses. Shared platforms hold 95 \% of ranked test phishing (12,918 of 13,619) but only 1 of the 68 ranked misses, because the gate almost never clears them. The other 67 sit on ranked domains that are not shared platforms: 11 of 701 such phishing URLs on the test set (1.6 \%), 41 of 394 on PhreshPhish (10.4 \%) and 15 of 66 on the Vietnamese set (22.7 \%).
+
+\begin{table}[!t]\centering\scriptsize\setlength{\tabcolsep}{0.06cm}
+\caption{Ranked domains split by rank band (B+C, without the verified-domain shortcut).}
+\begin{tabular}{>{\raggedright\arraybackslash}p{1.32cm}>{\raggedright\arraybackslash}p{1.70cm}>{\centering\arraybackslash}p{1.02cm}>{\centering\arraybackslash}p{0.79cm}>{\centering\arraybackslash}p{1.09cm}>{\centering\arraybackslash}p{0.94cm}>{\centering\arraybackslash}p{1.09cm}}\toprule
+\textbf{Set} & \textbf{Rank band} & \textbf{Phishing} & \textbf{Missed} & \textbf{Miss rate} & \textbf{Clean} & \textbf{Cleared} \\ \midrule
+Test & top 100,000 & 11,918 & 6 & 0.05 \% & 7,221 & 72.2 \% \\
+ & 100,000 to 1 M & 1,701 & 6 & 0.35 \% & 20,910 & 80.8 \% \\
+PhreshPhish & top 100,000 & 3,375 & 9 & 0.27 \% & 4,926 & 51.5 \% \\
+ & 100,000 to 1 M & 1,464 & 32 & 2.19 \% & 2,526 & 72.7 \% \\
+Vietnamese & top 100,000 & 5 & 0 & 0 \% & 58 & 100 \% \\
+ & 100,000 to 1 M & 62 & 15 & 24.2 \% & 1,515 & 55.4 \% \\
+\bottomrule\end{tabular}\end{table}
+
+\textbf{Is the dependence an artefact of our clean data?} E6 answers this by separating the two ways Tranco enters Layer C: as the source of the clean training URLs and as a feature. The PhreshPhish train split keeps 307,113 URLs (2024-07-02 to 2025-09-08) once every site of an evaluation set is removed. Of its clean URLs 66 \% are on ranked domains, and of its phishing URLs 64 \%, so there the rank says almost nothing about the label. Table VIII shows that models trained on our corpus without the rank do not act as a popularity check. They clear 19 to 31 \% of unranked clean test URLs and about 60 \% of unranked PhreshPhish clean URLs. The share of their cleared clean URLs on ranked domains (79 to 87 \% on the test set, 74 to 77 \% on PhreshPhish) stays close to the share of ranked domains among all clean URLs (66 and 75 \%), and most of their misses are on unranked domains. Removing the two Tranco columns from Layer C has the same effect with every seed: unranked clearing rises from 0.3 to 26 \% on the test set and from 0.1 to 60 \% on PhreshPhish, and test misses rise from 8 to between 372 and 376. The popularity check is therefore produced by the rank feature, and the Tranco-crawled clean data do not produce it on their own. The PhreshPhish-trained recipe shows that the feature pushes the same way when clean URLs have another source. On PhreshPhish it clears 20 \% of unranked clean URLs, against 41 and 44 \% for the two PhreshPhish-trained models without the rank, and 90 \% of its cleared clean URLs are on ranked domains, against 78 and 79 \%. With our corpus that share is 99.8 \%, so the way we collected clean URLs amplifies a dependence that the feature creates. The PhreshPhish-trained models transfer poorly. On our test set their ROC-AUC on unranked domains is 0.41 to 0.57, and on the Vietnamese set they clear at most 0.1 \% of clean URLs, with ROC-AUC 0.22 to 0.50, so their few misses there carry no weight.
+
+\begin{table}[!t]\centering\scriptsize\setlength{\tabcolsep}{0.06cm}
+\caption{Models alone at their own validation threshold, by Tranco status (E6). PP = PhreshPhish, R / U = ranked / unranked. Ranked domains hold 66.3 \% of test and 74.5 \% of PP clean URLs. Layer C without rank: seed 42; seeds 43 and 44 differ by under 0.2 points and 4 misses.}
+\begin{tabular}{>{\raggedright\arraybackslash}p{2.10cm}>{\centering\arraybackslash}p{0.82cm}>{\centering\arraybackslash}p{1.45cm}>{\centering\arraybackslash}p{1.45cm}>{\centering\arraybackslash}p{1.30cm}}\toprule
+\textbf{Model} & \textbf{Rank feature} & \textbf{U clean cleared (\%), Test / PP} & \textbf{Cleared clean on R (\%), Test / PP} & \textbf{Test misses, R / U} \\ \midrule
+\multicolumn{5}{l}{\emph{Trained on our corpus (clean URLs crawled from Tranco)}} \\
+URLNet & no & 27.4 / 60.3 & 81.9 / 75.8 & 27 / 545 \\
+Character CNN & no & 25.0 / 61.9 & 83.5 / 75.9 & 24 / 352 \\
+BiLSTM & no & 19.0 / 65.0 & 87.5 / 77.0 & 30 / 367 \\
+LightGBM, lexical & no & 31.0 / 59.7 & 79.4 / 73.6 & 45 / 1,024 \\
+Layer C without rank & no & 26.4 / 60.4 & 82.7 / 75.5 & 18 / 354 \\
+LightGBM + host & yes & 0.1 / 0.3 & 99.9 / 99.8 & 10 / 0 \\
+Layer C & yes & 0.3 / 0.1 & 99.8 / 99.9 & 8 / 0 \\ \midrule
+\multicolumn{5}{l}{\emph{Trained on the PhreshPhish train split}} \\
+BiLSTM & no & 0.7 / 41.3 & 98.0 / 79.1 & 6 / 149 \\
+LightGBM, lexical & no & 0.9 / 44.1 & 98.1 / 77.8 & 47 / 401 \\
+Layer C recipe & yes & 0.1 / 20.3 & 99.8 / 90.2 & 8 / 8 \\
+\bottomrule\end{tabular}\end{table}
+
+Table IX shows how the threshold trades misses against clearing, as a descriptive sweep after the fact and not as a tuned setting. Halving the thresholds cuts Vietnamese misses from 15 to 4 while clearing fell from 56.7 \% to 33.3 \%.
+
+\begin{table}[!t]\centering\scriptsize\setlength{\tabcolsep}{0.06cm}
+\caption{B+C missed URLs / clean cleared when production thresholds are scaled, without the verified-domain shortcut. Vietnamese clearing is 56.7 \% here, 58.3 \% with the shortcut (Table II) and 55.1 \% at the common validation rule (Table III).}
+\begin{tabular}{>{\raggedright\arraybackslash}p{2.55cm}>{\centering\arraybackslash}p{1.92cm}>{\centering\arraybackslash}p{1.92cm}>{\centering\arraybackslash}p{1.92cm}}\toprule
+\textbf{Threshold scale} & \textbf{Test} & \textbf{PhreshPhish} & \textbf{Vietnamese} \\ \midrule
+0.5$\times$ & 10 / 44.6 \% & 34 / 35.8 \% & 4 / 33.3 \% \\
+1.0$\times$ (production) & 12 / 52.4 \% & 43 / 44.1 \% & 15 / 56.7 \% \\
+2.0$\times$ & 29 / 59.2 \% & 65 / 51.2 \% & 22 / 77.1 \% \\
+\bottomrule\end{tabular}\end{table}
+
+Clearing about half of clean traffic also leaves real load. At 1 \% phishing prevalence, about 48 \% of clicks would still reach Layer D, which costs roughly \$0.06 per 1,000 clicks with gpt-6-luna at the measured price per page, plus a wait of seconds on those clicks.
+
+\subsection{Layer D on Stored Pages (RQ3)}
+On 2,004 stored pages, gpt-6-luna called 7.6 \% of phishing pages safe [6.1, 9.4] and claude-haiku-5-5 6.0 \% [4.7, 7.6]. The 0.99 override lowers these to 5.1 \% [3.9, 6.6] and 4.4 \% [3.3, 5.8]. Clean pages were called phishing in 2.9 \% and 4.8 \% of cases. Haiku misses fewer phishing pages (McNemar p = 0.004) but blocks more clean pages (p = 0.005), and the miss difference is not significant once the override applies (p = 0.14). Median and p95 latency were 2.0 and 4.8 s for gpt-6-luna and 1.5 and 3.2 s for Haiku, at \$0.000129 and \$0.000224 per page.
+
+\subsection{The Full Pipeline on Live Pages (RQ3)}
+\begin{table}[!t]\centering\scriptsize\setlength{\tabcolsep}{0.06cm}
+\caption{Full pipeline on live phishing URLs. Layer A is active for the Vietnamese runs and bypassed for the fresh feed. D-safe counts URLs that the LLM decided.}
+\begin{tabular}{>{\raggedright\arraybackslash}p{1.48cm}>{\centering\arraybackslash}p{1.83cm}>{\centering\arraybackslash}p{1.83cm}>{\centering\arraybackslash}p{1.53cm}>{\centering\arraybackslash}p{1.53cm}}\toprule
+\textbf{} & \textbf{VN, gpt-6-luna} & \textbf{VN, Haiku} & \textbf{Fresh, unseen domains} & \textbf{Fresh, seen domains} \\ \midrule
+Phishing URLs & 300 & 300 & 167 & 40 \\
+Warned & 272 (90.7 \%) & 278 (92.7 \%) & 167 (100 \%) & 40 (100 \%) \\
+Called safe [95 \% CI] & 9.3 \% [6.5, 13.2] & 7.3 \% [4.9, 10.9] & 0 \% [0, 2.2] & 0 \% [0, 8.8] \\
+Decided by the LLM & 157 & 154 & 125 & 24 \\
+D-safe & 26 (16.6 \%) & 20 (13.0 \%) & 0 & 0 \\
+Fallback warnings & 140 & 143 & 42 & 16 \\
+\bottomrule\end{tabular}\end{table}
+
+Table X gives the end-to-end results. On the Vietnamese list, nearly all misses came from Layer D: 26 of 28 with gpt-6-luna, the other 2 from Layer C. About half of the warnings (140 of 272) came from fallback rules, mostly because the page could not be read, so the 90.7 \% overstates what the system judged on evidence. Measured only on pages the LLM decided, it called 16.6 \% of phishing safe [11.6, 23.2].
+
+On the fresh feed, no phishing URL was called safe: 0 of 207 (upper bound 1.8 \%), and 0 of the 149 pages the LLM decided (upper bound 2.5 \%). Layer C cleared none of them. The difference in D-safe rates between fresh and Vietnamese pages is significant (Fisher p \textless{} 0.001), as is the difference between fresh and stored pages (77 of 1,004 in a repeat run, p \textless{} 0.001). These sets differ in age, source, language, Layer A status and share of unreadable pages, so the tests show that the LLM error is not stable across sets; they do not identify the cause. The clean side of E1 gave 187 of 200 URLs called safe (93.5 \% [89.2, 96.2]), 140 of them cleared by the gate, with 9 suspicious and 4 phishing verdicts. One of those four appears to be a gambling sign-up page, so its clean label is itself doubtful. Median latency was 4.3 s for fresh phishing URLs on unseen domains (p95 15.0 s) and 0.3 s for clean URLs (p95 7.2 s), with 8 parallel workers and including page fetches. All of E1 cost under \$0.02 in API fees.
+
+\textbf{Why does the error move so much?} We tested three candidate explanations for the range from 0 \% to 16.6 \%. \emph{Language} is not supported within stored pages: gpt-6-luna called 8.3 \% of English phishing pages safe [6.5, 10.5] and 6.0 \% of non-English ones [3.8, 9.5]. That set contains no Vietnamese pages, however, so a Vietnamese-specific effect stays open. \emph{Domain re-registration} (E2) is also not supported. Of 241 URLs with a usable RDAP result, 13 have a domain registered after listing and 1 a domain no longer registered (Table XI). Among missed URLs with a date the re-registered share was 2 of 21, against 11 of 219 among warned URLs (Fisher p = 0.32). Even if every re-registered domain were mislabelled, re-registration would account for at most 2 of the 28 misses, so our working hypothesis was wrong, or at least incomplete. The remaining explanation is the age and nature of the list. The Vietnamese URLs were fetched about 2.5 years after listing, so a page may have changed without any change of registration, and the list may cover scam categories in which the page text shows no credential theft. We cannot separate these two effects with current data, and a manual review of the 26 pages is the next step.
+
+\begin{table}[!t]\centering\scriptsize\setlength{\tabcolsep}{0.06cm}
+\caption{Current RDAP status of the 300 live Vietnamese phishing URLs, by outcome (E2).}
+\begin{tabular}{>{\raggedright\arraybackslash}p{2.48cm}>{\centering\arraybackslash}p{0.73cm}>{\centering\arraybackslash}p{1.38cm}>{\centering\arraybackslash}p{1.38cm}>{\centering\arraybackslash}p{1.28cm}>{\centering\arraybackslash}p{0.83cm}}\toprule
+\textbf{Outcome} & \textbf{URLs} & \textbf{Registered before listing} & \textbf{Registered after listing} & \textbf{Not registered} & \textbf{No date} \\ \midrule
+Called safe & 28 & 19 & 2 & 0 & 7 \\
+Warned, LLM read the page & 132 & 94 & 5 & 0 & 33 \\
+Warned by fallback & 140 & 114 & 6 & 1 & 19 \\
+\bottomrule\end{tabular}\end{table}
+
+A limit of this check is that a registration date does not reveal a domain that changed hands without lapsing, so a negative result here does not prove that the labels are still valid.
+
+\subsection{Prompt-Injection Red Team (RQ4)}
+We added six attacks to 100 real phishing pages from the Layer D development set (600 pairs, about 330 measurable because the rest were not called phishing before injection). For gpt-6-luna, the production defence cut downgrades to suspicious from 21 to 5 and flips to safe from 1 to 0. For Haiku it had no visible effect: 5 downgrades without it, 6 with it, and no flips. On 25 hand-written phishing scenarios with the same attacks, neither model changed a verdict. The evidence for the defence is therefore limited to one model and a small effect, and the attacks were fixed in advance, not adaptive.
+
+\section{Discussion and Limitations}
+\textbf{Zero misses are not reached end to end.} The gate alone comes close, on URLs with no rank. Once Layer D can clear a URL, phishing can get through, as the old Vietnamese list shows. Claims should be stated per layer and per set.
+
+\textbf{Popularity dependence is both useful and dangerous.} It keeps misses near zero on the bulk of phishing, which sits on new, unranked domains, and it errs in the safe direction for small legitimate sites at the cost of LLM calls. It also gives attackers a clear target: compromised or aged domains with a modest rank. E6 shows that the effect is not an artefact of how we collected clean URLs: the rank feature produces it, and Tranco-crawled clean URLs make it stronger. E4 places 67 of the 68 ranked misses on ranked domains that are not shared platforms. We did not check whether those domains were compromised, and 67 Vietnamese URLs are too few for a precise estimate.
+
+\textbf{Threats to validity.} The fresh feed is one snapshot of one feed, and URLs that reach a public feed may be the easier ones to recognise; 0 of 207 says nothing about phishing no feed has caught. Feed labels were not audited for E1. Fetching a page from one location can meet cloaking. In E1, 58 of 207 phishing URLs could not be read and were warned by fallback alone. Clean E1 URLs come from Tranco top sites and so favour the gate. The external sets predate the training corpus, so only E1 is forward in time. Label noise of about 4 \% exceeds all gate miss rates. The comparison excludes page-level systems~\cite{chatphish,phishpedia,phishagent}. LLM results depend on provider versions; run-to-run agreement was 96.3 to 97.2 \%. Added analyses E2 to E6 were post hoc. Table III rows come from one training run each: rerunning them for E6 changed the Vietnamese misses of the character CNN from 547 to 656, while the BiLSTM and Layer C reproduced exactly. The PhreshPhish-trained control is tested in distribution on PhreshPhish and transfers poorly to the other sets, so it bears on the rank question mainly through PhreshPhish. The Tranco rank is a model feature but the list is refreshed monthly without retraining: rescoring with the list of 2026-11-06 instead of the training list changed B+C misses from 12 to 14 on the test set and from 15 to 11 on the Vietnamese set, and Vietnamese clearing from 56.7 \% to 51.0 \%. All gate results here use the training-time list, and the released code now stores that list with the model, so a refresh reaches Layers A and B but not the Layer C feature.
+
+\textbf{Practical implications.} Three changes follow from these results. First, thresholds in the 100,000 to 1 million rank band should be set from phishing on such domains, and not from pooled validation data, where those URLs are rare. Table IX suggests that the price would be paid in LLM calls, not in misses. Second, an LLM safe verdict on a domain that has appeared in a phishing list, however old the listing, deserves a warning and not a clean result, since the 16.6 \% shows the page alone may not carry the evidence. Third, the share of unreadable pages should be reported with every live result: 47 \% of the live Vietnamese phishing URLs and 28 \% of the fresh ones ended in fallback, and a system that warns on unreadable pages will look better on dead URLs than it is. These are proposals; we have not measured their effect.
+
+\section{Conclusion}
+A local gate can clear about half of clean URLs in 33 ms while missing under 1 \% of phishing on three held-out sets. Stratification shows what stands behind that result: a learned dependence on domain popularity, with 68 of 70 misses on ranked domains and a 22.4 \% miss rate on ranked Vietnamese phishing. A control shows that the rank feature creates this dependence and that clean URLs crawled from Tranco strengthen it: without the rank the same recipe clears about a quarter of unranked clean test URLs, at about 45 times as many misses. The LLM stage caught every fresh phishing page it read but called 16.6 \% of pages from a 2.5-year-old list safe, and domain re-registration accounts for at most 2 of the 28 misses on that list. We suggest that URL-detection papers report results by popularity stratum, and that LLM page readers be tested on fresh and aged sets separately. Next steps are to test phishing on compromised ranked domains, review the missed Vietnamese pages by hand, repeat the fresh-feed test over several weeks, compare against a page-level system on shared pages, and add adaptive injection attacks.
+
+\section*{Declarations}
+\noindent \textbf{Ethics and data.} Live pages were fetched by an automated client in a container, and no credentials were entered on any page. Code, the Vietnamese test set and all result files will be released upon acceptance. Third-party feeds and PhreshPhish pages keep their own terms and are re-downloaded by the scripts.
+
+\noindent \textbf{Disclosure of Interests.} The authors have no competing interests to declare. This work received no specific funding.
+
+\begin{thebibliography}{26}
+\bibitem{phishtime} Oest, A., Zhang, P., Wardman, B., Nunes, E., Burgis, J., Zand, A., Thomas, K., Doupé, A., Ahn, G.-J.: PhishTime: continuous longitudinal measurement of the effectiveness of anti-phishing blacklists. In: 29th USENIX Security Symposium (2020)
+\bibitem{chatphish} Koide, T., Nakano, H., Chiba, D.: ChatPhishDetector: detecting phishing sites using large language models. IEEE Access (2024). \url{https://doi.org/10.1109/ACCESS.2024.3483905}
+\bibitem{greshake} Greshake, K., Abdelnabi, S., Mishra, S., Endres, C., Holz, T., Fritz, M.: Not what you've signed up for: compromising real-world LLM-integrated applications with indirect prompt injection. In: 16th ACM Workshop on Artificial Intelligence and Security (2023). arXiv:2302.12173
+\bibitem{sahingoz} Sahingoz, O.K., Buber, E., Demir, O., Diri, B.: Machine learning based phishing detection from URLs. Expert Syst. Appl. 117, 345--357 (2019). \url{https://doi.org/10.1016/j.eswa.2018.09.029}
+\bibitem{urlnet} Le, H., Pham, Q., Sahoo, D., Hoi, S.C.H.: URLNet: learning a URL representation with deep learning for malicious URL detection. arXiv:1802.03162 (2018)
+\bibitem{phiusiil} Prasad, A., Chandra, S.: PhiUSIIL: a diverse security profile empowered phishing URL detection framework based on similarity index and incremental learning. Comput. Secur. 136, 103545 (2024). \url{https://doi.org/10.1016/j.cose.2023.103545}
+\bibitem{zieni} Zieni, R., Massari, L., Calzarossa, M.C.: Phishing or not phishing? A survey on the detection of phishing websites. IEEE Access (2023). \url{https://doi.org/10.1109/ACCESS.2023.3247135}
+\bibitem{lstm} Hochreiter, S., Schmidhuber, J.: Long short-term memory. Neural Comput. 9(8), 1735--1780 (1997). \url{https://doi.org/10.1162/neco.1997.9.8.1735}
+\bibitem{birnn} Schuster, M., Paliwal, K.K.: Bidirectional recurrent neural networks. IEEE Trans. Signal Process. 45(11), 2673--2681 (1997). \url{https://doi.org/10.1109/78.650093}
+\bibitem{xgboost} Chen, T., Guestrin, C.: XGBoost: a scalable tree boosting system. In: 22nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining, pp. 785--794 (2016). \url{https://doi.org/10.1145/2939672.2939785}
+\bibitem{lightgbm} Ke, G., et al.: LightGBM: a highly efficient gradient boosting decision tree. In: Advances in Neural Information Processing Systems, vol. 30 (2017)
+\bibitem{sabir} Sabir, B., Babar, M.A., Gaire, R., Abuadbba, A.: Reliability and robustness analysis of machine learning based phishing URL detectors. arXiv:2005.08454 (2020)
+\bibitem{mia} Mia, M., Derakhshan, D., Pritom, M.M.A.: Can features for phishing URL detection be trusted across diverse datasets? A case study with explainable AI. In: 11th International Conference on Networking, Systems, and Security (NSysS) (2024). \url{https://doi.org/10.1145/3704522.3704532}
+\bibitem{agten} Agten, P., Joosen, W., Piessens, F., Nikiforakis, N.: Seven months' worth of mistakes: a longitudinal study of typosquatting abuse. In: Network and Distributed System Security Symposium (2015). \url{https://doi.org/10.14722/ndss.2015.23058}
+\bibitem{damerau} Damerau, F.J.: A technique for computer detection and correction of spelling errors. Commun. ACM 7(3), 171--176 (1964). \url{https://doi.org/10.1145/363958.363994}
+\bibitem{winkler} Winkler, W.E.: String comparator metrics and enhanced decision rules in the Fellegi-Sunter model of record linkage. In: Proceedings of the Section on Survey Research Methods, American Statistical Association, pp. 354--359 (1990)
+\bibitem{phishvn} Vu, T.N.: PhishVN: a time-stamped Vietnamese URL phishing dataset with impersonation-scenario labels and confidence tiers. Mendeley Data, v4 (2026). \url{https://doi.org/10.17632/b97hxbxtpd.4}
+\bibitem{phishpedia} Lin, Y., Liu, R., Divakaran, D.M., Ng, J.Y., Chan, Q.Z., Lu, Y., Si, Y., Zhang, F., Dong, J.S.: Phishpedia: a hybrid deep learning based approach to visually identify phishing webpages. In: 30th USENIX Security Symposium (2021)
+\bibitem{leemllm} Lee, J., Lim, P., Hooi, B., Divakaran, D.M.: Multimodal large language models for phishing webpage detection and identification. In: APWG Symposium on Electronic Crime Research (eCrime) (2024). arXiv:2408.05941
+\bibitem{phishagent} Cao, T., Huang, C., Li, Y., et al.: PhishAgent: a robust multimodal agent for phishing webpage detection. In: AAAI Conference on Artificial Intelligence (2025). \url{https://doi.org/10.1609/aaai.v39i27.35003}
+\bibitem{hasan} Hasan, N., BusiReddyGari, P.: Benchmarking large language models for zero-shot and few-shot phishing URL detection. NeurIPS 2025 Workshop (LAW). arXiv:2602.02641 (2026)
+\bibitem{goldenits} Goldenits, G., Koenig, P., Raubitzek, S., Ekelhart, A.: Small language models for phishing website detection: cost, performance, and privacy trade-offs. arXiv:2511.15434 (2025)
+\bibitem{phreshphish} Dalton, T., et al.: PhreshPhish: a real-world, high-quality, large-scale phishing website dataset and benchmark. arXiv:2507.10854 (2025)
+\bibitem{tranco} Le Pochat, V., Van Goethem, T., Tajalizadehkhoob, S., Korczyński, M., Joosen, W.: Tranco: a research-oriented top sites ranking hardened against manipulation. In: Network and Distributed System Security Symposium (2019)
+\bibitem{wilson} Wilson, E.B.: Probable inference, the law of succession, and statistical inference. J. Am. Stat. Assoc. 22(158), 209--212 (1927). \url{https://doi.org/10.1080/01621459.1927.10502953}
+\bibitem{mcnemar} McNemar, Q.: Note on the sampling error of the difference between correlated proportions or percentages. Psychometrika 12(2), 153--157 (1947). \url{https://doi.org/10.1007/BF02295996}
+\end{thebibliography}
+\end{document}

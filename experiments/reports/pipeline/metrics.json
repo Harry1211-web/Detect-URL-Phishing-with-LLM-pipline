@@ -1,0 +1,410 @@
+{
+  "n_test": 81225,
+  "n_phishing": 38800,
+  "n_verified_phishing": 5549,
+  "B_flags_on_clean": 114,
+  "B_flags_on_phishing": 3053,
+  "suspect_phishing_labels": {
+    "popular_homepage": 17,
+    "re_registered": 0,
+    "official_domain": 10,
+    "total": 27
+  },
+  "classifier_url_only": {
+    "host_branch_used_rows": 0,
+    "by_threshold": {
+      "val_recall_0.99": {
+        "with_A": {
+          "phishing_blocked_by_A": 29272,
+          "phishing_sent_to_llm": 9268,
+          "phishing_labelled_clean": 260,
+          "verified_phishing_labelled_clean": 3,
+          "phishing_miss_rate": 0.006701,
+          "clean_recognized_rate": 0.5485,
+          "clean_sent_to_llm_rate": 0.4514
+        },
+        "without_A": {
+          "phishing_blocked_by_A": 0,
+          "phishing_sent_to_llm": 38308,
+          "phishing_labelled_clean": 492,
+          "verified_phishing_labelled_clean": 72,
+          "phishing_miss_rate": 0.01268,
+          "clean_recognized_rate": 0.5485,
+          "clean_sent_to_llm_rate": 0.4515
+        }
+      },
+      "val_recall_0.995": {
+        "with_A": {
+          "phishing_blocked_by_A": 29272,
+          "phishing_sent_to_llm": 9401,
+          "phishing_labelled_clean": 127,
+          "verified_phishing_labelled_clean": 2,
+          "phishing_miss_rate": 0.003273,
+          "clean_recognized_rate": 0.4739,
+          "clean_sent_to_llm_rate": 0.526
+        },
+        "without_A": {
+          "phishing_blocked_by_A": 0,
+          "phishing_sent_to_llm": 38532,
+          "phishing_labelled_clean": 268,
+          "verified_phishing_labelled_clean": 47,
+          "phishing_miss_rate": 0.006907,
+          "clean_recognized_rate": 0.4739,
+          "clean_sent_to_llm_rate": 0.5261
+        }
+      },
+      "val_recall_0.996": {
+        "with_A": {
+          "phishing_blocked_by_A": 29272,
+          "phishing_sent_to_llm": 9421,
+          "phishing_labelled_clean": 107,
+          "verified_phishing_labelled_clean": 1,
+          "phishing_miss_rate": 0.002758,
+          "clean_recognized_rate": 0.4509,
+          "clean_sent_to_llm_rate": 0.5489
+        },
+        "without_A": {
+          "phishing_blocked_by_A": 0,
+          "phishing_sent_to_llm": 38565,
+          "phishing_labelled_clean": 235,
+          "verified_phishing_labelled_clean": 43,
+          "phishing_miss_rate": 0.006057,
+          "clean_recognized_rate": 0.451,
+          "clean_sent_to_llm_rate": 0.549
+        }
+      },
+      "val_recall_0.997": {
+        "with_A": {
+          "phishing_blocked_by_A": 29272,
+          "phishing_sent_to_llm": 9463,
+          "phishing_labelled_clean": 65,
+          "verified_phishing_labelled_clean": 0,
+          "phishing_miss_rate": 0.001675,
+          "clean_recognized_rate": 0.4179,
+          "clean_sent_to_llm_rate": 0.582
+        },
+        "without_A": {
+          "phishing_blocked_by_A": 0,
+          "phishing_sent_to_llm": 38623,
+          "phishing_labelled_clean": 177,
+          "verified_phishing_labelled_clean": 37,
+          "phishing_miss_rate": 0.004562,
+          "clean_recognized_rate": 0.4179,
+          "clean_sent_to_llm_rate": 0.5821
+        }
+      },
+      "val_recall_0.998": {
+        "with_A": {
+          "phishing_blocked_by_A": 29272,
+          "phishing_sent_to_llm": 9496,
+          "phishing_labelled_clean": 32,
+          "verified_phishing_labelled_clean": 0,
+          "phishing_miss_rate": 0.000825,
+          "clean_recognized_rate": 0.3705,
+          "clean_sent_to_llm_rate": 0.6293
+        },
+        "without_A": {
+          "phishing_blocked_by_A": 0,
+          "phishing_sent_to_llm": 38682,
+          "phishing_labelled_clean": 118,
+          "verified_phishing_labelled_clean": 31,
+          "phishing_miss_rate": 0.003041,
+          "clean_recognized_rate": 0.3705,
+          "clean_sent_to_llm_rate": 0.6295
+        }
+      },
+      "val_recall_0.999": {
+        "with_A": {
+          "phishing_blocked_by_A": 29272,
+          "phishing_sent_to_llm": 9524,
+          "phishing_labelled_clean": 4,
+          "verified_phishing_labelled_clean": 0,
+          "phishing_miss_rate": 0.000103,
+          "clean_recognized_rate": 0.2399,
+          "clean_sent_to_llm_rate": 0.76
+        },
+        "without_A": {
+          "phishing_blocked_by_A": 0,
+          "phishing_sent_to_llm": 38769,
+          "phishing_labelled_clean": 31,
+          "verified_phishing_labelled_clean": 9,
+          "phishing_miss_rate": 0.000799,
+          "clean_recognized_rate": 0.2399,
+          "clean_sent_to_llm_rate": 0.7601
+        }
+      },
+      "val_recall_1.0": {
+        "with_A": {
+          "phishing_blocked_by_A": 29272,
+          "phishing_sent_to_llm": 9528,
+          "phishing_labelled_clean": 0,
+          "verified_phishing_labelled_clean": 0,
+          "phishing_miss_rate": 0.0,
+          "clean_recognized_rate": 0.0872,
+          "clean_sent_to_llm_rate": 0.9127
+        },
+        "without_A": {
+          "phishing_blocked_by_A": 0,
+          "phishing_sent_to_llm": 38797,
+          "phishing_labelled_clean": 3,
+          "verified_phishing_labelled_clean": 1,
+          "phishing_miss_rate": 7.7e-05,
+          "clean_recognized_rate": 0.0872,
+          "clean_sent_to_llm_rate": 0.9128
+        }
+      }
+    },
+    "production_threshold": {
+      "with_A": {
+        "phishing_blocked_by_A": 29272,
+        "phishing_sent_to_llm": 9496,
+        "phishing_labelled_clean": 32,
+        "verified_phishing_labelled_clean": 0,
+        "phishing_miss_rate": 0.000825,
+        "clean_recognized_rate": 0.3705,
+        "clean_sent_to_llm_rate": 0.6293
+      },
+      "without_A": {
+        "phishing_blocked_by_A": 0,
+        "phishing_sent_to_llm": 38682,
+        "phishing_labelled_clean": 118,
+        "verified_phishing_labelled_clean": 31,
+        "phishing_miss_rate": 0.003041,
+        "clean_recognized_rate": 0.3705,
+        "clean_sent_to_llm_rate": 0.6295
+      }
+    },
+    "production_threshold_trusted_labels": {
+      "with_A": {
+        "phishing_blocked_by_A": 29262,
+        "phishing_sent_to_llm": 9479,
+        "phishing_labelled_clean": 32,
+        "verified_phishing_labelled_clean": 0,
+        "phishing_miss_rate": 0.000825,
+        "clean_recognized_rate": 0.3705,
+        "clean_sent_to_llm_rate": 0.6293
+      },
+      "without_A": {
+        "phishing_blocked_by_A": 0,
+        "phishing_sent_to_llm": 38655,
+        "phishing_labelled_clean": 118,
+        "verified_phishing_labelled_clean": 31,
+        "phishing_miss_rate": 0.003043,
+        "clean_recognized_rate": 0.3705,
+        "clean_sent_to_llm_rate": 0.6295
+      }
+    }
+  },
+  "classifier_with_host_features": {
+    "host_branch_used_rows": 81225,
+    "by_threshold": {
+      "val_recall_0.99": {
+        "with_A": {
+          "phishing_blocked_by_A": 29272,
+          "phishing_sent_to_llm": 8764,
+          "phishing_labelled_clean": 764,
+          "verified_phishing_labelled_clean": 3,
+          "phishing_miss_rate": 0.019691,
+          "clean_recognized_rate": 0.845,
+          "clean_sent_to_llm_rate": 0.1548
+        },
+        "without_A": {
+          "phishing_blocked_by_A": 0,
+          "phishing_sent_to_llm": 37795,
+          "phishing_labelled_clean": 1005,
+          "verified_phishing_labelled_clean": 55,
+          "phishing_miss_rate": 0.025902,
+          "clean_recognized_rate": 0.8451,
+          "clean_sent_to_llm_rate": 0.1549
+        }
+      },
+      "val_recall_0.995": {
+        "with_A": {
+          "phishing_blocked_by_A": 29272,
+          "phishing_sent_to_llm": 9416,
+          "phishing_labelled_clean": 112,
+          "verified_phishing_labelled_clean": 1,
+          "phishing_miss_rate": 0.002887,
+          "clean_recognized_rate": 0.7136,
+          "clean_sent_to_llm_rate": 0.2862
+        },
+        "without_A": {
+          "phishing_blocked_by_A": 0,
+          "phishing_sent_to_llm": 38612,
+          "phishing_labelled_clean": 188,
+          "verified_phishing_labelled_clean": 29,
+          "phishing_miss_rate": 0.004845,
+          "clean_recognized_rate": 0.7137,
+          "clean_sent_to_llm_rate": 0.2863
+        }
+      },
+      "val_recall_0.996": {
+        "with_A": {
+          "phishing_blocked_by_A": 29272,
+          "phishing_sent_to_llm": 9484,
+          "phishing_labelled_clean": 44,
+          "verified_phishing_labelled_clean": 1,
+          "phishing_miss_rate": 0.001134,
+          "clean_recognized_rate": 0.673,
+          "clean_sent_to_llm_rate": 0.3269
+        },
+        "without_A": {
+          "phishing_blocked_by_A": 0,
+          "phishing_sent_to_llm": 38707,
+          "phishing_labelled_clean": 93,
+          "verified_phishing_labelled_clean": 21,
+          "phishing_miss_rate": 0.002397,
+          "clean_recognized_rate": 0.673,
+          "clean_sent_to_llm_rate": 0.327
+        }
+      },
+      "val_recall_0.997": {
+        "with_A": {
+          "phishing_blocked_by_A": 29272,
+          "phishing_sent_to_llm": 9502,
+          "phishing_labelled_clean": 26,
+          "verified_phishing_labelled_clean": 1,
+          "phishing_miss_rate": 0.00067,
+          "clean_recognized_rate": 0.6584,
+          "clean_sent_to_llm_rate": 0.3415
+        },
+        "without_A": {
+          "phishing_blocked_by_A": 0,
+          "phishing_sent_to_llm": 38737,
+          "phishing_labelled_clean": 63,
+          "verified_phishing_labelled_clean": 15,
+          "phishing_miss_rate": 0.001624,
+          "clean_recognized_rate": 0.6584,
+          "clean_sent_to_llm_rate": 0.3416
+        }
+      },
+      "val_recall_0.998": {
+        "with_A": {
+          "phishing_blocked_by_A": 29272,
+          "phishing_sent_to_llm": 9510,
+          "phishing_labelled_clean": 18,
+          "verified_phishing_labelled_clean": 1,
+          "phishing_miss_rate": 0.000464,
+          "clean_recognized_rate": 0.6412,
+          "clean_sent_to_llm_rate": 0.3587
+        },
+        "without_A": {
+          "phishing_blocked_by_A": 0,
+          "phishing_sent_to_llm": 38757,
+          "phishing_labelled_clean": 43,
+          "verified_phishing_labelled_clean": 11,
+          "phishing_miss_rate": 0.001108,
+          "clean_recognized_rate": 0.6412,
+          "clean_sent_to_llm_rate": 0.3588
+        }
+      },
+      "val_recall_0.999": {
+        "with_A": {
+          "phishing_blocked_by_A": 29272,
+          "phishing_sent_to_llm": 9528,
+          "phishing_labelled_clean": 0,
+          "verified_phishing_labelled_clean": 0,
+          "phishing_miss_rate": 0.0,
+          "clean_recognized_rate": 0.3478,
+          "clean_sent_to_llm_rate": 0.652
+        },
+        "without_A": {
+          "phishing_blocked_by_A": 0,
+          "phishing_sent_to_llm": 38796,
+          "phishing_labelled_clean": 4,
+          "verified_phishing_labelled_clean": 3,
+          "phishing_miss_rate": 0.000103,
+          "clean_recognized_rate": 0.3478,
+          "clean_sent_to_llm_rate": 0.6522
+        }
+      },
+      "val_recall_1.0": {
+        "with_A": {
+          "phishing_blocked_by_A": 29272,
+          "phishing_sent_to_llm": 9528,
+          "phishing_labelled_clean": 0,
+          "verified_phishing_labelled_clean": 0,
+          "phishing_miss_rate": 0.0,
+          "clean_recognized_rate": 0.1738,
+          "clean_sent_to_llm_rate": 0.8261
+        },
+        "without_A": {
+          "phishing_blocked_by_A": 0,
+          "phishing_sent_to_llm": 38800,
+          "phishing_labelled_clean": 0,
+          "verified_phishing_labelled_clean": 0,
+          "phishing_miss_rate": 0.0,
+          "clean_recognized_rate": 0.1738,
+          "clean_sent_to_llm_rate": 0.8262
+        }
+      }
+    },
+    "production_threshold": {
+      "with_A": {
+        "phishing_blocked_by_A": 29272,
+        "phishing_sent_to_llm": 9524,
+        "phishing_labelled_clean": 4,
+        "verified_phishing_labelled_clean": 0,
+        "phishing_miss_rate": 0.000103,
+        "clean_recognized_rate": 0.5243,
+        "clean_sent_to_llm_rate": 0.4755
+      },
+      "without_A": {
+        "phishing_blocked_by_A": 0,
+        "phishing_sent_to_llm": 38788,
+        "phishing_labelled_clean": 12,
+        "verified_phishing_labelled_clean": 3,
+        "phishing_miss_rate": 0.000309,
+        "clean_recognized_rate": 0.5243,
+        "clean_sent_to_llm_rate": 0.4757
+      }
+    },
+    "production_threshold_trusted_labels": {
+      "with_A": {
+        "phishing_blocked_by_A": 29262,
+        "phishing_sent_to_llm": 9507,
+        "phishing_labelled_clean": 4,
+        "verified_phishing_labelled_clean": 0,
+        "phishing_miss_rate": 0.000103,
+        "clean_recognized_rate": 0.5243,
+        "clean_sent_to_llm_rate": 0.4755
+      },
+      "without_A": {
+        "phishing_blocked_by_A": 0,
+        "phishing_sent_to_llm": 38761,
+        "phishing_labelled_clean": 12,
+        "verified_phishing_labelled_clean": 3,
+        "phishing_miss_rate": 0.000309,
+        "clean_recognized_rate": 0.5243,
+        "clean_sent_to_llm_rate": 0.4757
+      }
+    }
+  },
+  "latency_ms_single_url": {
+    "A": {
+      "p50": 0.125,
+      "p95": 0.159,
+      "max": 0.195
+    },
+    "B": {
+      "p50": 0.52,
+      "p95": 1.184,
+      "max": 2.34
+    },
+    "C": {
+      "p50": 32.74,
+      "p95": 35.164,
+      "max": 37.53
+    },
+    "C_host_lookup": {
+      "p50": 0.0,
+      "p95": 0.0,
+      "max": 0.0
+    },
+    "total": {
+      "p50": 33.455,
+      "p95": 35.945,
+      "max": 39.0
+    }
+  }
+}

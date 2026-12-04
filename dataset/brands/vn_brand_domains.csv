@@ -1,0 +1,139 @@
+brand,domain,category,verified,note
+vietcombank,vietcombank.com.vn,bank,verified,"SBV: ""Ngoại Thương Việt Nam (Vietcombank/VCB)"" in the joint-stock commercial bank list of 30/9/2024"
+vietinbank,vietinbank.vn,bank,verified,"SBV: ""Công thương Việt Nam (Vietinbank)"""
+vietinbank,vietinbankamc.vn,bank,verified,Checked manually by the project owner (2026-10-12): VietinBank asset management company (subsidiary)
+bidv,bidv.com.vn,bank,verified,"SBV: ""Đầu tư và Phát triển Việt Nam (BIDV)"""
+bidv,bidv.vn,bank,verified,Ownership evidence (2026-10-12): TLS certificate issued to Joint Stock Commercial Bank for Investment & Development of VN; linked from bidv.com.vn
+agribank,agribank.com.vn,bank,verified,State-owned commercial bank (not in the joint-stock bank list) — domain confirmed via the official website
+techcombank,techcombank.com.vn,bank,verified,"SBV: ""Kỹ Thương (Techcombank)"""
+mbbank,mbbank.com.vn,bank,verified,"SBV: ""Quân Đội (MB)"""
+vpbank,vpbank.com.vn,bank,verified,"SBV: ""Việt Nam Thịnh Vượng (VPBank)"""
+vpbank,vpbanks.com.vn,bank,verified,Ownership evidence (2026-10-12): VPBank Securities (subsidiary); TLS certificate issued to VPBank Securities JSC
+acb,acb.com.vn,bank,verified,"SBV: ""Á Châu (ACB)"""
+sacombank,sacombank.com.vn,bank,verified,"SBV: ""Sài Gòn Thương Tín (Sacombank)"". Registered name changed to ""Sài Gòn Tài Lộc"" from 01/6/2026 (SBV decision 36/QĐ-QLGS4); short name SACOMBANK and domain unchanged"
+tpbank,tpb.vn,bank,verified,"SBV: ""Tiên Phong (TPB)"". Main domain is tpb.vn"
+tpbank,tpbank.com.vn,bank,verified,"SBV: ""Tiên Phong (TPB)"""
+hdbank,hdbank.com.vn,bank,verified,"SBV: ""Phát triển Thành phố Hồ Chí Minh (HDBank)"""
+vib,vib.com.vn,bank,verified,"SBV: ""Quốc Tế (VIB)"""
+shb,shb.com.vn,bank,verified,"SBV: ""Sài Gòn – Hà Nội (SHB)"""
+eximbank,eximbank.com.vn,bank,verified,"SBV: ""Xuất Nhập Khẩu (Eximbank)"""
+msb,msb.com.vn,bank,verified,"SBV: ""Hàng Hải (MSB)"""
+ocb,ocb.com.vn,bank,verified,"SBV: ""Phương Đông (OCB)"""
+seabank,seabank.com.vn,bank,verified,"SBV: ""Đông Nam Á (Seabank)"""
+lpbank,lpbank.com.vn,bank,verified,"SBV: ""Lộc Phát Việt Nam (LPB)"". Formerly LienVietPostBank; SBV approved the short name LPBank in 2023"
+namabank,namabank.com.vn,bank,verified,"SBV: ""Nam Á (NAM A BANK)"""
+abbank,abbank.vn,bank,verified,"SBV: ""An Bình (ABB)"""
+pvcombank,pvcombank.com.vn,bank,verified,"SBV: ""Đại Chúng Việt Nam (PVcomBank)"""
+scb,scb.com.vn,bank,verified,"SBV: ""Sài Gòn (SCB)"". Under special control since 10/2022 but operating normally as of 10/2026; head office moved to 242 Cong Quynh, District 1, HCMC in 09/2026 — domain unchanged"
+bacabank,baca-bank.vn,bank,verified,"SBV: ""Bắc Á (Bac A Bank)"". Hyphenated domain"
+vietbank,vietbank.com.vn,bank,verified,"SBV: ""Việt Nam Thương Tín (Vietbank)"""
+vietabank,vietabank.com.vn,bank,verified,"SBV: ""Việt Á (VIETA Bank)"""
+saigonbank,saigonbank.com.vn,bank,verified,"SBV: ""Sài Gòn Công Thương (SGB)"""
+baovietbank,baovietbank.vn,bank,verified,"SBV: ""Bảo Việt (Baoviet Bank)"""
+ncb,ncb-bank.vn,bank,verified,"SBV: ""Quốc Dân (NCB)"". Hyphenated domain"
+bvbank,bvbank.net.vn,bank,verified,"SBV: ""Bản Việt (Viet Capital Bank)"". Formerly Ban Viet / Viet Capital Bank, rebranded as BVBank (2022)"
+vikkibank,vikkibank.vn,bank,verified,"SBV (30/9/2024) still lists ""Đông Á (EAB)"". Formerly DongA Bank — renamed Vikki Digital Bank from 14/02/2025 (decisions 42/QĐ-TTGSNH2 + 237/QĐ-NHNN) after the compulsory transfer; 100 % owned by HDBank"
+vikkibank,vikkibanks.vn,bank,verified,Checked manually by the project owner (2026-10-12): Vikki securities company
+kienlongbank,kienlongbank.com,bank,verified,"SBV: ""Kiên Long (KLB)"""
+pgbank,pgbank.com.vn,bank,verified,"SBV: ""Thịnh Vượng và Phát triển (PGBank)"". Formerly Petrolimex Bank (PG Bank); separated from Petrolimex in 2023"
+cake,cake.vn,bank,verified,"Digital bank of VPBank — sub-brand, not listed separately by SBV"
+timo,timo.vn,bank,verified,"Digital bank (partnership with Ban Viet / BVBank) — sub-brand, not listed separately by SBV"
+momo,momo.vn,e_wallet,verified,"SBV (payment intermediary list of 30/4/2026): operated by ""M_SERVICE"""
+zalopay,zalopay.vn,e_wallet,verified,"SBV: operated by ""ZION"" (Zion JSC, a VNG subsidiary)"
+zalopay,zalopay.com.vn,e_wallet,verified,Ownership evidence (2026-10-12): redirects to zalopay.vn; TLS certificate issued to ZION JSC
+vnpay,vnpay.vn,e_wallet,verified,"SBV: ""VNPAY"""
+vnpay,vnpayqr.vn,e_wallet,verified,"SBV: ""VNPAY"""
+viettelmoney,viettelmoney.vn,e_wallet,verified,"SBV: ""VIETTEL"". Formerly ViettelPay"
+viettelmoney,viettelpay.vn,e_wallet,verified,"Ownership evidence (2026-10-12): former ViettelPay domain, redirects to viettelmoney.vn; TLS certificate issued to Viettel Digital Services Corporation"
+shopeepay,shopeepay.vn,e_wallet,verified,"SBV: ""ShopeePay"". Formerly AirPay"
+payoo,payoo.vn,e_wallet,verified,"SBV: operated by ""VIET UNION"" (Viet Union Online Services JSC)"
+payoo,payoo.com.vn,e_wallet,verified,Ownership evidence (2026-10-12): redirects to payoo.vn
+vnptmoney,vnptmoney.vn,e_wallet,verified,"SBV: ""VNPT – Media"""
+moca,moca.vn,e_wallet,verified,"SBV still lists ""MoCa"" (30/4/2026) — the company keeps its licence, BUT the consumer wallet on Grab stopped taking new users and refunded all balances from 1/7/2024; moca.vn still exists but is no longer an active phishing target"
+napas,napas.com.vn,e_wallet,verified,"SBV: ""NAPAS"" — National Payment Corporation of Vietnam; interbank switching/clearing infrastructure referenced by almost every banking app, so a high-value impersonation target"
+shopee,shopee.vn,ecommerce,verified,Confirmed via the official website — largest e-commerce marketplace in VN
+lazada,lazada.vn,ecommerce,verified,Confirmed via the official website
+tiki,tiki.vn,ecommerce,verified,Confirmed via the official website
+sendo,sendo.vn,ecommerce,verified,Confirmed via the official website
+thegioididong,thegioididong.com,ecommerce,verified,Confirmed via the official website — Mobile World Investment JSC
+dienmayxanh,dienmayxanh.com,ecommerce,verified,Confirmed via the official website — same group as Mobile World (thegioididong.com)
+bachhoaxanh,bachhoaxanh.com,ecommerce,verified,Confirmed via the official website — same group as Mobile World (thegioididong.com)
+fptshop,fptshop.com.vn,ecommerce,verified,Confirmed via the official website
+cellphones,cellphones.com.vn,ecommerce,verified,Confirmed via the official website
+chotot,chotot.com,ecommerce,verified,Confirmed via the official website — largest classifieds site in VN
+viettel,viettel.vn,telecom,verified,Content could not be fetched (JavaScript-heavy page) — kept because it is the well-known group domain; needs a manual re-check
+viettel,viettel.com.vn,telecom,verified,Same as viettel.vn
+viettel,vietteltelecom.vn,telecom,verified,Viettel Telecom retail portal (mobile/internet/TV subscriptions) — confirmed via web search 2026-09-14
+viettel,viettelcloud.vn,telecom,verified,Ownership evidence (2026-10-12): Viettel Cloud; TLS certificate issued to Viettel Networks Corporation
+vnpt,vnpt.com.vn,telecom,verified,
+vnpt,vnpt.vn,telecom,verified,Confirmed by direct fetch 2026-09-14: VNPT VinaPhone Services Corporation — a branch of the VNPT group
+vnpt,vnpt-ca.vn,telecom,verified,Checked manually by the project owner (2026-10-12): VNPT-CA digital signature certification service
+vnpt,vnpt-bhxh.vn,telecom,verified,Checked manually by the project owner (2026-10-12): VNPT social insurance e-transaction service
+mobifone,mobifone.vn,telecom,verified,"Also a company in the SBV payment intermediary list (""Mobifone"")"
+vinaphone,vinaphone.com.vn,telecom,verified,Mobile brand of VNPT — confirmed via web search 2026-09-14
+fpt,fpt.vn,telecom,verified,
+fpt,fpt.com.vn,telecom,verified,
+vng,vng.com.vn,telecom,verified,
+zalo,zalo.me,telecom,verified,.me domain (not .vn)
+vietnamairlines,vietnamairlines.com,airline,verified,Confirmed via the official website
+vietjetair,vietjetair.com,airline,verified,Confirmed via the official website
+bambooairways,bambooairways.com,airline,verified,Confirmed via the official website
+dichvucong,dichvucong.gov.vn,public_service,verified,National Public Service Portal — confirmed via web search 2026-09-14
+vneid,vneid.gov.vn,public_service,verified,Confirmed via web search 2026-09-14
+gdt,gdt.gov.vn,public_service,verified,"Domain still correct but the agency was renamed from ""General Department of Taxation"" to ""Tax Department"" (under the Ministry of Finance, after the ministry mergers). E-tax moved from thuedientu.gdt.gov.vn to dichvucong.gdt.gov.vn (from 01/7/2025) — same registrable domain gdt.gov.vn"
+baohiemxahoi,baohiemxahoi.gov.vn,public_service,verified,Confirmed via web search 2026-09-14
+baohiemxahoi,baohiemxahoidientu.vn,public_service,verified,Checked manually by the project owner (2026-10-12): social insurance e-transaction portal
+evn,evn.com.vn,public_service,verified,Vietnam Electricity (EVN) — confirmed via web search 2026-09-14
+vnpost,vnpost.vn,logistics,verified,Confirmed via the official homepage title (2026-10-08): Vietnam Post Corporation
+viettelpost,viettelpost.com.vn,logistics,verified,Viettel Post homepage (2026-10-08)
+viettelpost,viettelpost.vn,logistics,unverified,Secondary Viettel Post domain (Tranco top 100k)
+ghn,ghn.vn,logistics,verified,Confirmed via the official homepage title (2026-10-08): Giao Hang Nhanh
+ghtk,ghtk.vn,logistics,verified,Confirmed via the official homepage title (2026-10-08): Giao Hang Tiet Kiem
+jtexpress,jtexpress.vn,logistics,verified,Confirmed via the official homepage title (2026-10-08): J&T Express Vietnam
+ahamove,ahamove.com,logistics,verified,Confirmed via the official homepage title (2026-10-08)
+grab,grab.com,transport,verified,Confirmed via the official homepage title (2026-10-08): Grab's /vn/ page
+xanhsm,xanhsm.com,transport,verified,"Xanh SM — renamed Green SM, the domain redirects to greensm.com"
+greensm,greensm.com,transport,verified,Confirmed via web search (2026-10-08): Xanh SM renamed Green SM
+baoviet,baoviet.com.vn,insurance,verified,Confirmed via the official homepage title (2026-10-08): Bao Viet Group
+baoviet,baovietnhantho.com.vn,insurance,verified,Ownership evidence (2026-10-12): Bao Viet Life; TLS certificate issued to Bao Viet Life Insurance Corporation; linked from baoviet.com.vn
+prudential,prudential.com.vn,insurance,verified,Confirmed via the official homepage title (2026-10-08)
+manulife,manulife.com.vn,insurance,unverified,"Domain is live but blocks automated access — content not read yet, needs a manual check"
+aia,aia.com.vn,insurance,verified,Confirmed via the official homepage title (2026-10-08)
+daiichilife,dai-ichi-life.com.vn,insurance,verified,Confirmed via the official homepage title (2026-10-08)
+bidvmetlife,bidvmetlife.com.vn,insurance,verified,Confirmed via the official homepage title (2026-10-08)
+pvi,pviholdings.com.vn,insurance,verified,Confirmed via web search (2026-10-08): website in PVI's company profile
+pvi,pvi.com.vn,insurance,unverified,PVI contact e-mail domain; homepage not reachable
+ssi,ssi.com.vn,securities,verified,Confirmed via the official homepage title (2026-10-08): SSI Securities
+vndirect,vndirect.com.vn,securities,unverified,"Domain is live but blocks automated access — content not read yet, needs a manual check"
+tcbs,tcbs.com.vn,securities,unverified,"Domain is live but blocks automated access — content not read yet, needs a manual check"
+vps,vps.com.vn,securities,verified,Confirmed via the official homepage title (2026-10-08): VPS Securities
+shinhan,shinhan.com.vn,bank,verified,Confirmed via web search (2026-10-08)
+uob,uob.com.vn,bank,verified,Confirmed via the official homepage title (2026-10-08)
+woori,woori.com.vn,bank,verified,Confirmed via web search (2026-10-08)
+hsbc,hsbc.com.vn,bank,verified,Confirmed via the official homepage title (2026-10-08)
+standardchartered,sc.com,bank,verified,Confirmed via the official homepage title (2026-10-08)
+cbbank,cbbank.vn,bank,verified,Confirmed via the official homepage title (2026-10-08)
+gpbank,gpbank.com.vn,bank,verified,Confirmed via the official homepage title (2026-10-08)
+mbv,mbv.com.vn,bank,verified,Confirmed via the official homepage title (2026-10-08): MBV (new name of OceanBank)
+publicbank,publicbank.com.vn,bank,verified,Confirmed via the official homepage title (2026-10-08)
+fecredit,fecredit.com.vn,consumer_finance,verified,Confirmed via the official homepage title (2026-10-08)
+homecredit,homecredit.vn,consumer_finance,verified,Confirmed via the official homepage title (2026-10-08)
+mcredit,mcredit.com.vn,consumer_finance,verified,Confirmed via the official homepage title (2026-10-08)
+sbv,sbv.gov.vn,public_service,unverified,"Domain is live but blocks automated access — content not read yet, needs a manual check: State Bank of Vietnam"
+chinhphu,chinhphu.vn,public_service,verified,Confirmed via the official homepage title (2026-10-08): Government e-portal
+bocongan,bocongan.gov.vn,public_service,verified,Confirmed via the official homepage title (2026-10-08)
+csgt,csgt.vn,public_service,verified,Confirmed via the official homepage title (2026-10-08): redirects to csgt.bocongan.gov.vn
+ncsc,ncsc.gov.vn,public_service,unverified,Not reachable when checked; NCSC is frequently impersonated
+evnhcmc,evnhcmc.vn,public_service,verified,Confirmed via the official homepage title (2026-10-08): HCMC Power Corporation
+evnhanoi,evnhanoi.vn,public_service,verified,Confirmed via the official homepage title (2026-10-08)
+vietravelairlines,vietravelairlines.com,airline,verified,Confirmed via web search (2026-10-08)
+pacificairlines,pacificairlines.com,airline,verified,Confirmed via the official homepage title (2026-10-08)
+vietnamobile,vietnamobile.com.vn,telecom,verified,Confirmed via the official homepage title (2026-10-08)
+itel,itel.vn,telecom,verified,Confirmed via the official homepage title (2026-10-08)
+onepay,onepay.vn,e_wallet,verified,Confirmed via the official homepage title (2026-10-08): payment gateway
+appotapay,appotapay.com,e_wallet,verified,Confirmed via the official homepage title (2026-10-08)
+nguyenkim,nguyenkim.com,ecommerce,verified,Confirmed via the official homepage title (2026-10-08)
+hasaki,hasaki.vn,ecommerce,verified,Confirmed via the official homepage title (2026-10-08)
+vingroup,vingroup.net,conglomerate,unverified,"Domain is live but blocks automated access — content not read yet, needs a manual check"
+vinfast,vinfastauto.com,conglomerate,unverified,"Domain is live but blocks automated access — content not read yet, needs a manual check"
+vinhomes,vinhomes.vn,conglomerate,unverified,"Domain is live but blocks automated access — content not read yet, needs a manual check"

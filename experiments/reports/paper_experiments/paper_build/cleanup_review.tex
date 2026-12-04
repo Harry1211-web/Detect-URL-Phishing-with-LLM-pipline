@@ -1,0 +1,55 @@
+\documentclass[a4paper,11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T5]{fontenc}
+\usepackage{times}
+\usepackage[margin=2cm]{geometry}
+\usepackage{booktabs,array,longtable,url}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\begin{document}
+\section*{Danh sách file đã xóa (để rà soát)}
+
+Tiêu chí: file không thuộc hệ thống chạy thật (pipeline, API, BFF, UI, updater) và không
+sinh ra số liệu nào trong bài báo. Mọi file trong git vẫn khôi phục được bằng
+\verb|git restore --staged --worktree <file>| (chưa commit). Các file ngoài git đã được sao lưu ở
+\path{C:\Users\NGUYEN~1\AppData\Local\Temp\claude\4b5c7328881cadba\8bb98efa-987f-4244-978c-77af71611160\scratchpad\paper_build_final\}.
+
+\subsection*{1. Script chuyển đổi định dạng bài báo (ngoài git, đã sao lưu)}
+\begin{longtable}{L{6.2cm}L{10cm}}
+\toprule File & Lý do \\ \midrule
+\path{paper_build/build_paper.py} & Dựng bản .docx; đã có \path{tex/paper.tex}. \\
+\path{paper_build/build_twocol.py} & Dựng bản .docx hai cột. \\
+\path{paper_build/build_springer.py} & Dựng bản .docx khuôn Springer LNCS. \\
+\path{paper_build/build_latex.py} & Script chuyển sang .tex (đã chạy xong). \\
+\path{paper_build/render_pdf.sh}, \path{paper_build/Dockerfile} & Docker LibreOffice: .docx sang PDF. \\
+\path{paper_build/splnproc2510.docm} & Khuôn Word của Springer. \\
+\path{paper_build/paper_text.py} & Nguồn văn bản cũ; nay \path{tex/paper.tex} là nguồn duy nhất. \\
+\path{paper_build/log.txt}, \path{texput.log}, \path{tex/*.aux|.log|.out} & Sản phẩm phụ khi biên dịch LaTeX. \\
+\bottomrule
+\end{longtable}
+
+\subsection*{2. File trong git (đã \texttt{git rm}, chưa commit)}
+\begin{longtable}{L{8.2cm}L{8cm}}
+\toprule File & Lý do \\ \midrule
+\path{src/llm/redteam_fake_trusted_source.py} & Thí nghiệm "trang giả trích nguồn uy tín"; không có trong bài, không được code nào gọi. \\
+\path{reports/llm/redteam_injection/fake_trusted_source_summary.json} & Kết quả của script trên. \\
+\path{reports/llm/layer_d/eval_dev_haiku_think_off.json} & Haiku tắt thinking; không có trong bài, notebook chỉ đọc bản \texttt{think\_default}. \\
+\path{reports/llm/llm_benchmark/vn_benchmark_summary.json} & Kết quả benchmark VN cũ, không có trong bài. Script \path{vn_benchmark.py} vẫn giữ vì Lớp B dùng các kịch bản của nó. \\
+\path{reports/paper_experiments/results/e03.log}, \path{e1.log}, \path{e1b.log} & Log khi chạy; số liệu nằm trong các file .json tương ứng. \\
+\path{reports/llm/layer_d/eval_dev_v5_compact*.json}, \path{eval_dev_v5_fewshot3.json}, \path{eval_dev_v6_screenshot.json}, \path{eval_dev_pilot20_haiku_*.json}, \path{eval_test_final_compact.json} & Các biến thể prompt cũ (xóa ở đợt trước); tóm tắt trong \path{reports/llm/layer_d/prompt_variants.md}. \\
+\bottomrule
+\end{longtable}
+
+\subsection*{3. Khác (ngoài git)}
+Tất cả thư mục \texttt{\_\_pycache\_\_/}, \texttt{.pytest\_cache/}; log huấn luyện \path{seeds43.log}; thư mục rỗng \path{.markdown-collab/}.
+
+\subsection*{4. Giữ lại dù không thuộc hệ thống --- cần bạn quyết định}
+\begin{longtable}{L{6.2cm}L{10cm}}
+\toprule File & Vì sao chưa xóa \\ \midrule
+\path{reports/llm/rag_pipeline/} (12 file) & Không có trong bài, nhưng CLAUDE.md dẫn tới thư mục này làm bằng chứng cho quyết định "không dùng RAG"; tôi không được sửa CLAUDE.md. \\
+\path{reports/live/vi_vi_final_haiku.json} & Không chắc bài có dùng (số độ trễ/chi phí của Haiku). \\
+\path{draft/} (6 file .md/.txt) & Ghi chú riêng của nhóm (đề tài, deploy, UI); ngoài git. \\
+\path{BaiBaoKhoaHoc_V2.pdf} & Bản PDF cũ của bài; đã có \path{tex/paper.pdf} mới. \\
+\path{models/layer_c_selection/seed43/}, \path{seed44/} & Trọng số của lần chạy seed (17 MB, ngoài git); số liệu đã nằm trong JSON, nhưng cần nếu muốn chạy lại. \\
+\bottomrule
+\end{longtable}
+\end{document}

@@ -1,0 +1,51 @@
+# Python 3.12 — versions below are the ones the code was tested with
+
+# --- Core ML ---
+numpy==1.26.4
+pandas==3.0.1
+scikit-learn==1.8.0
+scipy==1.17.1
+matplotlib==3.9.2
+joblib==1.4.2
+
+# --- Notebook ---
+jupyter==1.1.1
+notebook==7.2.2
+ipykernel==6.29.5
+
+# --- Layer C: deep URL models + ML classifiers (XGBoost, LightGBM, random forest) ---
+# CUDA build used for training: pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cu124
+torch==2.6.0
+xgboost==3.4.1
+lightgbm==4.7.0
+
+# --- Layer B: string distance + URL parsing ---
+rapidfuzz==3.14.6           # Damerau-Levenshtein and Jaro-Winkler
+tldextract==5.1.2           # registrable domain (public suffix list)
+
+# --- Networking: page fetch, feeds ---
+requests==2.32.5
+urllib3==2.6.3              # IP-pinned page fetch (SSRF guard, Layer D)
+certifi==2026.2.25          # CA bundle of that fetch
+# Host features: only for Layer C experiments (production Layer C makes no network lookup)
+dnspython==2.8.0            # DNS records of the host (imported by host_features at load time)
+cryptography==48.0.0        # TLS certificate fields of the host
+
+# --- External test set (PhreshPhish) ---
+huggingface_hub==1.8.0      # dataset download
+pyarrow==23.0.1             # parquet (stored HTML pages)
+
+# --- Layer D: LLM ---
+beautifulsoup4==4.14.3      # HTML sanitizing against prompt injection
+openai==2.33.0              # LLM API (Layer D)
+anthropic==0.120.2          # Claude API (Layer D model comparison)
+python-dotenv==1.2.2        # reads .env
+
+# --- Tests ---
+pytest==8.3.3
+httpx==0.28.1               # FastAPI TestClient (tests/test_api.py)
+
+# --- API server (src/api.py); runtime-only subset for Docker: requirements-api.txt ---
+fastapi==0.136.1
+pydantic==2.13.3            # request validation (src/api.py, bff/app.py)
+uvicorn==0.46.0

@@ -1,0 +1,6548 @@
+{
+  "time": "2026-10-23T09:09:22.346654+00:00",
+  "mode": "top_sites",
+  "n_per_label": 400,
+  "seed": 7,
+  "model": "gpt-6-luna",
+  "llm_spend_usd": 0.0037,
+  "clean": {
+    "n": 400,
+    "verdict_clean": 372,
+    "verdict_suspicious": 25,
+    "verdict_phishing": 3,
+    "rate_clean": 0.93,
+    "rate_suspicious": 0.0625,
+    "rate_phishing": 0.0075,
+    "decided_by": {
+      "C_classifier": 271,
+      "D_llm": 102,
+      "fallback_C": 19,
+      "verified_official_domain": 8
+    },
+    "llm_called": 121,
+    "latency_p50_s": 0.11,
+    "latency_p95_s": 5.98
+  },
+  "details": [
+    {
+      "url": "https://www.ubisoft.com/en-sg",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000615,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 7510.771,
+        "B_typosquatting": 0.13,
+        "C_classifier": 13869.44
+      },
+      "latency_s": 21.6
+    },
+    {
+      "url": "https://healthy.kaiserpermanente.org/front-door",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.008957,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 7865.469,
+        "B_typosquatting": 12825.98,
+        "C_classifier": 4963.51,
+        "D_llm": 680.2
+      },
+      "latency_s": 26.43
+    },
+    {
+      "url": "https://vigo.tech/privacy",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000885,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 7999.398,
+        "B_typosquatting": 12660.61,
+        "C_classifier": 4957.62
+      },
+      "latency_s": 25.73
+    },
+    {
+      "url": "http://autodesk.com/partnerships/made-to-make",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 4.5e-05,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 8301.109,
+        "B_typosquatting": 12697.34,
+        "C_classifier": 4704.22
+      },
+      "latency_s": 25.82
+    },
+    {
+      "url": "https://richaudience.com/en/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000488,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 8910.611,
+        "B_typosquatting": 12339.99,
+        "C_classifier": 236.58
+      },
+      "latency_s": 21.74
+    },
+    {
+      "url": "https://ok.ru/ok?st._aid=FatFooter_officialGroup",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.001043,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 8612.939,
+        "B_typosquatting": 0.75,
+        "C_classifier": 13454.43
+      },
+      "latency_s": 22.2
+    },
+    {
+      "url": "https://loteriasdominicanas.com/loteria-de-florida/florida-lotto/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.00039,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 7333.303,
+        "B_typosquatting": 12044.23,
+        "C_classifier": 5949.12
+      },
+      "latency_s": 25.43
+    },
+    {
+      "url": "https://login.cpi.ad.jp/login.php",
+      "label": "clean",
+      "verdict": "suspicious",
+      "decided_by": "fallback_C",
+      "llm_verdict": null,
+      "llm_unusable": true,
+      "c_score": 0.063699,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 6730.647,
+        "B_typosquatting": 83.36,
+        "C_classifier": 14894.21,
+        "D_llm": 1027.6
+      },
+      "latency_s": 23.24
+    },
+    {
+      "url": "https://cloudinary.com/guides/web-performance/web-performance-what-is-it-trends-and-insights-for-2024",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 8.4e-05,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 1.923,
+        "B_typosquatting": 1.31,
+        "C_classifier": 219.42
+      },
+      "latency_s": 0.24
+    },
+    {
+      "url": "https://weathernews.jp/onebox/tenki/spot/stadium/06/2938618/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000259,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 2.052,
+        "B_typosquatting": 1.12,
+        "C_classifier": 248.67
+      },
+      "latency_s": 0.26
+    },
+    {
+      "url": "https://www.pornocarioca.com/videos/transexual/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.00022,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 1.797,
+        "B_typosquatting": 0.81,
+        "C_classifier": 229.04
+      },
+      "latency_s": 0.25
+    },
+    {
+      "url": "https://www.google.com/intl/en/about.html",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.434207,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 1.969,
+        "B_typosquatting": 0.1,
+        "C_classifier": 257.57,
+        "A_redirect_target": 1.637,
+        "D_llm": 2734.3
+      },
+      "latency_s": 3.01
+    },
+    {
+      "url": "https://sexmupxinh.net/page/8/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000452,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 3.206,
+        "B_typosquatting": 0.59,
+        "C_classifier": 210.88
+      },
+      "latency_s": 0.26
+    },
+    {
+      "url": "https://www.moloco.com/moloco-next",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.001662,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 1.608,
+        "B_typosquatting": 0.71,
+        "C_classifier": 204.14
+      },
+      "latency_s": 0.22
+    },
+    {
+      "url": "https://uwaterloo.ca/news/experiences-shape-what-comes-next-waterloos-newest-grads",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000109,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 1.172,
+        "B_typosquatting": 1.17,
+        "C_classifier": 178.2
+      },
+      "latency_s": 0.21
+    },
+    {
+      "url": "https://nypost.com/2026/10/22/opinion/hypocrite-democrats-shriek-at-ilhan-omar-probe-and-vow-lawfare-on-the-gop/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 7.3e-05,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 1.247,
+        "B_typosquatting": 1.89,
+        "C_classifier": 176.54
+      },
+      "latency_s": 0.19
+    },
+    {
+      "url": "https://www.telefonica.de/impressum.html",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.001124,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 1.167,
+        "B_typosquatting": 0.53,
+        "C_classifier": 207.31
+      },
+      "latency_s": 0.22
+    },
+    {
+      "url": "https://accounts.google.com/ServiceLogin?hl=en&passive=true&continue=https://www.google.com/&ec=GAZAmgQ",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.999826,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 1.174,
+        "B_typosquatting": 0.08,
+        "C_classifier": 183.13,
+        "A_redirect_target": 1.628,
+        "D_llm": 2711.0
+      },
+      "latency_s": 2.91
+    },
+    {
+      "url": "https://ir.netease.com/zh-hans/company-overview/management-team",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000673,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 1.867,
+        "B_typosquatting": 0.96,
+        "C_classifier": 193.78
+      },
+      "latency_s": 0.21
+    },
+    {
+      "url": "https://www.termsfeed.com/blog/sample-return-policy-ecommerce-stores/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000396,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 1.17,
+        "B_typosquatting": 1.02,
+        "C_classifier": 152.58
+      },
+      "latency_s": 0.16
+    },
+    {
+      "url": "https://alexismania.com/stores/bipoc-artists",
+      "label": "clean",
+      "verdict": "phishing",
+      "decided_by": "D_llm",
+      "llm_verdict": "phishing",
+      "llm_unusable": false,
+      "c_score": 0.078421,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 1.142,
+        "B_typosquatting": 0.74,
+        "C_classifier": 162.06,
+        "A_redirect_target": 1.124,
+        "D_llm": 45.7
+      },
+      "latency_s": 0.22
+    },
+    {
+      "url": "https://www.grandviewresearch.com/industry/consumer-f-and-b",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.001509,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 2.459,
+        "B_typosquatting": 0.83,
+        "C_classifier": 193.06
+      },
+      "latency_s": 0.21
+    },
+    {
+      "url": "https://www.awin.com/news-and-events",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000211,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 1.183,
+        "B_typosquatting": 0.65,
+        "C_classifier": 190.19
+      },
+      "latency_s": 0.2
+    },
+    {
+      "url": "https://www.20minutos.es/ofertas-descuentos/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.001249,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 1.362,
+        "B_typosquatting": 0.91,
+        "C_classifier": 209.37
+      },
+      "latency_s": 0.22
+    },
+    {
+      "url": "https://www.thetimes.com/podcasts",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000491,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 1.17,
+        "B_typosquatting": 0.65,
+        "C_classifier": 217.58
+      },
+      "latency_s": 0.23
+    },
+    {
+      "url": "https://www.nbcuniversal.com/search",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000429,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 1.315,
+        "B_typosquatting": 0.64,
+        "C_classifier": 196.49
+      },
+      "latency_s": 0.25
+    },
+    {
+      "url": "https://issuu.com/legal/terms",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000438,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 1.252,
+        "B_typosquatting": 0.64,
+        "C_classifier": 164.38
+      },
+      "latency_s": 0.17
+    },
+    {
+      "url": "https://www.mail.com/cloud/synchronization",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.00896,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 1.399,
+        "B_typosquatting": 0.64,
+        "C_classifier": 239.23,
+        "D_llm": 4680.9
+      },
+      "latency_s": 4.94
+    },
+    {
+      "url": "https://shahvani.com/webworkers",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000685,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 2.049,
+        "B_typosquatting": 1.31,
+        "C_classifier": 249.03
+      },
+      "latency_s": 0.27
+    },
+    {
+      "url": "https://davincicommerce.ai/agentic-discoverability-engine/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.001096,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 1.118,
+        "B_typosquatting": 0.67,
+        "C_classifier": 217.25
+      },
+      "latency_s": 0.23
+    },
+    {
+      "url": "https://heylink.me/marketplace",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.03502,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 1.261,
+        "B_typosquatting": 0.68,
+        "C_classifier": 539.15,
+        "D_llm": 2517.0
+      },
+      "latency_s": 3.07
+    },
+    {
+      "url": "https://www.dhl.com/vn-vi/home.html?locale=true",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.001847,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 2.273,
+        "B_typosquatting": 0.09,
+        "C_classifier": 204.03
+      },
+      "latency_s": 0.23
+    },
+    {
+      "url": "https://www.lenovo.com/vn/vi/c/laptops/ideapad/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000709,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 1.37,
+        "B_typosquatting": 0.79,
+        "C_classifier": 202.57
+      },
+      "latency_s": 0.21
+    },
+    {
+      "url": "https://help.disneyplus.com/article/disneyplus-introduction?utm_source=disneyplus&utm_medium=web&utm_campaign=unauthorized-site-footer&utm_content=introduction",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.002497,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.813,
+        "B_typosquatting": 0.07,
+        "C_classifier": 162.51,
+        "D_llm": 11244.6
+      },
+      "latency_s": 11.42
+    },
+    {
+      "url": "https://www.intercom.com/early-stage",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000269,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 1.365,
+        "B_typosquatting": 0.71,
+        "C_classifier": 180.89
+      },
+      "latency_s": 0.2
+    },
+    {
+      "url": "https://www.pavietnam.vn/vn/server/quan-tri-may-chu",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000176,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.937,
+        "B_typosquatting": 0.92,
+        "C_classifier": 127.03
+      },
+      "latency_s": 0.14
+    },
+    {
+      "url": "https://yandex.ru/showcaptcha?cc=1&form-fb-hint=2.74&mt=D9C7F85F91F259C7B83EAD061BEBED9370636623E01D63516369916145E748E733554CEA3AD8EAB5B030A6481987FB882280128A4AA64A94C16ABBCB62282CCD5C68CC48DDA3E300742030E273F3398A4CA2C5D937ED3779D8CB9D80BD37E355CC9E95853B382D7D3D34C1A7326683CAB182DE4B2798A1994982611B5CF12DBED695B2BCCC5751&retpath=aHR0cHM6Ly95YW5kZXgucnUvZGV2L2pzbGlicw%2C%2C_7bef96c652e0dd5b43be139915e59128&t=2%252F1792745814%252F03c6b18eb12229fdf2484cf79bee3203&u=9628670589258584734&s=7816b7d73d064b5f2a46dd261019a5c4",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.026438,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 1.06,
+        "B_typosquatting": 3.87,
+        "C_classifier": 121.6,
+        "D_llm": 5812.6
+      },
+      "latency_s": 5.98
+    },
+    {
+      "url": "https://www.okta.com/start-a-free-trial/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 5.7e-05,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.606,
+        "B_typosquatting": 0.06,
+        "C_classifier": 179.33
+      },
+      "latency_s": 0.22
+    },
+    {
+      "url": "https://www.5movierulz.green/genre/animation",
+      "label": "clean",
+      "verdict": "suspicious",
+      "decided_by": "D_llm",
+      "llm_verdict": "suspicious",
+      "llm_unusable": false,
+      "c_score": 0.595303,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.155,
+        "B_typosquatting": 0.62,
+        "C_classifier": 144.12,
+        "D_llm": 3.4
+      },
+      "latency_s": 0.15
+    },
+    {
+      "url": "https://www.brown.edu/news/2026-10-22/ben-katz-whole-patient-approach",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000275,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.099,
+        "B_typosquatting": 0.88,
+        "C_classifier": 133.88
+      },
+      "latency_s": 0.14
+    },
+    {
+      "url": "https://www.hubspot.com/hubspot-user-groups",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000716,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.236,
+        "B_typosquatting": 0.59,
+        "C_classifier": 130.11
+      },
+      "latency_s": 0.13
+    },
+    {
+      "url": "https://community.myfitnesspal.com/en/categories",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.005245,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.136,
+        "B_typosquatting": 0.82,
+        "C_classifier": 130.21,
+        "D_llm": 2079.8
+      },
+      "latency_s": 2.21
+    },
+    {
+      "url": "https://www.websupport.sk/webstranka-sablony/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000974,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.133,
+        "B_typosquatting": 0.81,
+        "C_classifier": 113.73
+      },
+      "latency_s": 0.12
+    },
+    {
+      "url": "https://substack.com/@thecityedit/note/c-367455087",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.064146,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.155,
+        "B_typosquatting": 0.93,
+        "C_classifier": 112.17,
+        "D_llm": 5527.6
+      },
+      "latency_s": 5.64
+    },
+    {
+      "url": "https://www.umass.edu/gateway/why-umass/discover-ideas",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000197,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.133,
+        "B_typosquatting": 0.97,
+        "C_classifier": 106.57
+      },
+      "latency_s": 0.11
+    },
+    {
+      "url": "https://www.govinfo.gov/app/browse/author",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000791,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.13,
+        "B_typosquatting": 0.76,
+        "C_classifier": 116.53
+      },
+      "latency_s": 0.12
+    },
+    {
+      "url": "https://www.microsoft.com/trademarks",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.00155,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.15,
+        "B_typosquatting": 0.07,
+        "C_classifier": 187.05
+      },
+      "latency_s": 0.19
+    },
+    {
+      "url": "https://www.dashlane.com/business-password-manager",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000306,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.317,
+        "B_typosquatting": 0.93,
+        "C_classifier": 148.24
+      },
+      "latency_s": 0.15
+    },
+    {
+      "url": "https://mydramalist.com/list",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000446,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.151,
+        "B_typosquatting": 0.69,
+        "C_classifier": 109.29
+      },
+      "latency_s": 0.11
+    },
+    {
+      "url": "https://kingbokep.tv/view/stw-tua-didatangin-tukang-tagih-bank-plecit-1/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 4.2e-05,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.138,
+        "B_typosquatting": 0.99,
+        "C_classifier": 183.29
+      },
+      "latency_s": 0.18
+    },
+    {
+      "url": "https://dpbossss.com/jodi-chart-record/time-night.php",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000306,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.225,
+        "B_typosquatting": 1.28,
+        "C_classifier": 96.12
+      },
+      "latency_s": 0.1
+    },
+    {
+      "url": "https://www.itau.com.br/social-link/gemini",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "verified_official_domain",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": null,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.12
+      },
+      "latency_s": 0.0
+    },
+    {
+      "url": "https://www.epsilon.com/us/industries/cpg",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.003325,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.06,
+        "B_typosquatting": 0.78,
+        "C_classifier": 68.44,
+        "D_llm": 2012.9
+      },
+      "latency_s": 2.08
+    },
+    {
+      "url": "https://rg.ru/2026/10/23/politico-lidery-es-pereshli-na-krik-vo-vremia-sammita-v-briussele.html",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000269,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.142,
+        "B_typosquatting": 1.27,
+        "C_classifier": 143.42
+      },
+      "latency_s": 0.15
+    },
+    {
+      "url": "https://www.braze.com/company/contact",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 9.8e-05,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.112,
+        "B_typosquatting": 0.58,
+        "C_classifier": 68.93
+      },
+      "latency_s": 0.07
+    },
+    {
+      "url": "https://alphonso.tv/annual-return-for-fy-2018-19/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000219,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.122,
+        "B_typosquatting": 0.8,
+        "C_classifier": 76.35
+      },
+      "latency_s": 0.08
+    },
+    {
+      "url": "https://pikabu.ru/@VRiverSide",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.109319,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.125,
+        "B_typosquatting": 0.65,
+        "C_classifier": 61.54,
+        "D_llm": 4601.9
+      },
+      "latency_s": 4.66
+    },
+    {
+      "url": "https://www.enable-javascript.com/sk/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.002001,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.129,
+        "B_typosquatting": 0.98,
+        "C_classifier": 57.64
+      },
+      "latency_s": 0.06
+    },
+    {
+      "url": "https://about.proquest.com/LATAM-ES",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.084748,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.123,
+        "B_typosquatting": 0.78,
+        "C_classifier": 58.85,
+        "A_redirect_target": 0.135,
+        "D_llm": 2197.2
+      },
+      "latency_s": 2.26
+    },
+    {
+      "url": "https://www.vox.com/podcasts/507328/ilhan-omar-trump-immigration-investigation-denaturalize-deport",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000454,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.116,
+        "B_typosquatting": 1.22,
+        "C_classifier": 74.94
+      },
+      "latency_s": 0.08
+    },
+    {
+      "url": "https://www.dji.com/global",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.006945,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.267,
+        "B_typosquatting": 1.56,
+        "C_classifier": 85.68,
+        "D_llm": 1083.8
+      },
+      "latency_s": 1.17
+    },
+    {
+      "url": "http://_wildcard_.ph/.IGV0hOcNusVJOgqoD1HuWTk0PssdueKB",
+      "label": "clean",
+      "verdict": "suspicious",
+      "decided_by": "D_llm",
+      "llm_verdict": "suspicious",
+      "llm_unusable": false,
+      "c_score": 0.086514,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.114,
+        "B_typosquatting": 0.99,
+        "C_classifier": 98.74,
+        "D_llm": 1.1
+      },
+      "latency_s": 0.1
+    },
+    {
+      "url": "https://www.google.com/intl/en/ads/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.338386,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.16,
+        "B_typosquatting": 0.07,
+        "C_classifier": 73.84,
+        "A_redirect_target": 0.241,
+        "D_llm": 2682.3
+      },
+      "latency_s": 2.76
+    },
+    {
+      "url": "https://deadline.com/2026/10/the-mosquito-bowl-review-peter-berg-true-wwii-story-afi-fest-1237170862/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000808,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.117,
+        "B_typosquatting": 1.99,
+        "C_classifier": 71.64
+      },
+      "latency_s": 0.07
+    },
+    {
+      "url": "https://manage.banahosting.com/cart.php?a=add&pid=116&billingcycle=monthly",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.009888,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.376,
+        "B_typosquatting": 1.28,
+        "C_classifier": 106.67,
+        "A_redirect_target": 0.119,
+        "D_llm": 10917.9
+      },
+      "latency_s": 11.03
+    },
+    {
+      "url": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-a/",
+      "label": "clean",
+      "verdict": "suspicious",
+      "decided_by": "fallback_C",
+      "llm_verdict": null,
+      "llm_unusable": true,
+      "c_score": 0.008646,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.179,
+        "B_typosquatting": 1.91,
+        "C_classifier": 73.93,
+        "D_llm": 6497.9
+      },
+      "latency_s": 6.57
+    },
+    {
+      "url": "https://slate.com/advice/2026/10/sex-advice-is-anal-sex-safe-women.html",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000696,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.189,
+        "B_typosquatting": 1.36,
+        "C_classifier": 49.06
+      },
+      "latency_s": 0.05
+    },
+    {
+      "url": "https://sex.cosmopolitan.com/pleasure/a73960289/people-in-relationships-smut-changed-sex-lives/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.127932,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.327,
+        "B_typosquatting": 1.34,
+        "C_classifier": 61.7,
+        "D_llm": 1392.4
+      },
+      "latency_s": 1.46
+    },
+    {
+      "url": "https://www.cafe24.com/commerce/dropshipping/dropshipping-seller.html",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.00187,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.143,
+        "B_typosquatting": 1.0,
+        "C_classifier": 267.21
+      },
+      "latency_s": 0.27
+    },
+    {
+      "url": "https://www.thepoizon.ru/category/apparel-dresses",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000121,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.363,
+        "B_typosquatting": 0.98,
+        "C_classifier": 111.76
+      },
+      "latency_s": 0.11
+    },
+    {
+      "url": "https://www.aol.com/articles/texas-arch-manning-problem-michigan-083524000.html",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000128,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.098,
+        "B_typosquatting": 0.06,
+        "C_classifier": 106.13
+      },
+      "latency_s": 0.11
+    },
+    {
+      "url": "https://www.lecturas.com/actualidad/victor-lopez-consejero-delegado-rastreator-y-padre-tres-hijos-mi-hijo-tiene-13-anos-y-no-tiene-movil_200091",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000247,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.126,
+        "B_typosquatting": 1.69,
+        "C_classifier": 149.72
+      },
+      "latency_s": 0.15
+    },
+    {
+      "url": "https://nextdns.io/privacy",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.001427,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.11,
+        "B_typosquatting": 0.62,
+        "C_classifier": 97.97
+      },
+      "latency_s": 0.1
+    },
+    {
+      "url": "https://www.skyscanner.com.vn/?previousCultureSource=GEO_LOCATION&redirectedFrom=www.skyscanner.net&userSessionDataId=dc097f54-3892-4d9f-b700-d64a2416bbb5&session_handoff=eyJhbGciOiJFUzI1NiIsImtpZCI6InNlc3Npb24tc2VydmljZS1oYW5kb2ZmLWtleS0yMDI2LTA1IiwidHlwIjoiSldUIn0.eyJodHRwczovL3NreXNjYW5uZXIubmV0L3Nlc3Npb25faWQiOiIwMWExNjdmYS00YjA2LTgwMDMtYjllMC01ZDc0NWZlMWZkOGEiLCJleHAiOjE3OTI3NDU4Mjl9.FLjqg_Mu8fix42XSCiVsCzKoiz-10EyBZpN1rMU-Fl1J5ia-MJiP6DOc2RK-35U-k_761mvoCZwfPEOuH0PqIQ",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.526634,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.234,
+        "B_typosquatting": 4.04,
+        "C_classifier": 194.39,
+        "D_llm": 2714.6
+      },
+      "latency_s": 2.91
+    },
+    {
+      "url": "https://xn--90ab2c.xn--p1ai/personal/karty/debetovye/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000266,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.152,
+        "B_typosquatting": 1.27,
+        "C_classifier": 120.09
+      },
+      "latency_s": 0.12
+    },
+    {
+      "url": "https://plausible.io/migrate-from-google-analytics",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.00079,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.186,
+        "B_typosquatting": 1.19,
+        "C_classifier": 140.79
+      },
+      "latency_s": 0.14
+    },
+    {
+      "url": "https://tunein.com/podcasts/Science-Podcasts/Hidden-Brain-p787503/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000536,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.166,
+        "B_typosquatting": 1.27,
+        "C_classifier": 122.27
+      },
+      "latency_s": 0.12
+    },
+    {
+      "url": "https://www.livescore.cz/match/UiezQNwI/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.021484,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.146,
+        "B_typosquatting": 0.62,
+        "C_classifier": 191.69,
+        "D_llm": 1488.9
+      },
+      "latency_s": 1.68
+    },
+    {
+      "url": "https://www.bigolive.tv/lawenforcementportal",
+      "label": "clean",
+      "verdict": "suspicious",
+      "decided_by": "D_llm",
+      "llm_verdict": "suspicious",
+      "llm_unusable": false,
+      "c_score": 0.002761,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.115,
+        "B_typosquatting": 0.75,
+        "C_classifier": 126.08,
+        "D_llm": 0.9
+      },
+      "latency_s": 0.13
+    },
+    {
+      "url": "https://www.zebra.com/cn/zh.html",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.016204,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.305,
+        "B_typosquatting": 0.46,
+        "C_classifier": 131.84,
+        "D_llm": 941.4
+      },
+      "latency_s": 1.07
+    },
+    {
+      "url": "https://www.pa.gov/services",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000506,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.169,
+        "B_typosquatting": 0.44,
+        "C_classifier": 135.15
+      },
+      "latency_s": 0.14
+    },
+    {
+      "url": "https://www.filmyzilla76.com/category/252/Latest-bollywood-movies-2020/default/1.html",
+      "label": "clean",
+      "verdict": "suspicious",
+      "decided_by": "D_llm",
+      "llm_verdict": "suspicious",
+      "llm_unusable": false,
+      "c_score": 0.79804,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.09,
+        "B_typosquatting": 1.06,
+        "C_classifier": 122.76,
+        "D_llm": 5304.6
+      },
+      "latency_s": 5.43
+    },
+    {
+      "url": "https://www.businessinsider.com/watch",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.001039,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.159,
+        "B_typosquatting": 0.51,
+        "C_classifier": 107.18
+      },
+      "latency_s": 0.11
+    },
+    {
+      "url": "https://www.telefonica.com/es/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.001087,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.145,
+        "B_typosquatting": 0.47,
+        "C_classifier": 95.36
+      },
+      "latency_s": 0.1
+    },
+    {
+      "url": "https://www.zillow.com/san-antonio-tx/rent-houses/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 4.7e-05,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.147,
+        "B_typosquatting": 0.92,
+        "C_classifier": 64.44
+      },
+      "latency_s": 0.07
+    },
+    {
+      "url": "https://www.axis.com/support/phone",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000882,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.143,
+        "B_typosquatting": 0.6,
+        "C_classifier": 82.39
+      },
+      "latency_s": 0.08
+    },
+    {
+      "url": "https://chatgpt.com/use-cases/fitness-wellness-and-health/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000122,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.173,
+        "B_typosquatting": 1.17,
+        "C_classifier": 77.87
+      },
+      "latency_s": 0.08
+    },
+    {
+      "url": "https://www.pushwoosh.com/products/marketing-segmentation/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000123,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.189,
+        "B_typosquatting": 1.03,
+        "C_classifier": 95.69
+      },
+      "latency_s": 0.1
+    },
+    {
+      "url": "https://www.xpaja.net/top-rated/1m/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.004927,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.141,
+        "B_typosquatting": 0.7,
+        "C_classifier": 73.69,
+        "D_llm": 5513.2
+      },
+      "latency_s": 5.59
+    },
+    {
+      "url": "https://agile-files.gboxlab.com/GBox-1.8.4.02-1080402-7899902-website.apk",
+      "label": "clean",
+      "verdict": "suspicious",
+      "decided_by": "D_llm",
+      "llm_verdict": "suspicious",
+      "llm_unusable": false,
+      "c_score": 0.941607,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.11,
+        "B_typosquatting": 1.41,
+        "C_classifier": 61.65,
+        "D_llm": 1.0
+      },
+      "latency_s": 0.06
+    },
+    {
+      "url": "https://news.stanford.edu/stories/2026/10/college-plenary-education-good-life",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000326,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.092,
+        "B_typosquatting": 1.07,
+        "C_classifier": 70.59
+      },
+      "latency_s": 0.07
+    },
+    {
+      "url": "https://www.libreoffice.org/privacy-policy/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000244,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.127,
+        "B_typosquatting": 0.61,
+        "C_classifier": 72.13
+      },
+      "latency_s": 0.07
+    },
+    {
+      "url": "https://yuga.com/about",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000266,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.112,
+        "B_typosquatting": 0.46,
+        "C_classifier": 57.02
+      },
+      "latency_s": 0.06
+    },
+    {
+      "url": "https://www.gog.com/en/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000214,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.111,
+        "B_typosquatting": 0.36,
+        "C_classifier": 69.05
+      },
+      "latency_s": 0.07
+    },
+    {
+      "url": "https://www.mdr.de/sport/fussball_2bl/vorschau-erster-fc-magdeburg-karlsruher-sc,vorschau-fcm-ksc-100.html",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000179,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.144,
+        "B_typosquatting": 1.27,
+        "C_classifier": 62.05
+      },
+      "latency_s": 0.06
+    },
+    {
+      "url": "https://www.minhngoc.net.vn/kqxs/mien-bac/21-10-2026.html",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000714,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.108,
+        "B_typosquatting": 0.8,
+        "C_classifier": 93.22
+      },
+      "latency_s": 0.09
+    },
+    {
+      "url": "https://www.iastate.edu/pre-law-preparation",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000275,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.128,
+        "B_typosquatting": 0.76,
+        "C_classifier": 77.87
+      },
+      "latency_s": 0.08
+    },
+    {
+      "url": "https://www.goodreads.com/book/show/173754979-james",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000249,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.113,
+        "B_typosquatting": 0.93,
+        "C_classifier": 77.13
+      },
+      "latency_s": 0.08
+    },
+    {
+      "url": "https://www.theverge.com/tech/1015372/apple-says-it-only-has-limited-iphone-duo-units-for-in-store-sales",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000114,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.119,
+        "B_typosquatting": 1.28,
+        "C_classifier": 77.08
+      },
+      "latency_s": 0.08
+    },
+    {
+      "url": "https://www.adweek.com/marketing-vanguard/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000389,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.112,
+        "B_typosquatting": 0.71,
+        "C_classifier": 125.85
+      },
+      "latency_s": 0.13
+    },
+    {
+      "url": "https://accounts.google.com/ServiceLogin?hl=en&passive=true&continue=http://www.google.com/&ec=GAZAmgQ",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.999722,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.21,
+        "B_typosquatting": 0.07,
+        "C_classifier": 78.75,
+        "A_redirect_target": 0.419,
+        "D_llm": 3549.5
+      },
+      "latency_s": 3.63
+    },
+    {
+      "url": "https://unity.com/developer-tools",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000311,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.131,
+        "B_typosquatting": 0.52,
+        "C_classifier": 83.21
+      },
+      "latency_s": 0.08
+    },
+    {
+      "url": "https://www.verkada.com/webinars/introducing-verkada-sound-systems-cloud-managed-commercial-audio/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000433,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.123,
+        "B_typosquatting": 1.27,
+        "C_classifier": 80.0
+      },
+      "latency_s": 0.08
+    },
+    {
+      "url": "https://www.xbox.com/Shell/ChangeLocale",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.00187,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.119,
+        "B_typosquatting": 0.06,
+        "C_classifier": 91.24
+      },
+      "latency_s": 0.09
+    },
+    {
+      "url": "https://www.goodreturns.in/ipo/zetwerk-manufacturing-businesses-ipo/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000351,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.142,
+        "B_typosquatting": 0.96,
+        "C_classifier": 70.93
+      },
+      "latency_s": 0.07
+    },
+    {
+      "url": "https://www.bostonglobe.com/games/?p1=BGMenu_Sections",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.001593,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.149,
+        "B_typosquatting": 0.97,
+        "C_classifier": 77.49
+      },
+      "latency_s": 0.08
+    },
+    {
+      "url": "https://store.google.com/regionpicker?hl=en-US&utm_source=fitbit_redirect&utm_medium=google_ooo&utm_campaign=category",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.93228,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.138,
+        "B_typosquatting": 0.08,
+        "C_classifier": 69.55,
+        "D_llm": 855.7
+      },
+      "latency_s": 0.93
+    },
+    {
+      "url": "https://www.marksandspencer.com/l/kids/girls/tops",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.007826,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.118,
+        "B_typosquatting": 0.52,
+        "C_classifier": 84.52,
+        "D_llm": 1428.9
+      },
+      "latency_s": 1.51
+    },
+    {
+      "url": "https://www.cricbuzz.com/cricket-news/140609/aliss-al-islam-reported-for-suspect-bowling-action",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000162,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.118,
+        "B_typosquatting": 1.45,
+        "C_classifier": 76.12
+      },
+      "latency_s": 0.08
+    },
+    {
+      "url": "https://deepseek.com/news/deepseek-v3-1/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000248,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.124,
+        "B_typosquatting": 0.84,
+        "C_classifier": 59.3
+      },
+      "latency_s": 0.06
+    },
+    {
+      "url": "https://www.nokia.com/bell-labs/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000373,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.109,
+        "B_typosquatting": 0.59,
+        "C_classifier": 95.23
+      },
+      "latency_s": 0.1
+    },
+    {
+      "url": "https://replit.com/pro-agreement",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000414,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.18,
+        "B_typosquatting": 0.66,
+        "C_classifier": 97.23
+      },
+      "latency_s": 0.1
+    },
+    {
+      "url": "https://account.mail.ru/login?autologin_exp=v22&autologin_project=home&errorCode=11300&errorText=invalid+user&page=https%3A%2F%2Fmail.ru%2F%3Fautologin%3D1792745826&state=5fba291b66dd4889b186267670c99073",
+      "label": "clean",
+      "verdict": "suspicious",
+      "decided_by": "fallback_C",
+      "llm_verdict": null,
+      "llm_unusable": true,
+      "c_score": 0.02615,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.225,
+        "B_typosquatting": 1.69,
+        "C_classifier": 67.98,
+        "D_llm": 1448.4
+      },
+      "latency_s": 1.52
+    },
+    {
+      "url": "https://www.bootstrapcdn.com/bootswatch/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000303,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.113,
+        "B_typosquatting": 1.78,
+        "C_classifier": 271.83
+      },
+      "latency_s": 0.28
+    },
+    {
+      "url": "https://www.android.com/intl/vi_vn/ai/gemini/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.001781,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.206,
+        "B_typosquatting": 0.61,
+        "C_classifier": 76.09
+      },
+      "latency_s": 0.08
+    },
+    {
+      "url": "http://www.huya.com/video/u/1354740567",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.01407,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.163,
+        "B_typosquatting": 0.81,
+        "C_classifier": 75.93,
+        "D_llm": 5893.1
+      },
+      "latency_s": 5.97
+    },
+    {
+      "url": "https://www.vodafone.pt/a-vodafone/trabalhar-na-vodafone.html",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.006801,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.112,
+        "B_typosquatting": 0.66,
+        "C_classifier": 89.99,
+        "D_llm": 3207.0
+      },
+      "latency_s": 3.3
+    },
+    {
+      "url": "https://www.anu.edu.au/science-innovative-technology",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 8.8e-05,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.227,
+        "B_typosquatting": 0.74,
+        "C_classifier": 54.06
+      },
+      "latency_s": 0.06
+    },
+    {
+      "url": "https://miro.com/solutions/product-management/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 8.3e-05,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.142,
+        "B_typosquatting": 0.78,
+        "C_classifier": 70.16
+      },
+      "latency_s": 0.07
+    },
+    {
+      "url": "https://www.sagepub.com/help-and-support",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000302,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.147,
+        "B_typosquatting": 0.84,
+        "C_classifier": 79.86
+      },
+      "latency_s": 0.08
+    },
+    {
+      "url": "https://raptive.com/raptive-resources/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000336,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.118,
+        "B_typosquatting": 0.82,
+        "C_classifier": 130.74
+      },
+      "latency_s": 0.13
+    },
+    {
+      "url": "https://az24.vn/xsbd-sxbd-xo-so-binh-duong.html",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000942,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.109,
+        "B_typosquatting": 0.72,
+        "C_classifier": 92.18
+      },
+      "latency_s": 0.09
+    },
+    {
+      "url": "https://www.nbcnews.com/science",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000358,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.119,
+        "B_typosquatting": 0.57,
+        "C_classifier": 109.73
+      },
+      "latency_s": 0.11
+    },
+    {
+      "url": "https://www.justice.gov/careers/benefits",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000286,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.111,
+        "B_typosquatting": 0.51,
+        "C_classifier": 97.23
+      },
+      "latency_s": 0.1
+    },
+    {
+      "url": "https://www.kraken.com/proof-of-reserves",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "verified_official_domain",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": null,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.108
+      },
+      "latency_s": 0.0
+    },
+    {
+      "url": "https://mihanwebhost.com/my/order.php",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.042569,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.058,
+        "B_typosquatting": 0.6,
+        "C_classifier": 124.65,
+        "D_llm": 2933.4
+      },
+      "latency_s": 3.06
+    },
+    {
+      "url": "https://www.billboard.com/c/features",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000562,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.183,
+        "B_typosquatting": 0.79,
+        "C_classifier": 112.98
+      },
+      "latency_s": 0.11
+    },
+    {
+      "url": "https://www.atom.com/atom-mcp-server/docs",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000278,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.165,
+        "B_typosquatting": 0.61,
+        "C_classifier": 101.94
+      },
+      "latency_s": 0.1
+    },
+    {
+      "url": "https://www.ndr.de:443/fernsehen/sendungen/visite/stressessen-gesunde-alternativen-und-tipps-gegen-heisshunger,visite-1202.html",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 9.2e-05,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.127,
+        "B_typosquatting": 1.58,
+        "C_classifier": 91.21
+      },
+      "latency_s": 0.09
+    },
+    {
+      "url": "https://giantpanda.com/blog",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000541,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.129,
+        "B_typosquatting": 0.68,
+        "C_classifier": 82.11
+      },
+      "latency_s": 0.08
+    },
+    {
+      "url": "https://www.zoneedit.com/free-dns/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000309,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.121,
+        "B_typosquatting": 0.65,
+        "C_classifier": 91.71
+      },
+      "latency_s": 0.09
+    },
+    {
+      "url": "https://www.citrix.com/events/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.001166,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.143,
+        "B_typosquatting": 0.58,
+        "C_classifier": 88.08
+      },
+      "latency_s": 0.09
+    },
+    {
+      "url": "https://xhtotal.com/categories/cumshot",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 7e-05,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.135,
+        "B_typosquatting": 0.86,
+        "C_classifier": 88.15
+      },
+      "latency_s": 0.09
+    },
+    {
+      "url": "https://sketchfab.com/3d-models/categories/animals-pets?date=week&sort_by=-likeCount",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.001088,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.138,
+        "B_typosquatting": 1.23,
+        "C_classifier": 102.22
+      },
+      "latency_s": 0.1
+    },
+    {
+      "url": "https://thenai.org/privacy-policy/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000107,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.117,
+        "B_typosquatting": 0.71,
+        "C_classifier": 124.88
+      },
+      "latency_s": 0.13
+    },
+    {
+      "url": "https://www.ezoic.com/contact-us",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000524,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.143,
+        "B_typosquatting": 0.57,
+        "C_classifier": 119.21
+      },
+      "latency_s": 0.12
+    },
+    {
+      "url": "https://blog.reverbnation.com/3-ways-make-live-shows-exciting/",
+      "label": "clean",
+      "verdict": "suspicious",
+      "decided_by": "fallback_C",
+      "llm_verdict": null,
+      "llm_unusable": true,
+      "c_score": 0.008522,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.121,
+        "B_typosquatting": 0.83,
+        "C_classifier": 112.36,
+        "D_llm": 1521.5
+      },
+      "latency_s": 1.64
+    },
+    {
+      "url": "https://www.bigcommerce.com/product/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000495,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.124,
+        "B_typosquatting": 0.58,
+        "C_classifier": 112.92
+      },
+      "latency_s": 0.11
+    },
+    {
+      "url": "https://www.cpanel.net/extensions/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000231,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.1,
+        "B_typosquatting": 0.59,
+        "C_classifier": 114.05
+      },
+      "latency_s": 0.12
+    },
+    {
+      "url": "https://caniuse.com/css-grid",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.003617,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.142,
+        "B_typosquatting": 0.74,
+        "C_classifier": 102.42,
+        "D_llm": 1672.6
+      },
+      "latency_s": 1.78
+    },
+    {
+      "url": "https://www.flashscore.mobi/match/prbb9AD6/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.004053,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.222,
+        "B_typosquatting": 0.71,
+        "C_classifier": 100.08,
+        "D_llm": 1261.3
+      },
+      "latency_s": 1.36
+    },
+    {
+      "url": "https://corp.fluct.jp/company/?target=4",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.00671,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.154,
+        "B_typosquatting": 0.7,
+        "C_classifier": 59.92
+      },
+      "latency_s": 0.06
+    },
+    {
+      "url": "https://news.cornell.edu/stories/2024/12/sex-differences-neuron-protection-could-reveal-alzheimers-target",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000159,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.202,
+        "B_typosquatting": 1.68,
+        "C_classifier": 73.71
+      },
+      "latency_s": 0.08
+    },
+    {
+      "url": "https://www.vinted.de/catalog/13-jumpers-and-sweaters",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000244,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.147,
+        "B_typosquatting": 0.78,
+        "C_classifier": 69.58
+      },
+      "latency_s": 0.07
+    },
+    {
+      "url": "https://developers.snap.com/games/home",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.015384,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.158,
+        "B_typosquatting": 0.7,
+        "C_classifier": 68.98,
+        "D_llm": 1247.6
+      },
+      "latency_s": 1.32
+    },
+    {
+      "url": "https://www.threatlocker.com/case-studies/3rd-element-secures-municipalities-with-threatlocker",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.002665,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.136,
+        "B_typosquatting": 1.11,
+        "C_classifier": 62.44,
+        "A_redirect_target": 0.245,
+        "D_llm": 1752.9
+      },
+      "latency_s": 1.82
+    },
+    {
+      "url": "https://porkbun.com/legal/agreement/privacy_policy",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000252,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.112,
+        "B_typosquatting": 0.94,
+        "C_classifier": 60.54
+      },
+      "latency_s": 0.06
+    },
+    {
+      "url": "https://www.speedtest.net/about/accessibility",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000146,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.118,
+        "B_typosquatting": 0.54,
+        "C_classifier": 54.39
+      },
+      "latency_s": 0.06
+    },
+    {
+      "url": "https://www.delta.nl/klantenservice/telefonie/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000173,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.109,
+        "B_typosquatting": 0.53,
+        "C_classifier": 176.12
+      },
+      "latency_s": 0.18
+    },
+    {
+      "url": "https://www.nespresso.com/worldofcoffee/WCP/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.019524,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.197,
+        "B_typosquatting": 1.07,
+        "C_classifier": 87.22,
+        "D_llm": 624.3
+      },
+      "latency_s": 0.71
+    },
+    {
+      "url": "https://blog.nicovideo.jp/niconews/category/ge_maintenance/?ref=nicotop_info",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.036313,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.161,
+        "B_typosquatting": 1.27,
+        "C_classifier": 83.22,
+        "D_llm": 3705.5
+      },
+      "latency_s": 3.79
+    },
+    {
+      "url": "https://www.truecaller.com/premium/partner-with-truecaller-premium?utm_source=WebMain&utm_medium=Footer",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000673,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.135,
+        "B_typosquatting": 1.19,
+        "C_classifier": 94.02
+      },
+      "latency_s": 0.1
+    },
+    {
+      "url": "https://community.jimdo.com/jimdoconnect",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.006529,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.121,
+        "B_typosquatting": 0.65,
+        "C_classifier": 112.36,
+        "D_llm": 2569.7
+      },
+      "latency_s": 2.68
+    },
+    {
+      "url": "https://simpli.fi/solutions/targeting-and-optimization/unified-reporting",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000102,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.159,
+        "B_typosquatting": 1.32,
+        "C_classifier": 88.67
+      },
+      "latency_s": 0.09
+    },
+    {
+      "url": "https://www.google.com/advanced_search?hl=en-VN&authuser=0",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.663213,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.142,
+        "B_typosquatting": 0.09,
+        "C_classifier": 84.82,
+        "D_llm": 823.5
+      },
+      "latency_s": 0.91
+    },
+    {
+      "url": "https://www.history.com/collections/20th-century",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000696,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.289,
+        "B_typosquatting": 0.73,
+        "C_classifier": 64.81
+      },
+      "latency_s": 0.07
+    },
+    {
+      "url": "https://www.theregister.com/ai-and-ml/2026/10/19/sponsored-ai-inference-is-running-into-a-memory-bottleneck-huawei-wants-to-tackle-it-with-oceanstor-m900/5303543",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.005234,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.15,
+        "B_typosquatting": 2.15,
+        "C_classifier": 65.75,
+        "D_llm": 3211.3
+      },
+      "latency_s": 3.28
+    },
+    {
+      "url": "https://down.chinaz.com/soft/42022.htm",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.073275,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.397,
+        "B_typosquatting": 0.8,
+        "C_classifier": 62.03,
+        "D_llm": 3482.4
+      },
+      "latency_s": 3.55
+    },
+    {
+      "url": "https://news.byu.edu/intellect/facing-the-megadrought-byu-researchers-study-underground-ice-reservoirs-in-the-american-west",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000877,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.133,
+        "B_typosquatting": 1.55,
+        "C_classifier": 72.68
+      },
+      "latency_s": 0.08
+    },
+    {
+      "url": "https://cwwom.disdarrummers.shop/vpn/en/",
+      "label": "clean",
+      "verdict": "phishing",
+      "decided_by": "D_llm",
+      "llm_verdict": "phishing",
+      "llm_unusable": false,
+      "c_score": 0.020114,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.121,
+        "B_typosquatting": 0.63,
+        "C_classifier": 99.04,
+        "D_llm": 0.9
+      },
+      "latency_s": 0.1
+    },
+    {
+      "url": "https://meteofrance.com/meteo-a-z/saisons",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000151,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.092,
+        "B_typosquatting": 0.76,
+        "C_classifier": 73.11
+      },
+      "latency_s": 0.07
+    },
+    {
+      "url": "https://nlnetlabs.nl/organisation/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000317,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.173,
+        "B_typosquatting": 0.83,
+        "C_classifier": 183.78
+      },
+      "latency_s": 0.19
+    },
+    {
+      "url": "https://www.comodo.com/news/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000172,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.218,
+        "B_typosquatting": 0.64,
+        "C_classifier": 75.01
+      },
+      "latency_s": 0.08
+    },
+    {
+      "url": "https://www.netsuite.com/portal/vn/home.shtml",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.002448,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.233,
+        "B_typosquatting": 1.2,
+        "C_classifier": 83.01
+      },
+      "latency_s": 0.09
+    },
+    {
+      "url": "https://www.hhs.gov/open/plain-writing/index.html",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.001271,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.179,
+        "B_typosquatting": 0.93,
+        "C_classifier": 95.11
+      },
+      "latency_s": 0.1
+    },
+    {
+      "url": "https://judge.me/blog/shopify-vs-bigcommerce",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.0015,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.206,
+        "B_typosquatting": 0.92,
+        "C_classifier": 106.87
+      },
+      "latency_s": 0.11
+    },
+    {
+      "url": "https://www.walmart.ca/en",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000744,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.191,
+        "B_typosquatting": 0.46,
+        "C_classifier": 101.01
+      },
+      "latency_s": 0.1
+    },
+    {
+      "url": "https://www.arbeitsagentur.de/arbeiten-in-deutschland/so-funktioniert-es",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000317,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.145,
+        "B_typosquatting": 1.12,
+        "C_classifier": 111.67
+      },
+      "latency_s": 0.11
+    },
+    {
+      "url": "https://litnet.com/ru/tag/убийство-t3961",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000278,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.343,
+        "B_typosquatting": 0.82,
+        "C_classifier": 91.82
+      },
+      "latency_s": 0.09
+    },
+    {
+      "url": "https://www.google.com/advanced_search?hl=en-VN&authuser=0",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.663213,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.222,
+        "B_typosquatting": 0.15,
+        "C_classifier": 90.21,
+        "D_llm": 806.8
+      },
+      "latency_s": 0.9
+    },
+    {
+      "url": "https://sportowefakty.wp.pl/pilka-nozna/1280596/polskie-kluby-daleko-zobacz-tabele-ligi-europy",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.008373,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.152,
+        "B_typosquatting": 1.29,
+        "C_classifier": 124.93,
+        "D_llm": 4344.5
+      },
+      "latency_s": 4.47
+    },
+    {
+      "url": "https://www.telstra.com.au/plus/join",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "verified_official_domain",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": null,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.219
+      },
+      "latency_s": 0.0
+    },
+    {
+      "url": "https://sso.navigatorlogin.com/Account/Login?ReturnUrl=%2Fconnect%2Fauthorize%2Fcallback%3Fclient_id%3D949669a0-062a-4848-85c4-8243a63ddb1f%26response_type%3Dcode%26scope%3Dopenid%2520email%2520profile%2520offline_access%26state%3D%257B%2522data%2522%253Anull,%2522state%2522%253A%252262f88f432cfe283d7051051219808c39%2522,%2522originUrl%2522%253Anull%257D%26redirect_uri%3Dhttps%253A%252F%252Fwww.system-monitor.com%252Fdashboard%252Fmsp_sso.php",
+      "label": "clean",
+      "verdict": "phishing",
+      "decided_by": "D_llm",
+      "llm_verdict": "phishing",
+      "llm_unusable": false,
+      "c_score": 0.691292,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.188,
+        "B_typosquatting": 4.38,
+        "C_classifier": 103.35,
+        "D_llm": 6990.3
+      },
+      "latency_s": 7.1
+    },
+    {
+      "url": "https://www.espn.com/baseball/savannah-bananas/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000121,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.13,
+        "B_typosquatting": 0.69,
+        "C_classifier": 60.26
+      },
+      "latency_s": 0.06
+    },
+    {
+      "url": "https://aads.com/blog/10-best-play-to-earn-crypto-games/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.00013,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.139,
+        "B_typosquatting": 1.0,
+        "C_classifier": 66.72
+      },
+      "latency_s": 0.07
+    },
+    {
+      "url": "https://www.loopia.se/pdf/dsa-annual-report-2024-loopia-group.xlsx",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.00088,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.137,
+        "B_typosquatting": 0.94,
+        "C_classifier": 84.76
+      },
+      "latency_s": 0.09
+    },
+    {
+      "url": "https://ecnavi.jp/otoku_mail/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.00017,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.245,
+        "B_typosquatting": 0.68,
+        "C_classifier": 83.59
+      },
+      "latency_s": 0.09
+    },
+    {
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.cn%2F2026-10-23%2Fdetail-iniweywn8109035.d.html&vt=4&pos=108",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.055272,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.241,
+        "B_typosquatting": 1.68,
+        "C_classifier": 162.86,
+        "A_redirect_target": 0.139,
+        "D_llm": 8177.1
+      },
+      "latency_s": 8.36
+    },
+    {
+      "url": "https://www.revenuecat.com/feature/customer-management",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.00037,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.4,
+        "B_typosquatting": 0.98,
+        "C_classifier": 145.94
+      },
+      "latency_s": 0.15
+    },
+    {
+      "url": "https://www.eatingwell.com/invisible-pear-cake-12140208",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.002095,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.247,
+        "B_typosquatting": 1.26,
+        "C_classifier": 134.22
+      },
+      "latency_s": 0.14
+    },
+    {
+      "url": "https://www.pcloud.com/release-notes",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000451,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.112,
+        "B_typosquatting": 0.63,
+        "C_classifier": 96.87
+      },
+      "latency_s": 0.1
+    },
+    {
+      "url": "https://www.gimp.org/books/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000359,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.207,
+        "B_typosquatting": 0.55,
+        "C_classifier": 133.91
+      },
+      "latency_s": 0.14
+    },
+    {
+      "url": "https://www.nyc.gov/main",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.00109,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.103,
+        "B_typosquatting": 0.37,
+        "C_classifier": 220.19
+      },
+      "latency_s": 0.22
+    },
+    {
+      "url": "https://polybuzz.ai/character",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000397,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.107,
+        "B_typosquatting": 0.59,
+        "C_classifier": 121.74
+      },
+      "latency_s": 0.12
+    },
+    {
+      "url": "https://pornoborshch.com/categ/pantyhose/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 5.6e-05,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.15,
+        "B_typosquatting": 0.62,
+        "C_classifier": 88.41
+      },
+      "latency_s": 0.09
+    },
+    {
+      "url": "https://libpng.org/pub/mng/index.html",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.031164,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.102,
+        "B_typosquatting": 0.73,
+        "C_classifier": 92.54,
+        "D_llm": 1381.8
+      },
+      "latency_s": 1.48
+    },
+    {
+      "url": "https://pinduoduo.com/home/wangjing/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.002776,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.116,
+        "B_typosquatting": 0.89,
+        "C_classifier": 86.37,
+        "D_llm": 707.4
+      },
+      "latency_s": 0.8
+    },
+    {
+      "url": "https://surveys.webmd.com/survey/lu3n6U0tmKKU?eid=webmdheader",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.470615,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.2,
+        "B_typosquatting": 1.03,
+        "C_classifier": 64.94,
+        "D_llm": 1957.5
+      },
+      "latency_s": 2.02
+    },
+    {
+      "url": "https://www.marca.com/tiramillas/economia/2026/10/22/precio-luz-horas-hoy-jueves-22-octubre-cuando-mas-barata-mas-cara-dia.html",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 8.2e-05,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.208,
+        "B_typosquatting": 1.8,
+        "C_classifier": 73.5
+      },
+      "latency_s": 0.08
+    },
+    {
+      "url": "https://libsyn.com/libsyn-podcast-hosting-features/distribution/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000274,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.135,
+        "B_typosquatting": 1.14,
+        "C_classifier": 98.46
+      },
+      "latency_s": 0.1
+    },
+    {
+      "url": "https://www.kargo.com/news/pause-ads-emerge-new-category-on-ctv",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 9.5e-05,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.139,
+        "B_typosquatting": 1.39,
+        "C_classifier": 110.85
+      },
+      "latency_s": 0.11
+    },
+    {
+      "url": "https://www.google.com/setprefs?sig=0_OCDWUrhORpTumpbo3TOwPTUhsv8%3D&hl=vi&source=homepage&sa=X&ved=0ahUKEwjX8arY4s-XAxWv9jgGHWCaJMMQ2ZgBCAU",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.99208,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.398,
+        "B_typosquatting": 0.1,
+        "C_classifier": 89.01,
+        "A_redirect_target": 0.175,
+        "D_llm": 3420.7
+      },
+      "latency_s": 3.51
+    },
+    {
+      "url": "https://www.merkur.de/lokales/weilheim/penzberg-ort29272/stadt-schafft-provisorischen-radweg-am-parkplatz-eltern-taxis-muessen-weichen-94552193.html",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000188,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.14,
+        "B_typosquatting": 1.69,
+        "C_classifier": 92.42
+      },
+      "latency_s": 0.09
+    },
+    {
+      "url": "https://www.sonicwall.com/products/remote-access/secure-mobile-access-1000-series",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.003761,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.154,
+        "B_typosquatting": 1.5,
+        "C_classifier": 78.01,
+        "D_llm": 1531.2
+      },
+      "latency_s": 1.61
+    },
+    {
+      "url": "https://www.blockchain.com/explorer",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.005122,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.211,
+        "B_typosquatting": 0.61,
+        "C_classifier": 88.51,
+        "D_llm": 3245.2
+      },
+      "latency_s": 3.33
+    },
+    {
+      "url": "https://chatgpt.com/plugins",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.001902,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.274,
+        "B_typosquatting": 0.75,
+        "C_classifier": 67.27
+      },
+      "latency_s": 0.07
+    },
+    {
+      "url": "https://www.archdaily.com/922238/neighbourhood-seniors-apartment-daga-architects/5d430f12284dd185df000266-neighbourhood-seniors-apartment-daga-architects-photo",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.006481,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.144,
+        "B_typosquatting": 1.86,
+        "C_classifier": 66.99,
+        "D_llm": 3396.7
+      },
+      "latency_s": 3.47
+    },
+    {
+      "url": "https://clinicaltrials.gov/policy",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000255,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 1.052,
+        "B_typosquatting": 0.5,
+        "C_classifier": 215.69
+      },
+      "latency_s": 0.22
+    },
+    {
+      "url": "https://marketingplatform.google.com/about/enterprise/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.982711,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.129,
+        "B_typosquatting": 0.07,
+        "C_classifier": 300.71,
+        "D_llm": 671.9
+      },
+      "latency_s": 0.97
+    },
+    {
+      "url": "https://cardgames.io/spidersolitaire/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000132,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.295,
+        "B_typosquatting": 0.79,
+        "C_classifier": 192.54
+      },
+      "latency_s": 0.19
+    },
+    {
+      "url": "https://us.shop.battle.net/en-us/family/overwatch",
+      "label": "clean",
+      "verdict": "suspicious",
+      "decided_by": "fallback_C",
+      "llm_verdict": null,
+      "llm_unusable": true,
+      "c_score": 0.009702,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.124,
+        "B_typosquatting": 0.75,
+        "C_classifier": 333.45,
+        "A_redirect_target": 0.256,
+        "D_llm": 7342.0
+      },
+      "latency_s": 7.68
+    },
+    {
+      "url": "https://bitnami.com/support",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.002338,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.125,
+        "B_typosquatting": 0.7,
+        "C_classifier": 285.88
+      },
+      "latency_s": 0.29
+    },
+    {
+      "url": "https://www.google.com/imghp?hl=en&ogbl",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.921142,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.119,
+        "B_typosquatting": 0.06,
+        "C_classifier": 121.32,
+        "D_llm": 637.2
+      },
+      "latency_s": 0.76
+    },
+    {
+      "url": "https://www.gameloft.com/gameloft-studios/sofia",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.001309,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.122,
+        "B_typosquatting": 0.61,
+        "C_classifier": 35.23
+      },
+      "latency_s": 0.04
+    },
+    {
+      "url": "https://ipapi.co/about/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000187,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.123,
+        "B_typosquatting": 0.58,
+        "C_classifier": 28.24
+      },
+      "latency_s": 0.03
+    },
+    {
+      "url": "https://grafana.com/products/cloud/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000348,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.129,
+        "B_typosquatting": 0.73,
+        "C_classifier": 63.71
+      },
+      "latency_s": 0.07
+    },
+    {
+      "url": "https://www.heroku.com/blog/improved-static-website-support-with-front-end-web-cloud-native-buildpack/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000417,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.147,
+        "B_typosquatting": 1.56,
+        "C_classifier": 97.59
+      },
+      "latency_s": 0.1
+    },
+    {
+      "url": "https://www.terra.com.br/mobilidade/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000914,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.114,
+        "B_typosquatting": 0.42,
+        "C_classifier": 101.49
+      },
+      "latency_s": 0.1
+    },
+    {
+      "url": "https://www.au.com/energy/denki/merit/plan/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000379,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.116,
+        "B_typosquatting": 0.51,
+        "C_classifier": 77.55
+      },
+      "latency_s": 0.08
+    },
+    {
+      "url": "https://www.magnific.com/motion-graphics",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000117,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.121,
+        "B_typosquatting": 0.88,
+        "C_classifier": 77.45
+      },
+      "latency_s": 0.08
+    },
+    {
+      "url": "https://www.nanit.com/policies/terms-of-service",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.00026,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.11,
+        "B_typosquatting": 0.65,
+        "C_classifier": 74.0
+      },
+      "latency_s": 0.08
+    },
+    {
+      "url": "https://www.tube8.fr/cat/doublepenetration/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000721,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.119,
+        "B_typosquatting": 0.55,
+        "C_classifier": 89.72
+      },
+      "latency_s": 0.09
+    },
+    {
+      "url": "https://pruffme.com/pages/contacts/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000266,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.115,
+        "B_typosquatting": 0.69,
+        "C_classifier": 75.91
+      },
+      "latency_s": 0.08
+    },
+    {
+      "url": "https://www.admaster.cc/contact-us",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000613,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.163,
+        "B_typosquatting": 0.92,
+        "C_classifier": 89.82
+      },
+      "latency_s": 0.09
+    },
+    {
+      "url": "https://www.island.io/solutions/zero-trust",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000205,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.124,
+        "B_typosquatting": 0.55,
+        "C_classifier": 64.46
+      },
+      "latency_s": 0.07
+    },
+    {
+      "url": "https://www.meitu.com/en",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000576,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.12,
+        "B_typosquatting": 0.55,
+        "C_classifier": 64.08
+      },
+      "latency_s": 0.07
+    },
+    {
+      "url": "https://trust.grindr.com/en-US/privacy",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.004627,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.176,
+        "B_typosquatting": 1.04,
+        "C_classifier": 94.46,
+        "D_llm": 3428.9
+      },
+      "latency_s": 3.53
+    },
+    {
+      "url": "https://bericht.telekom.com/cr-bericht/2025/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "verified_official_domain",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": null,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.109
+      },
+      "latency_s": 0.0
+    },
+    {
+      "url": "https://www.vedomosti.ru/global-ideas",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000305,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.056,
+        "B_typosquatting": 0.65,
+        "C_classifier": 85.48
+      },
+      "latency_s": 0.09
+    },
+    {
+      "url": "http://icio.us/manual",
+      "label": "clean",
+      "verdict": "suspicious",
+      "decided_by": "fallback_C",
+      "llm_verdict": null,
+      "llm_unusable": true,
+      "c_score": 0.025475,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.117,
+        "B_typosquatting": 0.46,
+        "C_classifier": 98.44,
+        "D_llm": 420.9
+      },
+      "latency_s": 0.52
+    },
+    {
+      "url": "https://www.adobe.com/homepage/fragments/loggedout/redesign/default/explore-whats-new/explore-whats-new",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.001289,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.126,
+        "B_typosquatting": 0.06,
+        "C_classifier": 79.0
+      },
+      "latency_s": 0.08
+    },
+    {
+      "url": "https://www.netlify.com/customers/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.103275,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.125,
+        "B_typosquatting": 0.78,
+        "C_classifier": 78.49,
+        "D_llm": 1133.3
+      },
+      "latency_s": 1.21
+    },
+    {
+      "url": "https://www.mos.ru/media/photo/955047/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000968,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.145,
+        "B_typosquatting": 0.69,
+        "C_classifier": 80.89
+      },
+      "latency_s": 0.08
+    },
+    {
+      "url": "https://animanch.com/category/227280/%e3%81%b5%e3%81%a4%e3%81%86%e3%81%ae%e8%bb%bd%e9%9f%b3%e9%83%a8",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000542,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.125,
+        "B_typosquatting": 1.35,
+        "C_classifier": 70.71
+      },
+      "latency_s": 0.07
+    },
+    {
+      "url": "https://grafana.com/compare/grafana-vs-new-relic/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.00043,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.149,
+        "B_typosquatting": 1.23,
+        "C_classifier": 65.13
+      },
+      "latency_s": 0.07
+    },
+    {
+      "url": "https://www.itmedia.co.jp/news/article/2610/19/2000002366/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000163,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.134,
+        "B_typosquatting": 1.37,
+        "C_classifier": 65.84
+      },
+      "latency_s": 0.07
+    },
+    {
+      "url": "https://www.webnovel.com/book/32824130400116105",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.062416,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.166,
+        "B_typosquatting": 1.0,
+        "C_classifier": 64.84,
+        "D_llm": 4876.0
+      },
+      "latency_s": 4.94
+    },
+    {
+      "url": "https://sciencedaily.com/news/earth_climate/geomagnetic_storms/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000429,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.329,
+        "B_typosquatting": 1.02,
+        "C_classifier": 64.4
+      },
+      "latency_s": 0.07
+    },
+    {
+      "url": "https://www.mongodb.com/products/platform/atlas-cloud-providers/aws",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 6.3e-05,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.145,
+        "B_typosquatting": 1.19,
+        "C_classifier": 69.66
+      },
+      "latency_s": 0.07
+    },
+    {
+      "url": "https://pubmatic.com/case-studies/smadex-pubmatic-partner-to-extend-mobile-precision-to-premium-ctv-streaming/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 3.7e-05,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.126,
+        "B_typosquatting": 2.46,
+        "C_classifier": 76.39
+      },
+      "latency_s": 0.08
+    },
+    {
+      "url": "https://www.acorns.com/invest",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.005937,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.134,
+        "B_typosquatting": 0.58,
+        "C_classifier": 72.3,
+        "D_llm": 1393.4
+      },
+      "latency_s": 1.47
+    },
+    {
+      "url": "https://partners.trellix.com/partner",
+      "label": "clean",
+      "verdict": "suspicious",
+      "decided_by": "fallback_C",
+      "llm_verdict": null,
+      "llm_unusable": true,
+      "c_score": 0.045283,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.12,
+        "B_typosquatting": 0.7,
+        "C_classifier": 82.11,
+        "D_llm": 6600.4
+      },
+      "latency_s": 6.68
+    },
+    {
+      "url": "https://www.tesco.com/store-locator/uk/?stop_mobi=yes",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000911,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 1.247,
+        "B_typosquatting": 0.79,
+        "C_classifier": 48.09
+      },
+      "latency_s": 0.05
+    },
+    {
+      "url": "https://eu.com/privacy-policy",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.026097,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.145,
+        "B_typosquatting": 0.53,
+        "C_classifier": 153.02,
+        "D_llm": 2181.1
+      },
+      "latency_s": 2.34
+    },
+    {
+      "url": "https://www.dtscout.com/techpolicy.html",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.001554,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.115,
+        "B_typosquatting": 0.64,
+        "C_classifier": 50.9
+      },
+      "latency_s": 0.05
+    },
+    {
+      "url": "https://www.annunci69.it/annunci/coppie/Veneto/Vicenza",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.001626,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.215,
+        "B_typosquatting": 1.16,
+        "C_classifier": 65.57
+      },
+      "latency_s": 0.07
+    },
+    {
+      "url": "https://m365.cloud.microsoft/sl-si/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.025716,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.163,
+        "B_typosquatting": 0.68,
+        "C_classifier": 54.53,
+        "D_llm": 1012.9
+      },
+      "latency_s": 1.07
+    },
+    {
+      "url": "https://www.fullstory.com/blog/tag/deep-dives/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.00062,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.112,
+        "B_typosquatting": 0.8,
+        "C_classifier": 72.44
+      },
+      "latency_s": 0.07
+    },
+    {
+      "url": "https://render.com/docs/deploys",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.00098,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.112,
+        "B_typosquatting": 0.61,
+        "C_classifier": 81.44,
+        "D_llm": 3520.4
+      },
+      "latency_s": 3.6
+    },
+    {
+      "url": "https://www.waze.com/partners/eventpartners",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000241,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.243,
+        "B_typosquatting": 0.69,
+        "C_classifier": 954.45
+      },
+      "latency_s": 0.96
+    },
+    {
+      "url": "https://www.bidease.com/terms-of-use",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000702,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.182,
+        "B_typosquatting": 0.96,
+        "C_classifier": 65.67
+      },
+      "latency_s": 0.07
+    },
+    {
+      "url": "https://www.priceline.com/flight-routes/en-us/MIA/WAS/flights-from-miami-to-washington.ssp",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.00056,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.318,
+        "B_typosquatting": 1.45,
+        "C_classifier": 88.29
+      },
+      "latency_s": 0.09
+    },
+    {
+      "url": "https://dotnet.microsoft.com/en-us/apps/aspnet/signalr",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.016429,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.34,
+        "B_typosquatting": 0.09,
+        "C_classifier": 83.75,
+        "D_llm": 3573.9
+      },
+      "latency_s": 3.66
+    },
+    {
+      "url": "https://www.ap.org/intelligence/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000737,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.246,
+        "B_typosquatting": 0.72,
+        "C_classifier": 73.41
+      },
+      "latency_s": 0.07
+    },
+    {
+      "url": "https://www.joinmassive.com/monetization-sdk-privacy-policy",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000421,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.24,
+        "B_typosquatting": 0.82,
+        "C_classifier": 87.21
+      },
+      "latency_s": 0.09
+    },
+    {
+      "url": "https://wordpress.com/professional-email/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.030744,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.226,
+        "B_typosquatting": 0.98,
+        "C_classifier": 104.34,
+        "D_llm": 1700.5
+      },
+      "latency_s": 1.81
+    },
+    {
+      "url": "https://mailchimp.com/pricing/marketing/compare-plans/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000117,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.116,
+        "B_typosquatting": 0.93,
+        "C_classifier": 103.63
+      },
+      "latency_s": 0.11
+    },
+    {
+      "url": "https://www.transportation.gov/briefing-room/trumps-transportation-department-air-traffic-controller-union-announce-28-pay",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000268,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.149,
+        "B_typosquatting": 1.28,
+        "C_classifier": 90.82
+      },
+      "latency_s": 0.09
+    },
+    {
+      "url": "https://proxmox.com/en/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000566,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.181,
+        "B_typosquatting": 0.65,
+        "C_classifier": 92.11
+      },
+      "latency_s": 0.09
+    },
+    {
+      "url": "https://minzdrav.gov.ru/poleznye-resursy/nauchno-prakticheskiy-sovet",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.001229,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.108,
+        "B_typosquatting": 0.9,
+        "C_classifier": 80.89,
+        "D_llm": 2918.0
+      },
+      "latency_s": 3.0
+    },
+    {
+      "url": "https://www.transip.nl/openstack/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000221,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.127,
+        "B_typosquatting": 0.64,
+        "C_classifier": 171.3
+      },
+      "latency_s": 0.17
+    },
+    {
+      "url": "https://robinhood.com/us/en/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "verified_official_domain",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": null,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.304
+      },
+      "latency_s": 0.0
+    },
+    {
+      "url": "https://admin.shopify.com/signup?locale=en&language=en&signup_page=https%3A%2F%2Fwww.shopify.com%2F&signup_types%5B%5D=paid_trial_experience",
+      "label": "clean",
+      "verdict": "suspicious",
+      "decided_by": "fallback_C",
+      "llm_verdict": null,
+      "llm_unusable": true,
+      "c_score": 0.012367,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.155,
+        "B_typosquatting": 0.08,
+        "C_classifier": 58.34,
+        "D_llm": 4970.2
+      },
+      "latency_s": 5.03
+    },
+    {
+      "url": "https://www.dazn.com/en-GLOBAL/welcome",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.06311,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.153,
+        "B_typosquatting": 0.74,
+        "C_classifier": 65.37,
+        "D_llm": 1432.8
+      },
+      "latency_s": 1.5
+    },
+    {
+      "url": "https://www.name.com/domain/search",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000143,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.221,
+        "B_typosquatting": 0.55,
+        "C_classifier": 58.18
+      },
+      "latency_s": 0.06
+    },
+    {
+      "url": "https://luxuretv.com/longest/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000204,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.145,
+        "B_typosquatting": 0.62,
+        "C_classifier": 65.68
+      },
+      "latency_s": 0.07
+    },
+    {
+      "url": "https://signal.org/pt_BR/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.005156,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.123,
+        "B_typosquatting": 0.4,
+        "C_classifier": 53.06,
+        "D_llm": 1309.8
+      },
+      "latency_s": 1.36
+    },
+    {
+      "url": "https://www.fotmob.com/lineup-builder",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000469,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.137,
+        "B_typosquatting": 0.89,
+        "C_classifier": 63.82
+      },
+      "latency_s": 0.07
+    },
+    {
+      "url": "https://www.coca-cola.com/vn/vi/about-us/contact-us",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000177,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.127,
+        "B_typosquatting": 0.88,
+        "C_classifier": 67.28
+      },
+      "latency_s": 0.07
+    },
+    {
+      "url": "https://adkernel.com/retail-media/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000443,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.126,
+        "B_typosquatting": 0.77,
+        "C_classifier": 76.79
+      },
+      "latency_s": 0.08
+    },
+    {
+      "url": "https://xhplus.live/categories/perfect-body",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000566,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.114,
+        "B_typosquatting": 0.69,
+        "C_classifier": 65.56
+      },
+      "latency_s": 0.07
+    },
+    {
+      "url": "https://www.centos.org/legal/privacy",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000981,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.103,
+        "B_typosquatting": 0.62,
+        "C_classifier": 74.54
+      },
+      "latency_s": 0.08
+    },
+    {
+      "url": "https://www.hover.com/domains",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000554,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.295,
+        "B_typosquatting": 0.81,
+        "C_classifier": 45.8
+      },
+      "latency_s": 0.05
+    },
+    {
+      "url": "https://www.linkedin.com/legal/user-agreement?trk=linkedin-tc_auth-button_user-agreement",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.00422,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.122,
+        "B_typosquatting": 0.06,
+        "C_classifier": 70.32,
+        "D_llm": 2274.9
+      },
+      "latency_s": 2.35
+    },
+    {
+      "url": "https://console.hybrid.ai/login",
+      "label": "clean",
+      "verdict": "suspicious",
+      "decided_by": "fallback_C",
+      "llm_verdict": null,
+      "llm_unusable": true,
+      "c_score": 0.088438,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.13,
+        "B_typosquatting": 0.59,
+        "C_classifier": 56.37,
+        "D_llm": 1142.5
+      },
+      "latency_s": 1.2
+    },
+    {
+      "url": "https://yii.bentley.com/projects/?_year=2026&_nominee=winner",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.003914,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.738,
+        "B_typosquatting": 1.15,
+        "C_classifier": 187.44,
+        "D_llm": 1088.3
+      },
+      "latency_s": 1.28
+    },
+    {
+      "url": "https://open.spotify.com/playlist/37i9dQZF1E4EaeOQFKEeSY",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.039109,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 21.063,
+        "B_typosquatting": 0.08,
+        "C_classifier": 71.37,
+        "D_llm": 1681.0
+      },
+      "latency_s": 1.77
+    },
+    {
+      "url": "https://www.mbga.jp/_game_intro?game_id=12000273",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000664,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.114,
+        "B_typosquatting": 0.82,
+        "C_classifier": 51.4
+      },
+      "latency_s": 0.05
+    },
+    {
+      "url": "https://www.twilio.com/en-us/use-cases/voice-AI",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000104,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.126,
+        "B_typosquatting": 0.93,
+        "C_classifier": 74.52
+      },
+      "latency_s": 0.08
+    },
+    {
+      "url": "https://www.ea.com/games/library",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000197,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.178,
+        "B_typosquatting": 0.08,
+        "C_classifier": 55.0
+      },
+      "latency_s": 0.06
+    },
+    {
+      "url": "https://www.finanzen.net/rohstoffe/oelpreis/forwardcurve",
+      "label": "clean",
+      "verdict": "suspicious",
+      "decided_by": "fallback_C",
+      "llm_verdict": null,
+      "llm_unusable": true,
+      "c_score": 0.005935,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.136,
+        "B_typosquatting": 1.01,
+        "C_classifier": 52.79,
+        "D_llm": 617.3
+      },
+      "latency_s": 0.67
+    },
+    {
+      "url": "https://www.logitech.com/vi-vn",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.009387,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.164,
+        "B_typosquatting": 0.74,
+        "C_classifier": 61.07,
+        "D_llm": 1724.4
+      },
+      "latency_s": 1.79
+    },
+    {
+      "url": "https://archive.org/account/signup",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.002476,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.24,
+        "B_typosquatting": 0.55,
+        "C_classifier": 60.34
+      },
+      "latency_s": 0.06
+    },
+    {
+      "url": "https://note.com/tag/%E3%83%95%E3%83%A9%E3%83%B3%E3%82%B9%E3%83%87%E3%83%A2",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.00085,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.115,
+        "B_typosquatting": 0.98,
+        "C_classifier": 56.15
+      },
+      "latency_s": 0.06
+    },
+    {
+      "url": "https://ko-fi.com/ygcosplay",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.001269,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.129,
+        "B_typosquatting": 0.62,
+        "C_classifier": 81.33
+      },
+      "latency_s": 0.08
+    },
+    {
+      "url": "https://www.verywellhealth.com/first-aid-4014723",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.021619,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.191,
+        "B_typosquatting": 0.88,
+        "C_classifier": 79.89,
+        "D_llm": 2330.2
+      },
+      "latency_s": 2.41
+    },
+    {
+      "url": "https://www.nber.org/people/melissa_kearney",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000387,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.128,
+        "B_typosquatting": 0.69,
+        "C_classifier": 65.14
+      },
+      "latency_s": 0.07
+    },
+    {
+      "url": "https://stripe.com/radar",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.001635,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.124,
+        "B_typosquatting": 0.07,
+        "C_classifier": 63.36
+      },
+      "latency_s": 0.06
+    },
+    {
+      "url": "https://www.realme.com/vn/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000342,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.126,
+        "B_typosquatting": 0.78,
+        "C_classifier": 63.71
+      },
+      "latency_s": 0.07
+    },
+    {
+      "url": "https://www.nikkei.com/international/asiabiz/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000161,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.152,
+        "B_typosquatting": 0.82,
+        "C_classifier": 53.56
+      },
+      "latency_s": 0.06
+    },
+    {
+      "url": "https://letsencrypt.org/da/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000837,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.135,
+        "B_typosquatting": 0.56,
+        "C_classifier": 61.72
+      },
+      "latency_s": 0.06
+    },
+    {
+      "url": "https://www.furaffinity.net/user/therealrohunt/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000152,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.233,
+        "B_typosquatting": 0.88,
+        "C_classifier": 75.7
+      },
+      "latency_s": 0.08
+    },
+    {
+      "url": "https://www.pendo.io/contract-center/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000103,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.128,
+        "B_typosquatting": 0.67,
+        "C_classifier": 76.25
+      },
+      "latency_s": 0.08
+    },
+    {
+      "url": "https://www.sonos.com/en/home",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000448,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.157,
+        "B_typosquatting": 0.64,
+        "C_classifier": 123.33
+      },
+      "latency_s": 0.12
+    },
+    {
+      "url": "https://www.flashscore.com/football/sudan/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000302,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.159,
+        "B_typosquatting": 0.5,
+        "C_classifier": 131.64
+      },
+      "latency_s": 0.13
+    },
+    {
+      "url": "https://www.ubc.ca:443/admissions/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.00049,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.22,
+        "B_typosquatting": 0.46,
+        "C_classifier": 85.75
+      },
+      "latency_s": 0.09
+    },
+    {
+      "url": "https://www.rudderstack.com/customers/nuts-cracks-customer-intelligence/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000527,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.113,
+        "B_typosquatting": 0.95,
+        "C_classifier": 86.39
+      },
+      "latency_s": 0.09
+    },
+    {
+      "url": "https://www.pwc.com/gx/en.html",
+      "label": "clean",
+      "verdict": "suspicious",
+      "decided_by": "fallback_C",
+      "llm_verdict": null,
+      "llm_unusable": true,
+      "c_score": 0.00321,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.161,
+        "B_typosquatting": 0.73,
+        "C_classifier": 92.29,
+        "D_llm": 550.3
+      },
+      "latency_s": 0.64
+    },
+    {
+      "url": "https://www.pandasecurity.com/pt/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.011577,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.114,
+        "B_typosquatting": 0.51,
+        "C_classifier": 98.74,
+        "D_llm": 5732.6
+      },
+      "latency_s": 5.83
+    },
+    {
+      "url": "https://techcrunch.com/author/julie-bort/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000168,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.145,
+        "B_typosquatting": 0.78,
+        "C_classifier": 94.07
+      },
+      "latency_s": 0.1
+    },
+    {
+      "url": "https://op.gg/lol/leaderboards/champions",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.00227,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.276,
+        "B_typosquatting": 0.75,
+        "C_classifier": 106.74
+      },
+      "latency_s": 0.11
+    },
+    {
+      "url": "https://www.dns.la/docs/ApiDoc",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.954152,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.222,
+        "B_typosquatting": 1.4,
+        "C_classifier": 287.75,
+        "D_llm": 3944.2
+      },
+      "latency_s": 4.23
+    },
+    {
+      "url": "https://www.otto.de/heimtextilien/handtuecher/?ansicht=einstieg",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 7.6e-05,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.163,
+        "B_typosquatting": 0.7,
+        "C_classifier": 113.44
+      },
+      "latency_s": 0.11
+    },
+    {
+      "url": "https://www.cloudflare.com/products/pages/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000135,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.111,
+        "B_typosquatting": 0.06,
+        "C_classifier": 74.74
+      },
+      "latency_s": 0.08
+    },
+    {
+      "url": "https://pornone.com/foursome/down-for-bbc-katie-ray-stretched-by-two-bbcs/281088375/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 8.8e-05,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.116,
+        "B_typosquatting": 1.13,
+        "C_classifier": 71.5
+      },
+      "latency_s": 0.07
+    },
+    {
+      "url": "https://laravel.com/framework/docs/scout",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.001174,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.115,
+        "B_typosquatting": 0.78,
+        "C_classifier": 62.61
+      },
+      "latency_s": 0.06
+    },
+    {
+      "url": "https://www.vaticannews.va/en.html",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.0127,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.135,
+        "B_typosquatting": 0.62,
+        "C_classifier": 84.43,
+        "D_llm": 2782.3
+      },
+      "latency_s": 2.87
+    },
+    {
+      "url": "https://www.verisign.com/report-a-vulnerability/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 7e-05,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.133,
+        "B_typosquatting": 1.16,
+        "C_classifier": 83.23
+      },
+      "latency_s": 0.09
+    },
+    {
+      "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-notiert-im-minus-oelpreise-steigen-wegen-neuer-eskalation/100264417.html",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.001512,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.126,
+        "B_typosquatting": 1.68,
+        "C_classifier": 85.52
+      },
+      "latency_s": 0.09
+    },
+    {
+      "url": "https://www.latamairlines.com/cl/es/ofertas/canjea-tus-millas",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000308,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.236,
+        "B_typosquatting": 0.78,
+        "C_classifier": 142.07
+      },
+      "latency_s": 0.15
+    },
+    {
+      "url": "https://www.trendmicro.com/ru_ru.html",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "verified_official_domain",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": null,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.138
+      },
+      "latency_s": 0.0
+    },
+    {
+      "url": "https://www.redbull.com/int-en",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.001899,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.067,
+        "B_typosquatting": 0.38,
+        "C_classifier": 119.92
+      },
+      "latency_s": 0.12
+    },
+    {
+      "url": "https://sonobi.com/about/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000416,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.138,
+        "B_typosquatting": 0.63,
+        "C_classifier": 83.71
+      },
+      "latency_s": 0.09
+    },
+    {
+      "url": "https://passport.weibo.com/visitor/visitor?entry=miniblog&a=enter&url=https%3A%2F%2Fweibo.com%2F&domain=weibo.com&ua=Mozilla%2F5.0%20%28compatible%3B%20dacntt-phishing-research%2F1.0%29&_rand=1792745863575&sudaref=",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.00751,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.209,
+        "B_typosquatting": 2.31,
+        "C_classifier": 91.4,
+        "D_llm": 3718.1
+      },
+      "latency_s": 3.82
+    },
+    {
+      "url": "https://quizlet.com/nz",
+      "label": "clean",
+      "verdict": "suspicious",
+      "decided_by": "fallback_C",
+      "llm_verdict": null,
+      "llm_unusable": true,
+      "c_score": 0.004832,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.218,
+        "B_typosquatting": 0.71,
+        "C_classifier": 90.43,
+        "D_llm": 1187.2
+      },
+      "latency_s": 1.28
+    },
+    {
+      "url": "https://www.cricinfo.com/series/uae-odi-tri-series-2026-27-1555109/points-table-standings",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000137,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.15,
+        "B_typosquatting": 1.61,
+        "C_classifier": 118.37
+      },
+      "latency_s": 0.12
+    },
+    {
+      "url": "https://www.espn.com/nfl/story/_/id/50253673/marshall-faulk-hall-famer-southern-coach-parkinsons",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000225,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.189,
+        "B_typosquatting": 1.68,
+        "C_classifier": 102.74
+      },
+      "latency_s": 0.11
+    },
+    {
+      "url": "https://www.space.com/stargazing/eclipses",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.004116,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.121,
+        "B_typosquatting": 0.64,
+        "C_classifier": 117.12,
+        "D_llm": 2617.5
+      },
+      "latency_s": 2.74
+    },
+    {
+      "url": "https://www.familysearch.org/en/global",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.001185,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.212,
+        "B_typosquatting": 0.82,
+        "C_classifier": 94.96
+      },
+      "latency_s": 0.1
+    },
+    {
+      "url": "https://www.foxbusiness.com/technology/elon-musk-says-tesla-spacex-merger-would-a-good-idea-companies-form-special-committees",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000298,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.154,
+        "B_typosquatting": 1.69,
+        "C_classifier": 79.7
+      },
+      "latency_s": 0.08
+    },
+    {
+      "url": "https://schneevonmorgen.com/privacypolicy.html",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.002126,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.153,
+        "B_typosquatting": 0.64,
+        "C_classifier": 71.8
+      },
+      "latency_s": 0.07
+    },
+    {
+      "url": "https://www.volvocars.com/vn/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000423,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.138,
+        "B_typosquatting": 0.69,
+        "C_classifier": 70.82
+      },
+      "latency_s": 0.07
+    },
+    {
+      "url": "https://www.arizona.edu/campus-life/spirit-traditions",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000219,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.146,
+        "B_typosquatting": 0.91,
+        "C_classifier": 491.44
+      },
+      "latency_s": 0.49
+    },
+    {
+      "url": "https://www.mi.com/vn/life-style/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000125,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.22,
+        "B_typosquatting": 0.07,
+        "C_classifier": 52.31
+      },
+      "latency_s": 0.05
+    },
+    {
+      "url": "https://www.afternic.com/sell-domains",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000292,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.137,
+        "B_typosquatting": 0.7,
+        "C_classifier": 72.33
+      },
+      "latency_s": 0.07
+    },
+    {
+      "url": "https://rtbwise.com/privacy-policy.html",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000259,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.123,
+        "B_typosquatting": 0.73,
+        "C_classifier": 74.07
+      },
+      "latency_s": 0.08
+    },
+    {
+      "url": "https://disneycruise.disney.go.com/?CMP=AFC-DPFY13Q1DIENT1375C&DISCID=DI_go_dcl",
+      "label": "clean",
+      "verdict": "suspicious",
+      "decided_by": "fallback_C",
+      "llm_verdict": null,
+      "llm_unusable": true,
+      "c_score": 0.017342,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.147,
+        "B_typosquatting": 1.04,
+        "C_classifier": 114.31,
+        "D_llm": 3890.1
+      },
+      "latency_s": 4.01
+    },
+    {
+      "url": "https://9mod.com/windows",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.002606,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.114,
+        "B_typosquatting": 0.5,
+        "C_classifier": 68.8,
+        "D_llm": 1713.8
+      },
+      "latency_s": 1.78
+    },
+    {
+      "url": "https://www.rnp.br/informe-se/noticias/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000231,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.103,
+        "B_typosquatting": 0.55,
+        "C_classifier": 44.68
+      },
+      "latency_s": 0.05
+    },
+    {
+      "url": "https://www.ycombinator.com/people/tyler-bosmeny",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000413,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.165,
+        "B_typosquatting": 0.7,
+        "C_classifier": 48.82
+      },
+      "latency_s": 0.05
+    },
+    {
+      "url": "https://www.capitalone.com/help-center/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "verified_official_domain",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": null,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.245
+      },
+      "latency_s": 0.0
+    },
+    {
+      "url": "https://quicksetcloud.com/quickset-for-voice-assistant/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000207,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.098,
+        "B_typosquatting": 0.89,
+        "C_classifier": 51.74
+      },
+      "latency_s": 0.05
+    },
+    {
+      "url": "https://www.next.co.uk/brands/barbour/f/gender-men-subbrand-barbourinternational?market=homepage",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000611,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.161,
+        "B_typosquatting": 1.22,
+        "C_classifier": 50.24
+      },
+      "latency_s": 0.05
+    },
+    {
+      "url": "https://www.google.com/advanced_search?hl=en-VN&authuser=0",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.663213,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.127,
+        "B_typosquatting": 0.07,
+        "C_classifier": 48.75,
+        "D_llm": 803.0
+      },
+      "latency_s": 0.85
+    },
+    {
+      "url": "https://codeberg.org/Codeberg-Infrastructure/forgejo",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.001903,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.121,
+        "B_typosquatting": 0.88,
+        "C_classifier": 65.94
+      },
+      "latency_s": 0.07
+    },
+    {
+      "url": "https://www.southernliving.com/mississippi-chicken-casserole-12156906",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.00892,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.115,
+        "B_typosquatting": 0.72,
+        "C_classifier": 61.19,
+        "D_llm": 2590.6
+      },
+      "latency_s": 2.65
+    },
+    {
+      "url": "https://www.innovid.com/contact-us",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000214,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.131,
+        "B_typosquatting": 0.7,
+        "C_classifier": 65.26
+      },
+      "latency_s": 0.07
+    },
+    {
+      "url": "https://learn.jquery.com/about-jquery/how-jquery-works/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.002115,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.942,
+        "B_typosquatting": 1.17,
+        "C_classifier": 185.14
+      },
+      "latency_s": 0.19
+    },
+    {
+      "url": "https://www.servicenow.com/now-platform/latest-release.html",
+      "label": "clean",
+      "verdict": "suspicious",
+      "decided_by": "fallback_C",
+      "llm_verdict": null,
+      "llm_unusable": true,
+      "c_score": 0.007896,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.132,
+        "B_typosquatting": 0.83,
+        "C_classifier": 75.9,
+        "D_llm": 6509.9
+      },
+      "latency_s": 6.59
+    },
+    {
+      "url": "https://customer.io/platform",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.001776,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.098,
+        "B_typosquatting": 0.39,
+        "C_classifier": 68.71
+      },
+      "latency_s": 0.07
+    },
+    {
+      "url": "https://www.lg.com/vn/tv-va-loa-thanh/tv-by-inch/42-48-inch/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 9.2e-05,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.115,
+        "B_typosquatting": 0.74,
+        "C_classifier": 73.82
+      },
+      "latency_s": 0.08
+    },
+    {
+      "url": "https://v.youku.com/video?s=fbbc4920335c49a4a94e&scm=20140719.rcmd.feed.show_fbbc4920335c49a4a94e&alginfo=-1seqId-21e4526i0C0X5eECU-1reqId-2153cd736.7a01.4c59.92ca.2ee5b5c7b994_1792646400294-1sceneId-246595-1abId-2497217&scg_id=22896459",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.8369,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.131,
+        "B_typosquatting": 2.08,
+        "C_classifier": 87.63,
+        "A_redirect_target": 0.19,
+        "D_llm": 4897.5
+      },
+      "latency_s": 4.99
+    },
+    {
+      "url": "https://www.scribd.com/docs/Technology-Engineering",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000204,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.108,
+        "B_typosquatting": 0.85,
+        "C_classifier": 76.49
+      },
+      "latency_s": 0.08
+    },
+    {
+      "url": "https://www.patreon.com/about",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000202,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.124,
+        "B_typosquatting": 0.69,
+        "C_classifier": 83.92
+      },
+      "latency_s": 0.09
+    },
+    {
+      "url": "https://www.nrk.no/dokumentar/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000931,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.145,
+        "B_typosquatting": 0.5,
+        "C_classifier": 68.58
+      },
+      "latency_s": 0.07
+    },
+    {
+      "url": "https://virtualminds.com/privacy-center/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.110359,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.188,
+        "B_typosquatting": 0.72,
+        "C_classifier": 62.57,
+        "D_llm": 2155.0
+      },
+      "latency_s": 2.22
+    },
+    {
+      "url": "https://access.tufts.edu/accessibility",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.005497,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.122,
+        "B_typosquatting": 0.83,
+        "C_classifier": 42.76,
+        "D_llm": 995.1
+      },
+      "latency_s": 1.04
+    },
+    {
+      "url": "https://weplayapp.com/vi",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.004137,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.116,
+        "B_typosquatting": 0.64,
+        "C_classifier": 318.15,
+        "D_llm": 1854.0
+      },
+      "latency_s": 2.17
+    },
+    {
+      "url": "https://getbootstrap.com/docs/6.0/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.002426,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 1.305,
+        "B_typosquatting": 0.62,
+        "C_classifier": 68.44
+      },
+      "latency_s": 0.07
+    },
+    {
+      "url": "https://blog.box.com/what-is-file-encryption",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.001945,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.133,
+        "B_typosquatting": 0.66,
+        "C_classifier": 62.01
+      },
+      "latency_s": 0.06
+    },
+    {
+      "url": "https://www.brightcove.com:443/products/player",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000203,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.121,
+        "B_typosquatting": 0.67,
+        "C_classifier": 99.15
+      },
+      "latency_s": 0.1
+    },
+    {
+      "url": "https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.meta.com%2F&h=AUCfHKH3A3XA_mMiFd0irnhRc20ywMP3aHHTBsvLkLdLXOSwIgUg62LXJX9V1BOAd63eJOGMA20BJDvMGKV7LI2KGMbL0sMPUGzgEJtkrTsj9P_chNGWyjO6yZsEDWMwBvOEL48Wljpnt-Io",
+      "label": "clean",
+      "verdict": "suspicious",
+      "decided_by": "fallback_C",
+      "llm_verdict": null,
+      "llm_unusable": true,
+      "c_score": 0.041061,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.198,
+        "B_typosquatting": 0.07,
+        "C_classifier": 282.23,
+        "D_llm": 730.4
+      },
+      "latency_s": 1.01
+    },
+    {
+      "url": "http://ly.so.com/?src=tab_web",
+      "label": "clean",
+      "verdict": "suspicious",
+      "decided_by": "fallback_C",
+      "llm_verdict": null,
+      "llm_unusable": true,
+      "c_score": 0.002915,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.885,
+        "B_typosquatting": 0.5,
+        "C_classifier": 99.22,
+        "D_llm": 6719.7
+      },
+      "latency_s": 6.93
+    },
+    {
+      "url": "https://www.backblaze.com/cloud-storage",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.001457,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.599,
+        "B_typosquatting": 0.96,
+        "C_classifier": 115.0
+      },
+      "latency_s": 0.12
+    },
+    {
+      "url": "https://assine.abril.com.br/?redirect=abrilcom",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.019617,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 1.493,
+        "B_typosquatting": 0.86,
+        "C_classifier": 96.18,
+        "D_llm": 863.4
+      },
+      "latency_s": 0.96
+    },
+    {
+      "url": "https://crazymaplestudios.com/maple-news",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.001002,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.165,
+        "B_typosquatting": 0.78,
+        "C_classifier": 107.44
+      },
+      "latency_s": 0.11
+    },
+    {
+      "url": "https://amplify.com/blog/?subject=math",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000415,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.175,
+        "B_typosquatting": 1.02,
+        "C_classifier": 83.08
+      },
+      "latency_s": 0.08
+    },
+    {
+      "url": "https://creativecommons.org/terms",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.001307,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.134,
+        "B_typosquatting": 0.52,
+        "C_classifier": 99.66
+      },
+      "latency_s": 0.1
+    },
+    {
+      "url": "https://www.cvent.com:443/en/product-terms-of-use",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000339,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.155,
+        "B_typosquatting": 0.92,
+        "C_classifier": 86.77
+      },
+      "latency_s": 0.09
+    },
+    {
+      "url": "https://www.abc.es/espana/psoe-pasar-altos-cargos-periodistas-neutrales-pseudomedios-20261023025033-nt.html",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000802,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.262,
+        "B_typosquatting": 1.92,
+        "C_classifier": 100.92
+      },
+      "latency_s": 0.1
+    },
+    {
+      "url": "https://www.newyorker.com/news/the-lede/the-well-funded-fight-to-keep-latinos-voting-republican",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.0004,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.125,
+        "B_typosquatting": 1.44,
+        "C_classifier": 97.14
+      },
+      "latency_s": 0.1
+    },
+    {
+      "url": "https://www.cricinfo.com/cricketers/travis-head-530011",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000377,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.241,
+        "B_typosquatting": 1.33,
+        "C_classifier": 88.77
+      },
+      "latency_s": 0.09
+    },
+    {
+      "url": "https://traffmonetizer.com/de/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.001722,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.1,
+        "B_typosquatting": 0.44,
+        "C_classifier": 101.28
+      },
+      "latency_s": 0.1
+    },
+    {
+      "url": "https://heyzine.com/ca",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.002235,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.13,
+        "B_typosquatting": 0.61,
+        "C_classifier": 99.71
+      },
+      "latency_s": 0.1
+    },
+    {
+      "url": "https://www.google.com/setprefs?sig=0_ORbbTC5AiCvDI74RgAMaitie700%3D&hl=fr&source=homepage&sa=X&ved=2ahUKEwjyjJTp4s-XAxXhwzgGHW-TNkUQ2ZgBegQIABAF",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.994505,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.151,
+        "B_typosquatting": 0.07,
+        "C_classifier": 103.78,
+        "A_redirect_target": 0.32,
+        "D_llm": 3068.5
+      },
+      "latency_s": 3.17
+    },
+    {
+      "url": "https://www.xero.com:443/small-businesses/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.00029,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.263,
+        "B_typosquatting": 0.75,
+        "C_classifier": 118.13
+      },
+      "latency_s": 0.12
+    },
+    {
+      "url": "https://www.gov.br/pt-br/temas/controle-da-poluicao-e-outras-medidas-de-precaucao",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 3.3e-05,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.212,
+        "B_typosquatting": 1.03,
+        "C_classifier": 90.19
+      },
+      "latency_s": 0.09
+    },
+    {
+      "url": "https://www.nike.com/vn/w/womens-football-shoes-1gdj0z5e1x6zy7ok",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.080972,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.158,
+        "B_typosquatting": 0.95,
+        "C_classifier": 107.07,
+        "D_llm": 2450.5
+      },
+      "latency_s": 2.56
+    },
+    {
+      "url": "https://safety.google/intl/en/safety/ads-data/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000373,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.144,
+        "B_typosquatting": 0.76,
+        "C_classifier": 113.84
+      },
+      "latency_s": 0.12
+    },
+    {
+      "url": "https://www.fabguys.com/browse/country/New_Zealand",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000266,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.127,
+        "B_typosquatting": 0.97,
+        "C_classifier": 111.1
+      },
+      "latency_s": 0.11
+    },
+    {
+      "url": "https://ble.ir/nabzemoghavemat",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.003838,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.133,
+        "B_typosquatting": 0.58,
+        "C_classifier": 113.38,
+        "D_llm": 3461.3
+      },
+      "latency_s": 3.58
+    },
+    {
+      "url": "https://supabase.com/partners",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.00091,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.118,
+        "B_typosquatting": 0.71,
+        "C_classifier": 115.68
+      },
+      "latency_s": 0.12
+    },
+    {
+      "url": "https://zlib.net/zipknit17.tar.gz",
+      "label": "clean",
+      "verdict": "suspicious",
+      "decided_by": "D_llm",
+      "llm_verdict": "suspicious",
+      "llm_unusable": false,
+      "c_score": 0.095806,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.174,
+        "B_typosquatting": 0.89,
+        "C_classifier": 98.86,
+        "D_llm": 0.9
+      },
+      "latency_s": 0.1
+    },
+    {
+      "url": "https://www.avast.com/premium-security",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000125,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.114,
+        "B_typosquatting": 0.6,
+        "C_classifier": 106.44
+      },
+      "latency_s": 0.11
+    },
+    {
+      "url": "https://www.news.com.au/sport/superracing/qld-racing",
+      "label": "clean",
+      "verdict": "suspicious",
+      "decided_by": "fallback_C",
+      "llm_verdict": null,
+      "llm_unusable": true,
+      "c_score": 0.003605,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.091,
+        "B_typosquatting": 0.72,
+        "C_classifier": 100.04,
+        "D_llm": 604.8
+      },
+      "latency_s": 0.71
+    },
+    {
+      "url": "https://study.uq.edu.au/information-resources/non-school-leavers",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000947,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.132,
+        "B_typosquatting": 0.73,
+        "C_classifier": 80.61
+      },
+      "latency_s": 0.08
+    },
+    {
+      "url": "https://micro-it.ru/rsr",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.970708,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.21,
+        "B_typosquatting": 0.85,
+        "C_classifier": 83.93,
+        "D_llm": 2358.0
+      },
+      "latency_s": 2.44
+    },
+    {
+      "url": "https://adblockplus.org/en/terms",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000169,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.174,
+        "B_typosquatting": 1.0,
+        "C_classifier": 58.5
+      },
+      "latency_s": 0.06
+    },
+    {
+      "url": "https://maynoe.com/myanmar/video092615c/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.001783,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.159,
+        "B_typosquatting": 1.11,
+        "C_classifier": 104.85
+      },
+      "latency_s": 0.11
+    },
+    {
+      "url": "https://www.mediafire.com/credits/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000229,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.171,
+        "B_typosquatting": 0.94,
+        "C_classifier": 83.97
+      },
+      "latency_s": 0.09
+    },
+    {
+      "url": "https://www.edx.org/modern-slavery-statement",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000403,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.121,
+        "B_typosquatting": 0.64,
+        "C_classifier": 87.85
+      },
+      "latency_s": 0.09
+    },
+    {
+      "url": "https://buzzoola.com/en/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.00042,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.121,
+        "B_typosquatting": 0.64,
+        "C_classifier": 100.44
+      },
+      "latency_s": 0.1
+    },
+    {
+      "url": "https://likee.video/notfound",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.004757,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.121,
+        "B_typosquatting": 0.67,
+        "C_classifier": 102.62,
+        "D_llm": 1400.0
+      },
+      "latency_s": 1.5
+    },
+    {
+      "url": "https://service.oray.com/remote/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.020946,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.11,
+        "B_typosquatting": 0.57,
+        "C_classifier": 65.23,
+        "D_llm": 4471.5
+      },
+      "latency_s": 4.54
+    },
+    {
+      "url": "https://www.joom.com/en",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000332,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.137,
+        "B_typosquatting": 0.53,
+        "C_classifier": 103.72
+      },
+      "latency_s": 0.1
+    },
+    {
+      "url": "https://quickbooks.intuit.com/accounting/?sc=seq_intuit_qbo_click_ft",
+      "label": "clean",
+      "verdict": "suspicious",
+      "decided_by": "fallback_C",
+      "llm_verdict": null,
+      "llm_unusable": true,
+      "c_score": 0.005897,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.15,
+        "B_typosquatting": 0.08,
+        "C_classifier": 67.91,
+        "D_llm": 6616.9
+      },
+      "latency_s": 6.69
+    },
+    {
+      "url": "https://trello.com/teams/engineering",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000428,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.113,
+        "B_typosquatting": 0.77,
+        "C_classifier": 37.3
+      },
+      "latency_s": 0.04
+    },
+    {
+      "url": "https://www.msk-ix.ru/dns?utm_content=lvl_0//main_page//main_menu_uslugi//dns",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.005354,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.226,
+        "B_typosquatting": 1.3,
+        "C_classifier": 87.09,
+        "D_llm": 3051.5
+      },
+      "latency_s": 3.14
+    },
+    {
+      "url": "https://www.cronista.com:443/clase/break/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000152,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.11,
+        "B_typosquatting": 0.74,
+        "C_classifier": 80.31
+      },
+      "latency_s": 0.08
+    },
+    {
+      "url": "https://aws.amazon.com/transform/?nc2=h_prod_fs_trns",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.021445,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.11,
+        "B_typosquatting": 0.07,
+        "C_classifier": 86.91,
+        "D_llm": 1573.8
+      },
+      "latency_s": 1.66
+    },
+    {
+      "url": "https://www.evernote.com/client/web",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.053329,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.101,
+        "B_typosquatting": 0.65,
+        "C_classifier": 105.45,
+        "A_redirect_target": 0.121,
+        "D_llm": 3330.4
+      },
+      "latency_s": 3.44
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/195b87353873c069028d181620f9e4baadffb9fe/images/000",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.777755,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.255,
+        "B_typosquatting": 1.01,
+        "C_classifier": 72.37,
+        "D_llm": 2752.7
+      },
+      "latency_s": 2.83
+    },
+    {
+      "url": "https://www.aditude.com/dynamic-flooring",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.305799,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.131,
+        "B_typosquatting": 0.86,
+        "C_classifier": 63.04,
+        "D_llm": 1838.4
+      },
+      "latency_s": 1.9
+    },
+    {
+      "url": "https://loteriadehoy.com/animalito/lottoactivo/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000226,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.115,
+        "B_typosquatting": 0.71,
+        "C_classifier": 94.89
+      },
+      "latency_s": 0.1
+    },
+    {
+      "url": "https://www.ibm.com/us-en",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000263,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.284,
+        "B_typosquatting": 0.42,
+        "C_classifier": 70.8
+      },
+      "latency_s": 0.07
+    },
+    {
+      "url": "https://imgsrc.ru/?lang=ru",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000427,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.117,
+        "B_typosquatting": 0.54,
+        "C_classifier": 73.32
+      },
+      "latency_s": 0.07
+    },
+    {
+      "url": "https://www.quantummetric.com/demo-center/live-demos",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000881,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.165,
+        "B_typosquatting": 1.13,
+        "C_classifier": 83.31
+      },
+      "latency_s": 0.09
+    },
+    {
+      "url": "https://www.rtve.es/noticias/20261023/pedro-sanchez-revuelta-frases-entrevista/17279243.shtml",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.001434,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.135,
+        "B_typosquatting": 1.35,
+        "C_classifier": 69.59
+      },
+      "latency_s": 0.07
+    },
+    {
+      "url": "https://research.unsw.edu.au/unsw-centres-and-institutes",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.001148,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.123,
+        "B_typosquatting": 0.82,
+        "C_classifier": 92.04
+      },
+      "latency_s": 0.09
+    },
+    {
+      "url": "https://www.strikingly.com/s/affiliate?source=landing_menu",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.882889,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.178,
+        "B_typosquatting": 1.11,
+        "C_classifier": 63.98,
+        "D_llm": 3536.1
+      },
+      "latency_s": 3.6
+    },
+    {
+      "url": "https://www.dreamstime.com/signup",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000955,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.101,
+        "B_typosquatting": 0.61,
+        "C_classifier": 59.64
+      },
+      "latency_s": 0.06
+    },
+    {
+      "url": "https://www.pokemon.com/us",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.002615,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.157,
+        "B_typosquatting": 0.62,
+        "C_classifier": 84.29,
+        "D_llm": 2564.4
+      },
+      "latency_s": 2.65
+    },
+    {
+      "url": "https://www.arin.net/about/relations/community/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.0002,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.184,
+        "B_typosquatting": 0.95,
+        "C_classifier": 110.23
+      },
+      "latency_s": 0.11
+    },
+    {
+      "url": "https://www.verywellmind.com/therapy-4581775",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.007741,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.152,
+        "B_typosquatting": 0.65,
+        "C_classifier": 85.8,
+        "D_llm": 2534.1
+      },
+      "latency_s": 2.62
+    },
+    {
+      "url": "https://www.itu.int/en/Pages/default.aspx",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000489,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.148,
+        "B_typosquatting": 0.73,
+        "C_classifier": 84.61
+      },
+      "latency_s": 0.09
+    },
+    {
+      "url": "https://beget.com/ru/publichnaya-oferta",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.001868,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.109,
+        "B_typosquatting": 0.7,
+        "C_classifier": 67.64
+      },
+      "latency_s": 0.07
+    },
+    {
+      "url": "https://www.xfinity.com/national/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "verified_official_domain",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": null,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.127
+      },
+      "latency_s": 0.0
+    },
+    {
+      "url": "http://adm-landing.admanmedia.com/demo/dynamic/videoseeding2/theNewYorkTimes/mobile.html?pmo=54001059&css=66666666",
+      "label": "clean",
+      "verdict": "suspicious",
+      "decided_by": "fallback_C",
+      "llm_verdict": null,
+      "llm_unusable": true,
+      "c_score": 0.416529,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.08,
+        "B_typosquatting": 1.72,
+        "C_classifier": 65.85,
+        "D_llm": 6056.8
+      },
+      "latency_s": 6.12
+    },
+    {
+      "url": "https://www.smugmug.com/login",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "D_llm",
+      "llm_verdict": "safe",
+      "llm_unusable": false,
+      "c_score": 0.005175,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.113,
+        "B_typosquatting": 0.7,
+        "C_classifier": 62.35,
+        "A_redirect_target": 1.4,
+        "D_llm": 1726.6
+      },
+      "latency_s": 1.79
+    },
+    {
+      "url": "https://jra.jp/facilities/race/hakodate/",
+      "label": "clean",
+      "verdict": "clean",
+      "decided_by": "C_classifier",
+      "llm_verdict": null,
+      "llm_unusable": null,
+      "c_score": 0.000132,
+      "dom_score": null,
+      "layer_ms": {
+        "A_blocklist": 0.097,
+        "B_typosquatting": 0.74,
+        "C_classifier": 91.16
+      },
+      "latency_s": 0.09
+    }
+  ]
+}
